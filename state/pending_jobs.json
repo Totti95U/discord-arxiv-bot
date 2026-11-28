@@ -11971,11 +11971,14 @@
           "message_id": "1576190516482015366",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1576309100701024398",
+          "qa_last_read_message_id": "1576309100701024398",
+          "read_requested_at": "2026-11-28T18:49:27.222592+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-11-28T18:49:36.191478+00:00"
         },
         "http://arxiv.org/abs/2611.34324v1": {
           "message_id": "1576190534001762315",
@@ -12001,14 +12004,42 @@
           "message_id": "1576190569766723696",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1576309157164749037",
+          "qa_last_read_message_id": "1576309157164749037",
+          "read_requested_at": "2026-11-28T18:49:36.479284+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-11-28T18:49:49.610147+00:00"
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2611.34606v1": {
+          "conclusion": "Basilica Julia 集合（f(z)=z^2−1）の点を、力学軌道に基づく dynamical address（T,L,B,R の系列）と、Belk–Forrest の edge replacement system に基づく geometric address（{t,l,b,r}×{1,2,3}^N）の二通りで符号化し、両者を相互変換する5状態の Mealy 機械 MD を構成した論文。主結果は遷移図（Theorem 2.4）と図式の可換性（Theorem 3.12）で、geometric address から力学的情報が有限オートマトンで読み取れることを示す。",
+          "main_claims": "主な主張は次の通り。(1) Proposition 2.1：±φ が branch-cut 点、±β が実軸上の端点、J∖{−φ,φ} が JT,JL,JB,JR の4連結成分に分かれる（p.5–6）。(2) Theorem 2.4：dynamical address の許容遷移図を与える。具体的には f(JT)=f(JB)=JL、f(JL)=f(JR)=JT∪JB∪JR∪{φ}（p.7）。(3) Lemma 2.6：Basilica replacement system の limit space が J に同相（Belk–Forrest [5] に依拠、p.8–9）。(4) Definition 2.7：arc の3分割（長さ比 1/4,1/2,1/4）で geometric address を定義。(5) Theorem 3.12：πD、f、ψf（shift）、φf、MD からなる図式が可換、すなわち ψf∘MD = MD∘φf（p.14）。新規性として著者は、5状態の Mealy 機械で geometric address を dynamical address に変換し、それが力学と両立することを示した点を挙げている。既存の Belk–Forrest の edge replacement system と Milnor の Böttcher 座標・外部 ray の理論を土台にしている。",
+          "method_outline": "流れは次の通り。(1) Böttcher 座標 Φ と外部 ray の landing map ℓ を用い、角度 1/6,1/3,2/3,5/6 の ray で J を4分割する（既存理論）。(2) 角度2倍写像 τ(θ)=2θ による arc の像を計算し、遷移図 Theorem 2.4 を導く（既存の landing 関係＋直接計算）。(3) 許容系列の空間 ΣD と quotient map πD:ΣD→J を構成し、弧の入れ子長 ≤2^−n/3 から連続・全射・quotient を示す（既存の symbolic dynamics の枠組み）。(4) Belk–Forrest の edge replacement system を再定式化し、arc の3分割で geometric address を定義（既存 [5] の枠組みを Basilica に適用）。(5) Mealy 機械 MD を状態 {i,t,l,b,r}、出力を長さ1–2の語として構成（Table 1、新しい構成）。(6) φf を geometric address 上の自己写像として定義し、12通りの初期ケースを対称性で削減して ψf∘MD=MD∘φf を検証（新しい計算）。",
+          "research_connection": "complex and one-dimensional real dynamics：Basilica は z^2−1 の Julia 集合で、Böttcher 座標・外部 ray・landing は Milnor の標準理論。dynamical address は kneading 的符号化に近い。symbolic dynamics：Theorem 2.4 の遷移図は有限型 subshift 様の許容系列 ΣD を与え、πD は quotient map。combinatorics on words / automata：MD は入力 {t,l,b,r,1,2,3}、出力 {T,L,B,R} の Mealy 機械で、ω-語を扱うため Muller 型の受け入れも定義。aperiodic order / discrete patterns：edge replacement system による nested 分割は substitution tiling 的発想（Belk–Forrest 由来）。computer-assisted proofs：明示的な有限ケース検査（対称性で削減）で可換性を示す点が該当。ただし論文は Lean/interval arithmetic 等の検証ツールを使っておらず、Walnut 等の自動検証も用いていない。これらとの接続は推測であり、論文に明記はない。arithmetic dynamics との明記された接点は確認できず。",
+          "reading_guide": "前提知識：複素力学系の Julia 集合・Böttcher 座標・外部 ray の landing（Milnor [1]）、有限オートマトンと Mealy 機械（Sipser [6]、Kozen [14]）、edge replacement system（Belk–Forrest [5]）。まず Definition 0.1 と Figure 1–2 で Basilica と4分割を掴み、Proposition 2.1（p.5–6）で分割の正当化を確認。次に Theorem 2.4（p.6–7）とその証明（p.7）を読み、遷移図を手で再現する。Definition 2.5–2.7（p.8–9）で geometric address を理解し、最後に Definition 3.5–3.11（Mealy 機械・ω-automaton・Muller 受け入れ）と Table 1、Theorem 3.12（p.14）を読む。全体は16ページで短いが、3.2 のケース検査は対称性の議論が要点なので、Example case と一般ケースの式を追うとよい。精読推奨だが、時間がなければ Section 2.4 と 3.2 に絞っても主旨は掴める。",
+          "follow_up_questions": [
+            "Theorem 3.12 のケース検査は12通りの初期ケースを対称性で削減して示されているが、この削減が正当化される対称性（r と l、b と t の入れ替え）は φf と MD の両方で厳密に成立するか。",
+            "MD の出力を長さ1–2の語にした結果、dynamical address の各時刻の記号と入力の各時刻の記号の対応は一対一でなくなっている。この「出力の伸縮」を許す Mealy 機械のクラスは、通常の Mealy 機械の言語クラスと比べて表現力が上がるのか、それとも等価か。",
+            "著者は他の連結 Julia 集合（finitely many connected components で記述できるもの）への一般化を示唆している（Conclusion, p.15）。Basilica 以外で同様の有限オートマトンが存在するための具体的な条件は何か、また遷移図の状態数は何で決まるのか。"
+          ]
+        },
+        "http://arxiv.org/abs/2611.33780v1": {
+          "conclusion": "PCF有理写像の反復前像塔の定数体 C∞ を、幾何学的モノドロミー（IMG）の2つの不変量、すなわち section index In（制約の指標）と有限レベルアーベル化の位数 bn で特徴付ける論文。In が有界なら C∞ は有限拡大、bn が非有界なら cyclotomic な無限部分拡大が存在する。さらに hyperbolic orbifold をもつ2次有理写像 f∗ について In と Gab_n を全レベルで計算し、実 cyclotomic 無限部分体を得る。2次写像の分枝判定定理と3つの予想も提示する。読む価値は、個別事例ごとだった定数体計算を、比較可能な指標で扱う枠組みに置き換える点にある。",
+          "main_claims": "主定理：(1) Proposition 1.1（第1.1節）：In は非減少で、sup In = [G^d : H]（拡張整数）。In が有界 ⟺ G が branch。In 有界なら [C∞ : K] < ∞（定数体の有限性は Fariña-Asategui の定理2による）。(2) Theorem 1.2（第1.2節）：L = K(P), M_n = K(μ_{e_n}) とすると M_n ⊆ L C_n で [C_n : K] ≥ [L(μ_{e_n}) : L] ≥ φ(e_n)/[L : Q]。bn が非有界なら C∞ ∩ K(μ_∞) は K 上無限。(3) 表（第2節）：z^2, z^2−1, z^2−2, Lattès 2/(z−1)^2, Hanoi z^2−16/(27z), f∗ の In と bn と C∞（または部分体）を列挙。Chebyshev は Q(μ_{2^∞})^+ を含む。(4) Theorem 2.1：f∗(z) = (−3z^2+4z−1)/(4z−1) は hyperbolic orbifold をもち、I1 = I2 = 1、n ≥ 3 で m_n = 2^{⌊n/2⌋}, In = 2m_n, Gab_n ≃ (Z/2Z)^3, Q(ζ_{m_n}+ζ_{m_n}^{-1}) ⊆ C_n。(5) Theorem 3.1（第3節）：2次 PCF 有理写像でどちらの臨界点も周期的でないとき、C := P∩j(P)（j は deck involution）について C ≠ P なら離散・閉作用とも branch、C = P なら Lattès で両作用は virtually abelian かつ非 branch。(6) Conjecture 1–3（第4節）：branch 性の離散版への降下、mixed regime（In 非有界・bn 有界）での有限基底変更後の無限アーベル拡大の存在、[C∞ : K] < ∞ ⟺ In 有界。Proposition 4.1 は signed Chebyshev と Lattès が mixed regime で Conjecture 2 の算術的主張を満たすことを示す。新規性は、section index とアーベル化という2指標で generic な preimage tower の定数体を比較する枠組み、f∗ の全レベル計算、2次写像の分枝判定にあると主張されている。",
+          "method_outline": "1. 幾何学的モノドロミー Γ = IMG(f) とその tree closure G、レベル像 Gn を準備し、1 → Gn → Gal(En/K(t)) → Gal(Cn/K) → 1 の完全系列で幾何と算術を比較する（既存：[10] の self-similar group 理論）。\n2. 断面写像 ψ による H = ψ(StG(1)) とそのレベル像 Hn を定義し、指数公式 In = [G^d_n : Hn] = |G1||Gn|^d/|Gn+1| を導く。非減少性と sup In = [G^d : H]、有界性と branch の同値、定数体有限性への含意を Proposition 1.1 で示す（定数体部分は [6, Theorem 2] に帰着、それ以外は有限剰余・開部分群・rigid stabilizer の議論）。\n3. 有限証明書（q 個の右剰余類と生成元での検証、Schreier の補題）と、閉作用での有限商 Λ → Q に関する再帰 Un+1 = J ∩ (Q × Un^d) の parent projection による厳密計算を提示する（アルゴリズム的部分は新規、関連 [3]）。\n4. 周辺ループの位数＝分岐重み ν(p) と branch-cycle lemma [1, Lemma 6.4] により、cyclotomic 冪が Bn = Gab_n 上恒等になることを使い、Mn ⊆ L Cn と φ(en) の下界、bn 非有界での無限 cyclotomic 部分拡大を Theorem 1.2 で示す。\n5. Hanoi 例では Grigorchuk–Šunić [7] と Radi [14] の結果を援用し、根固定断面タプルの符号和が偶数であることから In = 2 を計算。f∗ 例では実反射構成 [11] のマーク付き再帰 A = (1,C), B = σ, C = (AB,B)σ を出発点に、補助群 F0 への埋め込みと Schreier 生成系の断面表からレベル核 K0_n の回転 modulus 2^{⌊n/2⌋} と Gab_n ≃ C2^3 を導き、dihedral 商への全射と branch-cycle lemma で Q(ζ_{m_n}+ζ_{m_n}^{-1}) ⊆ Cn を得る（付録A）。\n6. 2次写像の分枝判定では、2つの断面写像 q0, q1 の共通商を C = P∩j(P) 上の Euclid orbifold 群の商として解析し、C ≠ P なら有限商（branch）、C = P なら Lattès で virtually abelian（非 branch）を示す（Theorem 3.1）。最後に3つの予想を提示し、signed Chebyshev と Lattès で Conjecture 2 を確認する（Proposition 4.1、楕円曲線の torsion 体と Hamblen–Jones [8] の lifting 議論を一般の isogeny kernel に適用）。",
+          "research_connection": "論文に明記された接点：arithmetic dynamics の arboreal Galois 表現（反復前像塔の Galois 群と定数体）、PCF 有理写像の臨界軌道・orbifold、Lattès 写像と楕円曲線の torsion 体、cyclotomic 体。combinatorics on words や symbolic dynamics、complex dynamics の Julia/Fatou・Hénon・unimodal との直接の言及は確認できず。推測される接点：self-similar / automaton group とその分枝性・rigid stabilizer は symbolic dynamics の subshift や有限状態オートマトンの構造と近い語彙をもつが、論文は subshift や zeta 関数を扱っていない。In と bn の計算は有限状態生成元をもつ群の exhaustive search・計算機支援証明（証明書アルゴリズム、付録Aの表計算）と相性がよく、computer-assisted proofs の文脈で読める可能性がある（論文自身は Lean や interval arithmetic には言及せず）。equational theories of words and monoids との接点は確認できず。",
+          "reading_guide": "前提知識：Nekrashevych の self-similar groups [10]（tree action, level stabilizer St, rigid stabilizer Rist, branch, section）、IMG と PCF 写像・臨界軌道・orbifold の基礎、Galois 理論と cyclotomic 拡大、二次体・Euclid orbifold 群の初歩。最初に読むべきは第1.1節の指数公式 In = [G^d_n : Hn] と Proposition 1.1、次に第1.2節の Theorem 1.2（branch-cycle lemma の使い方）、第2節の表で具体例を掴み、Theorem 2.1 と付録Aの再帰・断面表を確認する。第3節 Theorem 3.1 は独立に読める。Conjecture 1–3 と Proposition 4.1 は全体像のまとめとして最後に。全文精読は付録Aの計算が重いので、目的が「定数体と2指標の枠組み」なら第1節＋第2節＋Theorem 2.1 のステートメント、目的が「2次写像の分枝判定」なら第3節のみ、目的が「具体例の全レベル計算」なら付録Aを精読するのが効率的。",
+          "follow_up_questions": [
+            "Proposition 1.1 の「In 有界 ⟹ [C∞ : K] < ∞」は Fariña-Asategui [6, Theorem 2] に全面的に依存しているが、その定理の仮定（hyperbolic orbifold か否か、generic な t か、係数体の条件）は本論文の設定とどこまで一致するのか。",
+            "Theorem 2.1 の f∗ について、In = 2m_n と Gab_n ≃ (Z/2Z)^3 は付録Aのマーク付き再帰と断面表に基づくが、この計算で「全レベル」を保証する鍵はどの補題・不変量（回転 modulus の更新 (a0,b0,c0) ↦ (b0,2a0,2a0) など）で、計算機検証や有限証明書は使われているのか、それとも純粋に手計算か。",
+            "Conjecture 2（mixed regime で有限基底変更後に無限アーベル拡大）と Conjecture 3（[C∞ : K] < ∞ ⟺ In 有界）の関係について、bn 有界だが In 非有界の例で C∞ が有限になる可能性は論文のデータ（97件の ADD cohort、59 hyperbolic の分類）でどれだけ排除されているのか。また f∗ の k 回反復が mixed regime の次数 2^k の例を与えるという主張で、k を変えても C∞ の無限性は保たれるのか。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
