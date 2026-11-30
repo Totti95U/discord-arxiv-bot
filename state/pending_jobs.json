@@ -8911,10 +8911,11 @@
           "read_window_expired": false,
           "reading_memo_sent": true,
           "paper_thread_id": "1575835504954446006",
-          "qa_last_read_message_id": "1575836589177700424",
+          "qa_last_read_message_id": "1576899001721032815",
           "read_requested_at": "2026-11-27T11:27:30.716678+00:00",
           "reading_last_error": null,
-          "reading_memo_sent_at": "2026-11-27T11:27:42.067186+00:00"
+          "reading_memo_sent_at": "2026-11-27T11:27:42.067186+00:00",
+          "qa_last_error": null
         },
         "http://arxiv.org/abs/2611.30261v1": {
           "message_id": "1575462832949035010",
@@ -12759,6 +12760,1427 @@
           "message_id": "1576808664738562060",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
+          "read_requested": true,
+          "read_window_expired": false,
+          "reading_memo_sent": true,
+          "paper_thread_id": "1576975980017221693",
+          "qa_last_read_message_id": "1576975980017221693",
+          "read_requested_at": "2026-11-30T14:59:20.483243+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-11-30T14:59:32.535822+00:00"
+        }
+      },
+      "reading_memos": {
+        "http://arxiv.org/abs/2611.35390v1": {
+          "conclusion": "有限集合 A⊂Z が x(0)=1 を満たす弱タイル x を持つなら、同じく原点で1を取る周期的弱タイル y が存在することを示した論文（Theorem 1.1/1.2、Theorem 1.3 で y は x の1の冪根周波数だけを残して得られる）。非周期的な正規化弱タイルの例も与え、有限スペクトルの有理数性定理の別証明も得る。",
+          "main_claims": "主結果は Theorem 1.1（x(0)=1 の弱タイルから周期弱タイル y で y(0)=1 を作れる）と同値な Theorem 1.2（X(1)_A が空でなければ周期的点を含む）。Theorem 1.3 はより精密で、任意の x∈X_A が x(n)=1/|A|+Σ c_λ λ^n と一意展開され（Lemma 3.1）、Λ_x のうち1の冪根である周波数だけを残した y が X_A に入り、x(0)=1 なら y∈X(1)_A かつ周期的、さらに {n:x(n)=1}={n:y(n)=1} が周期的になることを主張する。Corollary 6.2 で周期は N_A=lcm{ord(ζ):P_A(ζ)=0, ζ は1の冪根} で与えられ、Corollary 7.1 で係数が非負（特に正定値）なら x 自身が周期的、Corollary 7.2 で有限スペクトル Λ は N_A^{-1}Z に入る（Fu–Song の結果の再導出）。Proposition 8.1 は gcd(A−A)=1 でも非周期的な正規化弱タイルが存在する例。新規性は、Hadamard 対の特別な構造に依存しない一般の弱タイルに対する Galois フィルタ + 半正定値行列比較の定式化と、その応用にあると著者は述べている（新規性の主張は Introduction と Section 4.2 に明記）。",
+          "method_outline": "1) A を min=0, max=M に正規化し、x−1/|A| が満たす有界線形漸化式から特性多項式 Q_A の単位円上の根による有限指数展開（Lemma 3.1）を得る。これは Akhmedov–Fulghesu の手法の援用。2) 周波数群 Γ のコンパクト双対 G 上に関数 f を構成し、x(n)=f(g^n) と表す。係数行列 R の 0⪯R⪯I が Fourier 係数の非負性から従う（Proposition 3.2）。3) Galois 群の各 σ に対し |σ(λ)|=1 の項だけ残す Galois フィルタ r_σ を定義。4) 双曲核 k_{s,M}(t)=sinh(st)/sinh(Mt) の正定値性と Schur 積定理を使い、根の関係式から行列等式（Lemma 4.4, 4.5）を導き、R⪯(1−c_A)I+c_A R_σ という比較不等式を得る（Proposition 4.6）。5) Følner 列で極限を取って点ごとの評価 c_A(1−f_σ)≤1−f を証明し、f=1 の点がフィルタで保存されることを示す（Lemma 4.7, Proposition 4.8）。別証明として帯状領域上の調和拡張と最小原理を用いる議論もある（Section 4.4）。6) 全 Galois 群についてフィルタを反復すると残る周波数はすべての共役が単位円上にあり、Kronecker の定理で1の冪根になる。これで周期弱タイル y が得られる（Section 5）。既存の道具は Schur 積定理・双曲核・Kronecker の定理・Pontryagin 双対・Følner 列で、新しい部分は一般の非負弱タイルに対する行列比較と Galois フィルタの反復。",
+          "research_connection": "論文に明記された接点: (a) combinatorics on words / 離散パターンとの直接の言及は確認できず。(b) symbolic dynamics は Section 9 で明示的に扱われ、X_A 上のシフトが係数座標で対角等長変換に共役になり（Proposition 9.1）、topological entropy が0、軌道閉包は回転系で一意エルゴード的・離散スペクトル（Proposition 9.3）、エルゴード測度は 2^{ℵ0} 個（Corollary 9.4）、周期点は Fix(σ^{N_A}) で射影 π が retraction（Proposition 9.5, 9.6）。(c) 弱タイルとスペクトル集合の関係（Lev–Matolcsi の Fuglede 予想への応用）が Introduction で明記。(d) 有限スペクトルの有理数性（Corollary 7.2）はスペクトル理論・数論的動力学寄りだが、arboreal Galois 表現や p 進的手法への言及は確認できず。(e) 計算機援証・Lean・Walnut への言及は確認できず。推測: 周波数の代数的整数性と Galois 共役の挙動を扱う点は arithmetic dynamics 的な発想と親和的だが、論文はその方向を明示的に展開していない。",
+          "reading_guide": "前提知識: フーリエ解析（Pontryagin 双対、Haar 測度）、代数体の Galois 理論と Kronecker の定理、半正定値行列と Schur 積定理、位相力学系（等長変換・一意エルゴード性）。最初に読むべきは Introduction の Theorem 1.3 と Section 3 の Lemma 3.1（指数展開）、次に Section 4.2 の Lemma 4.3–4.5 と Proposition 4.6（行列比較の心臓部）、そして Section 5 の反復。応用だけ興味があれば Section 6–7、力学系だけなら Section 9 を単独で読める。Theorem 4.7 の別証明（Section 4.4）は好みに応じて。全文精読は行列比較と Galois フィルタの両方を追う場合のみで、多くの読者には Theorem 1.3・Proposition 4.6・Lemma 4.7・Section 5・Section 9 に絞った部分精読を勧める。",
+          "follow_up_questions": [
+            "Theorem 1.3 の Galois フィルタで c_A(1−y_σ)≤1−x の定数 c_A は最良か、またフィルタ反復で定数はどう悪化するか。",
+            "Section 9 のシフト系のエルゴード測度の分類（Corollary 9.4）は、X(1)_A の構造や正定値弱タイルの周期性とどう関係するか。",
+            "Proposition 8.1 の非周期的例で、周期 20 の射影 y は具体的にどう書け、N_A との関係はどうなっているか。"
+          ]
+        }
+      },
+      "notification_sent": true,
+      "retry_count": 0,
+      "last_error": null,
+      "created_at": "2026-11-30T03:53:48.362835+00:00",
+      "updated_at": "2026-11-30T03:54:43.319260+00:00",
+      "finalized_at": "2026-11-30T03:54:43.319227+00:00"
+    },
+    {
+      "pipeline_id": "20261130T145702Z-d9413db5",
+      "window": "20261127",
+      "status": "completed",
+      "papers": [
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37919v1",
+          "entry_id": "http://arxiv.org/abs/2611.37919v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37919v1",
+          "title": "The maximum number of intersections of two pseudolinear polygons",
+          "summary": "In 1993, Dillencourt, Mount, and Saalfeld conjectured that, for two simple polygons in general position with odd numbers $m$ and $n$ of sides, the maximum number of intersections between their boundaries is $(m-1)(n-1)+2$. In 2026, Seo proved the conjecture using computational verification, while Ackerman gave a human-readable proof.\n  We settle a generalization of this conjecture proposed in 2022 by Ackerman, Keszegh, and Rote for pseudolinear polygons. In this setting, the sides of the polygons are supported by pseudolines in a common simple arrangement rather than by straight lines.",
+          "authors": [
+            "Egor Bakaev"
+          ],
+          "published": "2026-11-27T18:52:50+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37908v1",
+          "entry_id": "http://arxiv.org/abs/2611.37908v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37908v1",
+          "title": "Average-Case Hardness of the Subset Sum Problem in Groups of Units",
+          "summary": "We investigate the worst-case and average-case complexity of the subset sum problem (SSP) in finite abelian groups. We construct a family of composite integers $n_d$ such that solving random planted instances of SSP in the multiplicative group of units $U(n_d)$ is at least as hard as approximating the shortest independent vectors problem on worst-case $d$-dimensional lattices within a factor of $O(d\\ln^{3/2}d)$. We further show that SSP over this family of groups is NP-complete, even when restricted to instances with a prescribed number of increments, although positive instances within this restriction form a strongly generic set. Consequently, the decision problem admits a constant-time heuristic algorithm that is correct on a strongly generic set of inputs, whereas the corresponding planted search problem is hard on average under a worst-case lattice hardness assumption.",
+          "authors": [
+            "Alexander Ushakov"
+          ],
+          "published": "2026-11-27T18:49:55+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37907v1",
+          "entry_id": "http://arxiv.org/abs/2611.37907v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37907v1",
+          "title": "Commuting conditional coproducts of nilpotent pro-Lie groups",
+          "summary": "In recent works of the literature, the special behaviour of coproducts in the categories of profinite abelian groups, locally compact abelian groups and abelian pro-Lie groups has been investigated. In the category of abelian pro-Lie groups one can formulate the notion of conditional coproduct, which agrees with that of cartesian product. An obstruction arises when we consider nonabelian topological groups, since the images of distinct factors of a cartesian product must commute. The notion of commuting conditional coproduct allows us to extend the abelian result to nonabelian pro-Lie groups, with particular attention to nilpotent pro-Lie groups of class at most two. We also describe the behaviour of semidirect products under cartesian products and recall a Fitting-type lemma for pro-Lie groups.",
+          "authors": [
+            "Francesco G. Russo"
+          ],
+          "published": "2026-11-27T18:49:30+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37903v1",
+          "entry_id": "http://arxiv.org/abs/2611.37903v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37903v1",
+          "title": "A counterexample to the conjecture on single-chain Newton polytopes of Postnikov-Stanley polynomials",
+          "summary": "The Postnikov-Stanley polynomial $D_u^w$ of two permutations $u \\le w$ in the Bruhat order on $S_n$ is a weighted sum over the saturated chains from $u$ to $w$; it has a single-chain Newton polytope (SCNP) if one chain already yields all of its monomials. An, Tung, and Zhang conjectured that for a given $w \\in S_n$, there is a polynomial $D_u^w$ without SCNP if and only if $w$ contains the pattern 4231, and likewise for $u$ and the pattern 1324. We show that the conjecture fails at $n=6$: for $u=214365$ and $w=541632$ the polynomial $D_u^w$ does not have SCNP, yet $w$ avoids 4231. By computer, for all $n \\le 10$ the permutations $w$ which admit a failure are exactly those containing one of eight patterns, of sizes 4, 6, 7, 7, 10, 10, 10, 10; the search at $n=11$ finds no further minimal pattern. Towards a mechanism, we show that two chains whose labels differ by a shift of one position are never comparable, and that such pairs can arise by moving one step of a chain from its beginning to its end; this explains the example $1324 \\le 4231$ completely and the other examples in part. The computations were performed with the AI system Claude; the counterexample was re-verified by using the built-in Bruhat order of SageMath.",
+          "authors": [
+            "Kian C. Shah"
+          ],
+          "published": "2026-11-27T18:46:49+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37890v1",
+          "entry_id": "http://arxiv.org/abs/2611.37890v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37890v1",
+          "title": "An evaluation of spectral zeta functions of metric graphs at any integer argument",
+          "summary": "Let $Γ$ be any finite metric graph, possibly with loops and multiple edges, with underlying combinatorial graph $G_{0}$, and let $ζ_Γ$ be the spectral zeta function of the Laplacian on $Γ$ with standard vertex conditions. Then for every positive integer $n$ we prove an exact, closed form evaluation of $ζ_Γ(n)$ as a ratio of weighted sums over the spanning forests of $G_{0}$ with at most $n+1$ components, where the weights are products of edge lengths with coefficients built from Bernoulli numbers. The evaluation comes from a limit theorem, in which the suitably normalized characteristic polynomials of the graphs obtained by subdividing the edges of $Γ$ converge to the zeta-regularized determinant $\\text{\\rm det}(Δ_Γ+x)$. In the case $Γ$ is a dipole graph with two edges of equal length, the evaluation reduces to Euler's computation of the special values of the Riemann zeta function at the even integers. In recent work, Kurasov and Sarnak showed that, for rationally independent edge lengths, the spectrum of the Laplacian on $Γ$ spans an infinite-dimensional vector space over $\\mathbb{Q}$, and they expect, conditionally on Schanuel's conjecture, that the eigenvalues are algebraically independent, hence that the field they generate has infinite transcendence degree. Nonetheless, we derive a precise formula for $ζ_Γ(n)$ as the value of a homogeneous rational function of degree $2n$ in the edge lengths, with coefficients in $\\mathbb{Q}$ determined by $G_{0}$.",
+          "authors": [
+            "Jay Jorgenson",
+            "Anders Karlsson",
+            "Lejla Smajlović"
+          ],
+          "published": "2026-11-27T18:37:32+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37864v1",
+          "entry_id": "http://arxiv.org/abs/2611.37864v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37864v1",
+          "title": "Solution to a problem on sequences of clique isolation numbers",
+          "summary": "For any positive integer $k$ and any $n$-vertex graph $G$, let $ι(G,k)$ denote the $k$-clique isolation number of $G$, that is, the size of a smallest subset $D$ of the vertex set of $G$ such that the closed neighbourhood $N[D]$ of $D$ intersects the vertex sets of the $k$-cliques contained by $G$ (equivalently, $G-N[D]$ contains no $k$-clique). Thus, $ι(G,1)$ is the domination number of $G$, and $ι(G,2)$ is the vertex-edge domination number of $G$. We solve the following problem, posed by Fenech, Kaemawichanurat and the present first author [Discrete Math.~343 (2020), 111879]. Which integer sequences can be realized as $ι(G,1), \\dots, ι(G,k)$ for some graph $G$? We show that for any integer sequence $a_1, \\dots, a_k$, a graph $G$ with $(ι(G,1), \\dots, ι(G,k)) = (a_1, \\dots, a_k)$ exists if and only if $a_1 \\geq \\dots \\geq a_k \\geq 0$. We also explicitly show that each realization is attained by a connected graph unless $a_2 = 0$ and $a_1 \\geq 2$.",
+          "authors": [
+            "Peter Borg",
+            "Alexander Farrugia"
+          ],
+          "published": "2026-11-27T18:21:53+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37859v1",
+          "entry_id": "http://arxiv.org/abs/2611.37859v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37859v1",
+          "title": "Pairwise incomparable and uncomplemented families",
+          "summary": "In 1976 Hilton proved that whenever families $\\mathcal{A}_1, \\mathcal{A}_2\\subseteq2^{[n]}$ are uncomplemented (i.e. $\\bar{A}\\not\\in \\mathcal{A}_i$ for $A\\in \\mathcal{A}_i$) and pairwise incomparable (i.e. if $A\\in \\mathcal{A}_i$ and $B\\in \\mathcal{A}_j$ for $i\\neq j$, then $A\\not\\subseteq B$ and $B\\not\\subseteq A$), then necessarily $|\\mathcal{A}_1|+|\\mathcal{A}_2|\\leq 2^{n-1}$. He then conjectured that extending this to $k$ families $\\mathcal{A}_1\\ldots ,\\mathcal{A}_k$ would lead to $\\sum_{i=1}^{k}|\\mathcal{A}_i|\\leq 2^{n-1}$. We prove this conjecture, and show that if at least three of the families are non-empty then in fact $\\sum_{i=1}^{k}|\\mathcal{A}_i|\\leq 2^{n-1}-1$, which is tight whenever $3\\leq k\\leq n$. Finally we show, again for $k \\ge 3$, that if for every $i\\not=j$ there is a complementary pair between $\\mathcal{A}_i$ and $\\mathcal{A}_j$, then $\\sum_{i=1}^k|\\mathcal{A}_i|\\leq 2^{n-1}-2$.",
+          "authors": [
+            "Julia Böttcher",
+            "Pedram Noohi",
+            "Jozef Skokan",
+            "John Talbot"
+          ],
+          "published": "2026-11-27T18:15:27+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37848v1",
+          "entry_id": "http://arxiv.org/abs/2611.37848v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37848v1",
+          "title": "The additive triple spectrum in F_3^N",
+          "summary": "For subsets $A,B\\subseteq\\mathbb F_3^n$ of sizes $s,t$, respectively, let $r(A,B,B)$ be the number of ordered triples $(a,b,b')\\in A \\times B\\times B$ satisfying $a+b=b'$. The additive triple spectrum $r_n(s,t)$ is the set of all values of $r(A,B,B)$ attained by such pairs of sets.\n  We determine the minimum of the spectrum for $s\\le2\\cdot3^{n-1}$ and the maximum for $s\\ge3^{n-1}$, and characterize when the upper bound $st$ is attained. We also show that for certain choices of $n,s$ and $t$, a block of consecutive values is always missing in the spectrum. Using subspaces and Sidon sets, we construct attainable values between the endpoints. For Schur triples, we determine the minimum for $t\\le2\\cdot3^{n-1}$ and the maximum for $t\\ge3^{n-1}$. We also extend our endpoint results to fields of odd prime power order.",
+          "authors": [
+            "Laura Johnson",
+            "Ananthakrishnan Ravi"
+          ],
+          "published": "2026-11-27T18:09:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37827v1",
+          "entry_id": "http://arxiv.org/abs/2611.37827v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37827v1",
+          "title": "Reoptimization in the dynamic and stochastic knapsack problem: from near-optimality to distributional equivalence",
+          "summary": "We study a dynamic and stochastic knapsack problem in which a decision maker is sequentially presented with $T$ items with unit rewards and independent weights drawn from a nonnegative distribution satisfying mild regularity conditions near zero. The decision maker seeks to maximize the expected number of selected items while satisfying a capacity constraint and making terminal decisions as soon as each item's weight is revealed. We study a reoptimized heuristic and compare its total number of selections with that of the optimal dynamic programming policy. We show that the two totals converge to the same normal limiting distribution, after standard centering and scaling. By contrast, another asymptotically optimal heuristic considered in the literature has strictly larger asymptotic variance and a different, non-Gaussian limiting distribution. These results give a finer, distributional basis for comparing policies that are otherwise first-order indistinguishable asymptotically.",
+          "authors": [
+            "Alessandro Arlotto",
+            "Yun-Tung Kuo",
+            "Xinchang Xie"
+          ],
+          "published": "2026-11-27T17:51:49+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37821v1",
+          "entry_id": "http://arxiv.org/abs/2611.37821v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37821v1",
+          "title": "On the Novikov cohomology of HNN extensions",
+          "summary": "Let $G$ be a group of type $\\mathrm{FP}$ and let $φ\\colon G \\to \\mathbb Z$ be a non-trivial character. We prove that if the top-dimensional cohomology of $G$ with coefficients in the Novikov ring $\\widehat{\\mathbb Z G}^φ$ vanishes, then $\\mathrm{hd}(\\ker φ) = \\mathrm{hd}(G) - 1$. We apply this result to characterise splittings of a torsion-free one-relator group $G$ via its Novikov cohomology: $G$ splits as an ascending HNN extension of a free group dual to a map $φ\\colon G \\to \\mathbb Z$ if and only if $\\operatorname{H}^2(G; \\widehat{\\mathbb Z G}^φ) = 0$. This generalises a result of Brown for two-generator one-relator groups. We also prove that a group $G$ of deficiency one satisfying the Atiyah conjecture splits as an ascending HNN extension over a finitely generated free base group if and only if $Σ(G) \\neq \\varnothing$, where $Σ(G)$ is the classical Bieri--Neumann--Strebel invariant of $G$. This confirms a conjecture of Bieri for groups satisfying the Atiyah conjecture.",
+          "authors": [
+            "Sam P. Fisher",
+            "Marco Linton"
+          ],
+          "published": "2026-11-27T17:49:11+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37813v1",
+          "entry_id": "http://arxiv.org/abs/2611.37813v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37813v1",
+          "title": "Asymptotics for the rectangle and box partition functions",
+          "summary": "In this paper, we study the box partition function $p(m_1,\\ldots,m_d)$ that counts the multisets of boxes with positive integer side lengths that admit an axis-parallel partition of the integer-sided box $[0,m_1]\\times\\cdots\\times[0,m_d]$, where two partitions are indistinguishable if they consist of the same multiset of boxes up to coordinate permutations. For every $d\\ge1$, we derive the asymptotics of $p(m_1,\\ldots,m_{d-1},n)$ as $n$ approaches infinity. In particular, this resolves the recent conjecture by the first and the third authors concerning the asymptotic behaviour of rectangle partition function $p(m,n)$. We also establish the logarithmic asymptotics of the box partition function when several side lengths grow as fixed positive powers of a common parameter.",
+          "authors": [
+            "Krystian Gajdzica",
+            "Robin Visser",
+            "Maciej Zakarczemny",
+            "Błażej Żmija"
+          ],
+          "published": "2026-11-27T17:42:23+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37811v1",
+          "entry_id": "http://arxiv.org/abs/2611.37811v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37811v1",
+          "title": "The reversal symmetry of height in the stable Tamari lattice",
+          "summary": "The stable Tamari lattice, introduced by Chau et al. (arXiv:2610.39257), is a partial ordering of sequences of nonnegative integers. We study a particular symmetry of the height generating function $f_{\\mathbf{b}}(t)$, which gives the height distribution for all intervals in the lattice with a fixed top element $\\mathbf{b}$. It has been conjectured that the function is invariant under reversal of this top sequence. We associate each element under $\\mathbf{b}$ with a unique ID vector, whose weight is related to interval height by a simple formula. We then construct a height-preserving bijection from ID vectors under $\\mathbf{b}$ to ID vectors under the reversal of $\\mathbf{b}$ to show the symmetry of the height generating functions.",
+          "authors": [
+            "Kiran Mathew"
+          ],
+          "published": "2026-11-27T17:40:53+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37803v1",
+          "entry_id": "http://arxiv.org/abs/2611.37803v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37803v1",
+          "title": "Stability for $K_{2}$ functor of simply-laced Chevalley groups over Laurent polynomial rings",
+          "summary": "This article is devoted to establishing stability theorems for the $K_{2}$-functor of Chevalley groups $G(Φ,-)$ of simply-laced type root systems $Φ$ over Laurent polynomial extensions of a Noetherian domain. As an application, we obtain a $K_2$-homotopy invariance property for Laurent polynomial rings.",
+          "authors": [
+            "Chandan Bhaumik"
+          ],
+          "published": "2026-11-27T17:37:04+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37797v1",
+          "entry_id": "http://arxiv.org/abs/2611.37797v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37797v1",
+          "title": "On the inverse Galois problem for domination polynomials",
+          "summary": "The classical inverse Galois problem asks whether every finite group occurs as the Galois group of a polynomial over $\\mathbb{Q}$. A more restrictive problem arise when the defining polynomial is required to come from a prescribed combinatorial construction.\n  In this paper we investigate this problem for domination polynomials of graphs. We show that complete graphs realize the groups $(\\mathbb{Z}/n\\mathbb{Z})^\\times$, while stars realize $S_n$ for $n\\not\\equiv5\\pmod6$ and $\\mathbb{Z}/2\\mathbb{Z}\\times S_{n-2}$ for $n\\equiv5\\pmod6$. Oboudi's factorization of sunlike graphs then propagates these realizations to infinitely many trees. We place this construction in a more general framework based on irrelevant edges between domination-covered vertices, which provides connected realizations of products and yields, among other examples, $(\\mathbb{Z}/2\\mathbb{Z})^4$ and $D_5\\times\\mathbb{Z}/2\\mathbb{Z}$. Then, we relate the inverse Galois problem to Oboudi's conjecture on domination polynomials with real roots: using the fact that a polynomial with Galois group of odd order has only real roots, we prove that Oboudi's conjecture would rule out the realization of any nontrivial finite group of odd order as the Galois group of a domination polynomial. In particular, realizing $\\mathbb{Z}/3 \\mathbb{Z}$, or indeed any nontrivial finite group of odd order, would disprove the conjecture. Finally, for comparison, we prove that the elementary abelian $3$-groups $(\\mathbb{Z}/3\\mathbb{Z})^m$ occur as Galois groups of chromatic polynomials for every $m\\geq0$. More generally, we prove that every chromatically realizable group $Γ$ gives connected realizations of $Γ\\times (\\mathbb{Z}/2\\mathbb{Z})^n\\times (\\mathbb{Z}/3\\mathbb{Z})^m$ for all $n,m\\geq0$.",
+          "authors": [
+            "José Luis Cosme-Álvarez",
+            "Adrian Zenteno"
+          ],
+          "published": "2026-11-27T17:30:35+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37789v1",
+          "entry_id": "http://arxiv.org/abs/2611.37789v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37789v1",
+          "title": "A power lower bound for the Hilbert numbers of planar polynomial vector fields",
+          "summary": "For every sufficiently large integer $D$ we construct a real planar polynomial vector field of degree at most $D$ with at least a constant multiple of $D^{2.221004}$ hyperbolic limit cycles. In particular, the Hilbert numbers grow at least like a power of the degree with an exponent larger than $2$.",
+          "authors": [
+            "Jihao Liu",
+            "Chaoyang Qin",
+            "Xiaoming Sun"
+          ],
+          "published": "2026-11-27T17:22:13+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37780v1",
+          "entry_id": "http://arxiv.org/abs/2611.37780v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37780v1",
+          "title": "Deletion formulas for matroid invariants under convolution and inversion",
+          "summary": "Deletion formulas express an invariant of a matroid in terms of the same invariant for the deletion and the contraction by the element, and they are among the main tools for computing and comparing matroid invariants. Such formulas are known for the characteristic polynomial, for the Kazhdan-Lusztig and $Z$-polynomials and their inverses, and for the Chow and dual Chow polynomials. The proofs, however, are separate, and the stories are disjoint. We retell them from the perspective of the incidence algebra of the lattice of flats. We prove a deletion theorem for convolution of functions and a deletion theorem for inverses. They recover the known formulas and produce new ones for the left augmented dual Chow polynomial $\\mathrm{G}^*$ and the right augmented Chow polynomial $\\mathrm{F}$. From the latter, we deduce a new proof of $γ$-positivity of $\\mathrm{F}$. Finally, we give counterexamples to log-concavity for the right augmented Chow polynomial and the $Z$-polynomial.",
+          "authors": [
+            "Tommaso Faustini",
+            "Nutan Nepal"
+          ],
+          "published": "2026-11-27T17:17:53+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37757v1",
+          "entry_id": "http://arxiv.org/abs/2611.37757v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37757v1",
+          "title": "An Alon-Tarsi Analogue Of Ohba's Theorem",
+          "summary": "Ohba proved that joining a graph $G$ to a large enough clique $K_k$ produces a chromatic-choosable graph. We study the same question for the Alon-Tarsi number: let $f(G)$ be the least $k$ with $\\mathrm{AT}(G\\vee K_k)=χ(G)+k$. We show that $f(G)$ is always finite, that $f(G)\\le n^2/8$ for every $n$-vertex graph, tight up to an additive $O(n)$, and that with high probability $f(G(n,1/2))=(\\frac12+o(1))\\,n\\log_2 n$. Thus quadratically many universal vertices may be needed, as for DP-colouring and unlike list colouring.\n  Our main structural result is that, for a uniquely $χ$-colourable graph $G$, the whole family $G\\vee K_k$ is governed by a single multigraph $M_G$ on $χ$ vertices: $f(G)=\\max\\{0,\\mathrm{AT}(M_G)-χ\\}$. Combined with the constant term identities of Dyson and Morris, this gives exact values of $f$ for bipartite graphs and for complete multipartite graphs in which all parts but one have the same size. For complete tripartite graphs we determine $f$ up to an additive error of at most one. The proofs remove the universal vertices with the dual Cauchy identity for Schur functions and then use Lagrange interpolation on the colour classes.",
+          "authors": [
+            "Witold Sikora"
+          ],
+          "published": "2026-11-27T16:59:04+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37742v1",
+          "entry_id": "http://arxiv.org/abs/2611.37742v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37742v1",
+          "title": "ProofVMM: A Maturity Model for Auditing Lean Proofs",
+          "summary": "Interactive theorem provers such as Lean~4 verify whether a proof term inhabits its formal type, yet they do not check whether that type matches the intended source claim or whether auxiliary proofs advance a target theorem. We introduce \\textbf{ProofVMM} (the Proof Verification Maturity Model), a five-tier framework ($L_0$--$L_4$) with four transition gates that separates automated verification status ($L_{\\mathrm{tech}}$) from audited semantic faithfulness ($L_{\\mathrm{cred}}$), defining the \\emph{Compile--Faithfulness Gap} as $Δ= L_{\\mathrm{tech}} - L_{\\mathrm{cred}}$, and that propagates maturity across a dependency graph. Applying ProofVMM to the 10-mission \\emph{Prove2Me} campaign (aiming to multiply integers faster than $O(n \\log n)$ time) reveals that whilst 5 missions display a \\texttt{Proved} status with zero open leaves, only 3 establish full-scope claims while the other 2 verify fixed-constant special cases. An interactive session with \\texttt{DeepSeek V4.1 Flash} on an open frontier target further produces 21 kernel-checked auxiliary theorems that leave the target leaf untouched, exposing totalisation traps, mis-indexed specifications, and scope mismatches. ProofVMM turns binary \\texttt{Proved} labels into an auditable breakdown of what has actually been established.",
+          "authors": [
+            "Gustas Mickus",
+            "Linas Petkevicius"
+          ],
+          "published": "2026-11-27T16:52:07+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37709v1",
+          "entry_id": "http://arxiv.org/abs/2611.37709v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37709v1",
+          "title": "Bernoullicity of unique equilibrium measures and differentiability of the pressure",
+          "summary": "Let $G$ be a countable amenable group, let $X$ be a subshift of $A^G$, and let $φ\\in C(X)$. According to the thermodynamic formalism, equilibrium measures for $φ$ correspond to supporting hyperplanes for the topological pressure functional at $φ$. As a consequence, $φ$ has a unique equilibrium measure if and only if the pressure functional is differentiable at $φ$ in the sense of Gateaux, meaning that all its directional derivatives exist at $φ$.\n  This paper provides a corresponding characterization of when a unique equilibrium measure is Bernoulli, meaning that the resulting shift system is measure theoretically isomorphic to a Bernoulli shift. If $φ$ has a unique equilibrium measure, then this measure is Bernoulli only if the pressure functional is differentiable at $φ$ in the stronger sense of Fréchet when we perturb $φ$ by continuous functions lying in a certain dense subpace of $C(X)$, where Fréchet differentiability is understood with respect to a natural seminorm on that dense subspace. For a class of subshifts that we refer to as `d-bar-stable', this condition is sufficient as well as necessary.\n  We derive this result via equivariant analogs of some transportation-entropy inequalities from the theory of measure concentration. We then illustrate it with applications to the d-bar-continuity of equilibrium measures as functions of parameters and to proving Bernoullicity for a class of equilibrium measures arising in statistical mechanics.",
+          "authors": [
+            "Tim Austin"
+          ],
+          "published": "2026-11-27T16:30:01+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37707v1",
+          "entry_id": "http://arxiv.org/abs/2611.37707v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37707v1",
+          "title": "Counterexamples to the List Total Colouring Conjecture from any regular graph",
+          "summary": "Noel recently disproved the List Total Colouring Conjecture by exhibiting a cubic graph of order $20$ with total chromatic number $4$ and list total chromatic number $5$. We show that such a counterexample is a particular instance of a much broader construction, which produces counterexamples from any $t$-regular graph, for every $t\\geq 3$. More precisely, replacing each vertex of a $t$-regular graph $G$ with a copy of $K_{t-1,t}$ and joining corresponding terminals yields a $t$-regular graph $R_t(G)$ with total chromatic number $t+1$ and list total chromatic number $t+2$. Consequently, there are infinitely many regular counterexamples of every degree at least three. Moreover, they can be chosen to be bipartite.",
+          "authors": [
+            "Wouter Cames van Batenburg",
+            "Jan Goedgebeur",
+            "Giuseppe Mazzuoccolo",
+            "Pietro Negrini"
+          ],
+          "published": "2026-11-27T16:28:09+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37698v1",
+          "entry_id": "http://arxiv.org/abs/2611.37698v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37698v1",
+          "title": "Largest element orders do not characterize finite simple groups",
+          "summary": "For every odd prime $p$ and every positive integer $k$, we construct two nonisomorphic nonabelian simple groups of Lie type in characteristic $p$ with the same order and the same $k$ largest distinct element orders. The groups are ${\\rm PSp}_6(q)$ and $Ω_7(q)$, where $q=p^{2^k}$. Thus the order together with any fixed number of largest element orders does not characterize all finite nonabelian simple groups.",
+          "authors": [
+            "Jinbao Li",
+            "Wujie Shi",
+            "Yong Yang"
+          ],
+          "published": "2026-11-27T16:21:40+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37697v1",
+          "entry_id": "http://arxiv.org/abs/2611.37697v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37697v1",
+          "title": "LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration",
+          "summary": "Runtime safety monitors make safety-critical decisions during human-robot collaboration, yet their decision logic is typically implemented as conventional software and validated primarily through testing and simulation. We present LeanSafeHRC, a modular Lean 4 framework that formalizes runtime monitoring as an executable pipeline from runtime observations and safety configurations to qualitative risk assessment, verified policy evaluation, canonical action selection, and monitor execution. Machine-checked proofs establish policy soundness, deterministic and risk-responsive behaviour, prevention of unsafe continuation, and minimal intervention. A representative collaborative assembly case study demonstrates direct execution of the verified monitor across proximity, velocity, force, and emergency scenarios. The results show that executable runtime monitoring and interactive theorem proving can be integrated within a single Lean 4 development, providing rigorous correctness guarantees for safety-critical human-robot collaboration.",
+          "authors": [
+            "Adnan Rashid"
+          ],
+          "published": "2026-11-27T16:21:19+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37696v1",
+          "entry_id": "http://arxiv.org/abs/2611.37696v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37696v1",
+          "title": "Collapse of propagation failure and explicit traveling waves for bistable lattice equations",
+          "summary": "The propagation failure phenomenon in bistable lattice equations connects spatial discreteness and weak diffusion to the large number of stationary patterns and the inability of waves to move. We show that there naturally exist bistable lattice equations that do not admit propagation failure for intermediate values of diffusion parameters. The collapse of propagation failure is connected with the existence of a continuum of pinned waves and a continuum of bounded nonmonotone stationary solutions. It also enables us to find explicit traveling waves of families of bistable lattice equations.",
+          "authors": [
+            "Jakub Hesoun",
+            "Petr Stehlík",
+            "Jonáš Volek"
+          ],
+          "published": "2026-11-27T16:21:14+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37666v1",
+          "entry_id": "http://arxiv.org/abs/2611.37666v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37666v1",
+          "title": "Bounded Twin-Width Refinement of Triangulations",
+          "summary": "We prove that any triangulation $\\mathcal{T}$ with size $|\\mathcal{T}|$ of a $d$-dimensional manifold can be refined to a triangulation $\\mathcal{T}^\\ast$ of the same manifold, with size $|\\mathcal{T}^\\ast| \\leq 2d \\cdot |\\mathcal{T}| \\cdot \\log_2 |\\mathcal{T}|$ and dual graph $Γ(\\mathcal{T}^\\ast)$ of twin-width at most four. The construction is based on work of Bergé, Bonnet, and Déprés, who showed that any $(\\geq 2 \\log_2 n)$-subdivision of an $n$-vertex graph has twin-width at most four.",
+          "authors": [
+            "Édouard Bonnet",
+            "Kristóf Huszár"
+          ],
+          "published": "2026-11-27T16:03:14+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37654v1",
+          "entry_id": "http://arxiv.org/abs/2611.37654v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37654v1",
+          "title": "The dynamics of cyclic snap on polygons",
+          "summary": "We examine the limiting behavior of polygon cyclic snapping, an operation inspired by the midpoint iteration. We show that every N-gon converges under cyclic snap to a weighted sum of the initial vertices and that the rate of convergence slows asymptotically as the number of vertices grows.",
+          "authors": [
+            "Nicolas Jose Alvarez",
+            "Jiaxuan Chen",
+            "Anna Dietrich",
+            "Steven J. Miller",
+            "Uihyeon Lee",
+            "Max Weinreich",
+            "Chenzixi Zhao"
+          ],
+          "published": "2026-11-27T15:56:04+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37651v1",
+          "entry_id": "http://arxiv.org/abs/2611.37651v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37651v1",
+          "title": "A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq",
+          "summary": "CPU scheduling determines which runnable process receives the processor and directly affects system responsiveness, fairness, and overall performance. Although many scheduling policies have been extensively studied and implemented, their correctness is typically justified through informal reasoning, examples, or simulations rather than machine-checked proofs. Existing formal verification efforts also focus predominantly on real-time scheduling, leaving general-purpose scheduling policies comparatively underexplored. This paper formalizes six general-purpose scheduler policies in Rocq: FIFO, SJF, Lottery, MLFQ, Stride, and CFS. By policy, we mean the rule used to choose the next runnable process and, for state-transforming models, update scheduler state. Beyond formalizing the schedulers individually, we compare their verified properties and identify recurring proof patterns across scheduler families. FIFO, SJF, Stride, and list-based CFS share a minimum-key proof pattern, MLFQ follows a layered-priority proof pattern, and Lottery follows a ticket-interval proof pattern. We formalize these proof patterns in Rocq, enabling proof reuse while allowing each scheduler to retain its own mathematical model. To the best of our knowledge, this work provides the first interactive-theorem-prover formalizations of MLFQ, Lottery, and Stride schedulers, together with CFS-style virtual-runtime scheduling as standalone general-purpose scheduler policies. We also include a CFS variant based on Rocq's verified red-black-tree library. The entire development is checked by Rocq without unfinished proofs or additional trusted assumptions, i.e., every theorem is accepted by the Rocq kernel.",
+          "authors": [
+            "Arooj Fatima",
+            "Saad Saghir Minhas",
+            "Adnan Rashid"
+          ],
+          "published": "2026-11-27T15:53:41+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37649v1",
+          "entry_id": "http://arxiv.org/abs/2611.37649v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37649v1",
+          "title": "Graph reductions and the topology of flag complexes",
+          "summary": "Ivashchenko's transformations characterise the graphs whose clique complexes are contractible. A graph is strong I-contractible if it reduces to one vertex by deleting vertices and edges. At each step the neighbours of the vertex, or the common neighbours of the endpoints of the edge, must induce a strong I-contractible graph. Write $\\mathfrak{I}_S$ for this family. We show that $14$ is the least order of an I-contractible graph outside $\\mathfrak{I}_S$ and also the least number of vertices of a contractible, non-collapsible flag complex. Our example attains both bounds. Its clique complex has no free face, yet adding one edge to the graph gives a member of $\\mathfrak{I}_S$. Since the common neighbours of its endpoints induce a path, the new edge can be deleted admissibly. If contractibility is weakened to acyclicity over $\\mathbb{F}_2$, the minimum order outside $\\mathfrak{I}_S$ drops to $13$. There are exactly three examples of that order up to isomorphism, each with first integral homology $\\mathbb{Z}/3$. They also attain the least number of vertices of a flag complex with odd torsion in first homology. These three graphs disprove the acyclicity assertion of Conjecture 14 of Dochtermann, Espinoza, Frías-Armenta and Hernández. The graph of order $14$ and its one-edge extension disprove the remaining assertion and Conjecture 15, respectively. The lower bounds follow from an enumeration of connected graphs through order $13$. Among $K_4$-free graphs of order $14$, exactly eight isomorphism classes are I-contractible and lie outside $\\mathfrak{I}_S$.",
+          "authors": [
+            "Jesús F. Espinoza",
+            "Martín Eduardo Frías-Armenta",
+            "Rosalía G. Hernández-Amador",
+            "Héctor A. Hernández-Hernández"
+          ],
+          "published": "2026-11-27T15:53:24+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37638v1",
+          "entry_id": "http://arxiv.org/abs/2611.37638v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37638v1",
+          "title": "On the dynamics of two vortices in a domain",
+          "summary": "We study the dynamics of two point vortices in a bounded, finitely connected planar domain $D$. The global structure of the energy levels is governed by two properties: the opposite of the Hamiltonian is strictly plurisubharmonic whatever the signs of the intensities, whereas the energy levels are compact only when the intensities have opposite signs. In the opposite-sign problem, every regular energy level is a closed, Stein fillable contact $3$-manifold, and almost every energy level carries a periodic orbit. In the same-sign problem, the energy levels have one end per boundary component of $D$, at quadruple collisions of the vortices with their images across $\\partial D$; yet the flow is complete, and these collisions are not even approached asymptotically. We then analyse three perturbative regimes --- near interior binary collisions, near the boundary of $D$, and near quadruple collisions, which we desingularize by a quasi-homogeneous blow-up --- and obtain in each of them periodic orbits and invariant tori carrying quasi-periodic motions. A dipole (opposite intensities) behaves differently: at leading order, it moves along straight lines and reflects on $\\partial D$ like a billiard ball, up to an explicit shift along the boundary. Finally, in the same-sign problem at high energy, the energy levels are of contact type and, when the Robin function has a single critical point (for instance in strictly convex domains), they carry a Birkhoff annulus of section, whose return map is a twist map.",
+          "authors": [
+            "Jacques Féjoz",
+            "Qun Wang"
+          ],
+          "published": "2026-11-27T15:46:49+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37621v1",
+          "entry_id": "http://arxiv.org/abs/2611.37621v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37621v1",
+          "title": "Sharp bounds and interlacing for linear combinations of Eulerian-type polynomials",
+          "summary": "The Eulerian polynomials $A_n(x)$ count permutations of $\\{1,2,\\ldots,n\\}$ by descents. For $n\\ge3$, write $$ A_n+bA_{n-1}+cA_{n-2} =(A_n-cxA_{n-2})+\\bigl(bA_{n-1}+c(1+x)A_{n-2}\\bigr). $$ The summands are symmetric polynomials in degrees $n-1$ and $n-2$. To study the zeros of $A_n-cxA_{n-2}$, we use the operators $\\mathcal L_s=(z^2-1)\\frac{d}{dz}+sz$.\n  Let $F$ and $G$ have the same degree $d\\ge2$ and be both even or both odd. Suppose $F(1)=0$ and their zeros are simple and lie in $[-1,1]$ and $(-1,1)$, respectively. If their positive zeros alternate strictly, so do those of $\\mathcal L_μF$ and $\\mathcal L_νG$ whenever $ν>0$ and $0\\leν-μ\\le2$. This range is sharp uniformly in $ν>0$. We determine when $A_n-cxA_{n-2}$ has only simple real zeros, proving Zhang's conjecture, and when $(1+x)A_n+kxA_{n-1}$ is Hurwitz stable. We also prove the real-rootedness of the descent polynomial of $(n-3)$-stack-sortable permutations for $n\\ge4$. A residue criterion gives sharp real-rootedness bounds for three-term combinations in five Eulerian and Narayana families. For cycle-weighted Eulerian polynomials $A_n(x;q)$, we determine when $A_n(x;q)+b_iA_{n-1}(x;q)-cxA_{n-2}(x;q)$ forms a fully interlacing row as $b_i$ increases. For $q>0$, the $q$-Eulerian transformation sends every nonzero nonnegative combination of $t^{n-j}(1+t)^j$, $0\\le j\\le n$, to a real-rooted polynomial for all $n\\ge1$ if and only if $q\\ge1$.",
+          "authors": [
+            "Shi-Mei Ma"
+          ],
+          "published": "2026-11-27T15:36:44+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37603v1",
+          "entry_id": "http://arxiv.org/abs/2611.37603v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37603v1",
+          "title": "The Growth Constant for Multichains in Young's Lattice",
+          "summary": "Azam and Richmond (arXiv:2107.09149) showed that, over the partitions $λ$ of $n$ with exactly $k$ parts, the average size of the interval $[\\emptyset,λ]$ in Young's lattice grows like $G_k n^k$, with $G_k$ a weighted sum over an interval of partitions. We give a short proof that does not use their recursion, with an error term, and for multichains $λ\\supseteq μ^1 \\supseteq \\dots \\supseteq μ^{m-1}$ of any length: the average number of them below $λ$ is $G^{(m)}_k n^{(m-1)k}(1+O(1/n))$, where $G^{(m)}_k$ is a weighted sum over the standard Young tableaux of the $m \\times k$ rectangle. For $k=2$ the constant has a closed form.",
+          "authors": [
+            "Jan Snellman"
+          ],
+          "published": "2026-11-27T15:25:37+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37599v1",
+          "entry_id": "http://arxiv.org/abs/2611.37599v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37599v1",
+          "title": "Signless Laplacian Spectral Extremal Problems for Graphs with Prescribed Integrity and Bounded Connectivity",
+          "summary": "Let $\\I(G)=\\min_{S\\subseteq V(G)}\\{|S|+ψ(G-S)\\}$ denote the vertex integrity of a graph $G$, where $ψ(G-S)$ is the order of a largest component of $G-S$. We determine the unique graph maximizing the signless Laplacian spectral radius among connected graphs of order $n$ with integrity at most $t$, and also under the simultaneous constraint that the vertex-connectivity is at most $k$. In the unrestricted case the extremal graph is $F_{n,t}=K_{t-1}\\vee\\overline K_{n-t+1}$. If $1\\le k<t-1\\le n-2$, the unique extremal graph under the additional connectivity constraint is \\[ H_{n,k,t}=K_k\\vee\\bigl(K_1\\cup (K_{t-k-1}\\vee\\overline K_{n-t})\\bigr). \\] Both extremal graphs have integrity exactly $t$, so the results also solve the corresponding problems with integrity prescribed exactly. The main argument combines integrity and cut certificates with Perron-vector edge relocations that preserve both constraints. We give quotient-matrix descriptions of the relevant signless Laplacian spectral radii, determine the Laplacian spectra of the extremal constructions, and derive fixed-parameter asymptotic expansions for their adjacency spectral radii.",
+          "authors": [
+            "Yamini V",
+            "Joyentanuj Das"
+          ],
+          "published": "2026-11-27T15:18:35+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37591v1",
+          "entry_id": "http://arxiv.org/abs/2611.37591v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37591v1",
+          "title": "How to Make Shortest-Path Metrics Euclidean by Reweighting a Few Edges",
+          "summary": "Shortest-path metrics infer global distances from local measurements along a graph, while Euclidean metrics describe distances between points in space. Many applications such as molecular structure determination and sensor localization motivate the question of whether the shortest-path distances inferred from local measurements admit a Euclidean realization. When it is not possible to embed a given shortest-path metric in Euclidean metric space, can changing a few edge weights fix the issue? We formalize this question as the following problem: given a connected graph \\(G\\) with positive edge weights and integers \\(k\\) and \\(d\\), can changing at most \\(k\\) edge weights make the shortest-path metric of \\(G\\) isometrically embeddable into (\\mathbb{R}^d?\n  As our main result, we show that this problem is polynomial-time solvable for every constant \\(k\\), independently of \\(d\\). Our algorithm runs in \\(2^{O(k^2)}n^{O(k)}\\) arithmetic operations. On rational input, we can also return exact replacement weights. The dependence on \\(k\\) in the exponent of \\(n\\) is presumably necessary, as we also show that the problem is W[1]-hard parameterized by \\(k\\) for any \\(d \\geq 1\\).\n  More generally, our algorithmic techniques enable us to show that for every fixed metric class \\(\\mathcal{C}\\) characterized by polynomial tests on distances within bounded-size subsets, we obtain a bound of \\(2^{O_{\\mathcal{C}}(k^2)}n^{O_{\\mathcal{C}}(k)}\\) arithmetic operations. This includes tree metrics, metrics with Gromov hyperbolicity at most a fixed rational \\(δ\\geq 0\\), and metrics that embed isometrically in the Manhattan plane.",
+          "authors": [
+            "Matthias Bentert",
+            "Fedor V. Fomin",
+            "Petr A. Golovach",
+            "M. S. Ramanujan"
+          ],
+          "published": "2026-11-27T15:12:21+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37577v1",
+          "entry_id": "http://arxiv.org/abs/2611.37577v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37577v1",
+          "title": "Minimum Conversion Sets of f-reversible Processes on Paths",
+          "summary": "We study $f$-reversible processes on a path $P_n$, in which synchronously each node $v$ flips its label whenever at least $f(v)$ of its neighbors disagree with it, for an arbitrary threshold function $f$. The central parameter is the minimum $f$-conversion set number $r_f(P_n)$, the smallest initial seed set guaranteeing eventual convergence to full activation, i.e., all nodes reach label $1$. We prove the lower bound $r_f(P_n) \\ge \\left\\lceil n/2\\right\\rceil$, valid for every choice of $f$, and completely classify threshold functions attaining each extreme: those for which $r_f(P_n) = \\left\\lceil n/2\\right\\rceil$ and those for which the process degenerates to $r_f(P_n) = n$. These results give an exact, non-asymptotic picture of extremal conversion behavior on the sparsest connected graphs, complementing existing hardness and constant-threshold results in the literature. Finally, we prove that the number of threshold functions $f$ with $r_f(P_n) = n$ can be computed in time $O(n)$ and that these threshold functions can be enumerated in time $O(n + I)$, where $I$ is the number of such threshold functions.",
+          "authors": [
+            "Volker Turau"
+          ],
+          "published": "2026-11-27T15:01:03+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37572v1",
+          "entry_id": "http://arxiv.org/abs/2611.37572v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37572v1",
+          "title": "On the Finiteness of Reflections in Minkowski Billiards in a Polyhedral Angle",
+          "summary": "We prove that in a Minkowski billiard in a polyhedral cone, that is a billiard in a polyhedral cone in a normed space with a smooth strictly convex norm, any billiard trajectory has only finitely many reflections off the walls. We also give an example of a billiard that admits a trajectory with arbitrarily many reflections.",
+          "authors": [
+            "Roman Barinov"
+          ],
+          "published": "2026-11-27T14:58:13+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37570v1",
+          "entry_id": "http://arxiv.org/abs/2611.37570v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37570v1",
+          "title": "Distance Coverage by Spanning Trees",
+          "summary": "Spanning trees provide sparse representations of finite metrics, supporting efficient routing and distance queries. Classical tree embeddings and tree covers seek to approximate pairwise distances. We study a complementary objective: how many pairwise distances can be preserved exactly by a small family of spanning trees?\n  For an $n$-point metric and $\\ell<\\lceil n/2\\rceil$, the Nash-Williams--Tutte theorem guarantees $\\ell$ edge-disjoint spanning trees, which collectively preserve at least $\\ell(n-1)$ distinct pairs. This motivates Distance Coverage by Trees: given a metric $(X,d)$ and integers $\\ell<\\lceil n/2\\rceil$ and $k$, decide whether $\\ell$ spanning trees can collectively preserve at least $\\ell(n-1)+k$ distinct pairs. The parameter $k$ measures the improvement over this universal combinatorial guarantee.\n  We prove that Distance Coverage by Trees is fixed-parameter tractable parameterized by $k$. For strictly convex metrics, a class containing all finite Euclidean metrics and, more generally, metrics induced by point sets in strictly convex normed spaces, we give a polynomial-time reduction to an equivalent instance on $O(k^2)$ input points. For rational-valued distances, this yields a polynomial kernel within the class of strictly convex metrics. In contrast, on general metrics no polynomial kernel exists unless $coNP\\subseteq NP/poly$, even for a single tree and integer distances bounded by $4$. Finally, the problem is already NP-hard for a single tree on point sets in the Euclidean plane with integer coordinates.",
+          "authors": [
+            "Akanksha Agrawal",
+            "Fedor V. Fomin",
+            "Petr A. Golovach",
+            "Saket Saurabh",
+            "Kirill Simonov"
+          ],
+          "published": "2026-11-27T14:57:33+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37567v1",
+          "entry_id": "http://arxiv.org/abs/2611.37567v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37567v1",
+          "title": "Kinetic modeling for evolutionary opinion games with replicator-driven strategies",
+          "summary": "We propose a kinetic model for opinion dynamics in which agents carry a public opinion, a fixed private conviction and a mixed adaptive strategy that sets their propensity to compromise and evolves through a payoff-driven rule of replicator type. In the quasi-invariant regime we derive a Vlasov--Fokker--Planck equation for the joint distribution of opinions, convictions and strategies. For constant payoffs the strategy marginal has an exact projective representation, which allows for a complete analysis of the two-strategy case and of representative three-strategy scenarios, including oscillatory and heteroclinic dynamics. For quadratic state-dependent payoffs we characterize a hyperbolic segregation boundary for the preferred strategy. Formal asymptotics for fast opinions and fast strategies give reduced descriptions, and the latter closure is shown not to reproduce the stationary opinion variance. Numerical simulations support the results.",
+          "authors": [
+            "Giacomo Albi",
+            "Matteo Piu",
+            "David N Reynolds"
+          ],
+          "published": "2026-11-27T14:56:10+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37533v1",
+          "entry_id": "http://arxiv.org/abs/2611.37533v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37533v1",
+          "title": "The saturation number is at most the harmonic index in subquartic graphs",
+          "summary": "For a finite simple graph $G$, let $μ^*(G)$ denote the minimum cardinality of a maximal matching and let $H(G) = \\sum_{uv \\in E_G} 2/(d(u)+d(v))$ be its harmonic index. We prove that $μ^*(G) \\le H(G)$ whenever $Δ(G) \\le 4$, resolving Gupta's conjecture for subquartic graphs.",
+          "authors": [
+            "Jakub Zabrzeski"
+          ],
+          "published": "2026-11-27T14:33:55+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37530v1",
+          "entry_id": "http://arxiv.org/abs/2611.37530v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37530v1",
+          "title": "Chromatic word-quasisymmetric functions of matroids II: Linear independence",
+          "summary": "In recent work (arXiv:2609.29927) the authors associated to every matroid $M$ on $[d]$ a word-quasisymmetric function $ψ(M)$, showed that the image of $ψ$ in degree $d$ is spanned by the images of the $d!$ loopless nested matroids, and conjectured that these images are linearly independent. We prove this conjecture by appealing to a linear independence result from Hampe (2017). This proof was developed using AI.",
+          "authors": [
+            "Raul Penaguiao",
+            "Sophie Rehberg"
+          ],
+          "published": "2026-11-27T14:30:53+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37518v1",
+          "entry_id": "http://arxiv.org/abs/2611.37518v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37518v1",
+          "title": "Cyclotomic Resonances and Generic Non-D-finiteness of the Three-Dimensional Ising Model",
+          "summary": "We establish an all-order cyclotomic pole mechanism for the partially resummed high-temperature pressure of the zero-field simple-cubic Ising model. At each principal primitive root of order $j\\geq2$ in the squared longitudinal variable, the first pole appears at transverse degree $4j-2$ and is simple under any positive transverse weighting. A connected, transpose-preserving transfer-matrix normal form identifies the pole amplitude with a quadratic sum of minimal $2j$-particle creation amplitudes. On odd-degree trees these amplitudes factor into local three-branch weights. A projective Lorentz--Möbius algebra gives a determinantal form of the vertex weight, and an unrooted internal-edge product yields a common sign at the principal root, excluding cancellation. The resulting infinitely many first poles prove intrinsic multivariate non-D-finiteness and exclude longitudinal and transverse linear differential equations. As a consequence, we exclude regular Gaussian free-energy representations based on fixed finite-dimensional rational Fourier symbols. A radial obstruction and finite Taylor-minor argument further establish generic one-variable non-D-finiteness along straight high-temperature rays and at fixed longitudinal coupling. With the energy normalization $J_x:J_y:J_z=1:a:b$, we also obtain non-D-finiteness in $t=\\tanh(βJ_x)$ along physical temperature paths for each fixed $a>0$ outside an at most countable set of longitudinal ratios algebraic over $\\Q(a)$. The latter conclusion is distinguished from the intrinsic obstruction, since nonalgebraic temperature parametrizations can themselves destroy D-finiteness. A hard-core hopping resolvent describes the highest subsequent poles, with exact finite-graph checks including cycles. Prescribed positive rational ratios, including the completely isotropic point, remain open.",
+          "authors": [
+            "Z. C. Tu"
+          ],
+          "published": "2026-11-27T14:24:34+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37492v1",
+          "entry_id": "http://arxiv.org/abs/2611.37492v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37492v1",
+          "title": "Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis",
+          "summary": "On 20 November 2026 L. Alpöge released a Lean 4 archive of 175,187 source files whose headline theorem has type RiemannHypothesis. A critique by Nielsen argues that the formalization fails because its geometric witnesses are trivial or degenerate and several associated equalities hold by definition. The geometry predicate on the theorem's dependency route is the constant predicate True. We report an independent source build of the archive with its pinned Lean toolchain and the prebuilt Mathlib cache for the pinned commit. The build completed without error. The statement is Mathlib's Riemann Hypothesis, and the reported axiom dependencies are exactly propext, Classical.choice and Quot.sound. We then examine the compiled environment with two transitive dependency traversals whose result sets agree exactly and contain 1,478,219 constants. We confirm that anyGeometry is reached and that the non-trivial predicate geoOf is not. The geometric certificate is constructed and transported, but we detect no explicit elimination of it: the recursors of the two types that hold it are not reached. The audit detects primitive projections and was validated on a synthetic development. These findings separate two questions the critique merges: what the intermediate constructions mean, and whether the closed formal derivation is valid. Trivially inhabited predicates, definitional equalities and explicitly assigned intermediate quantities do not, by themselves, invalidate a theorem accepted by a sound verification chain. We do not establish that the geometric certificate is removable, we do not identify the mathematical mechanism of the archive, and we have not traced the other constructions the critique reports. Others have reported independent kernel verification; we have not reproduced it. Our result addresses the specific logical objection; it is not a certification of the claimed proof.",
+          "authors": [
+            "Eryk Schiller"
+          ],
+          "published": "2026-11-27T14:06:22+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37457v1",
+          "entry_id": "http://arxiv.org/abs/2611.37457v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37457v1",
+          "title": "Closed Convex Hulls for Linear Integer-Real Arithmetic",
+          "summary": "This paper tackles a foundational problem at the intersection of logic and geometry: given an existential formula $F$ in linear integer-real arithmetic, compute the closed convex hull of the set of models of $F$. We introduce an algorithm that learns the convex hull of a formula from models sampled by a satisfiability-modulo-theories solver. The key idea is the notion of a local abstraction operator, which generalizes a model relative to the input formula, enabling the algorithm to learn the convex hull from finitely many samples. We design local abstractions for linear real arithmetic (LRA), linear integer arithmetic (LIA), and linear integer-real arithmetic (LIRA), and thus obtain convex hull algorithms for each of these theories. Our approach is the first that is capable of computing convex hulls for LIRA formulas, and experimental results show that our algorithms for LRA and LIA are superior to baseline algorithms.",
+          "authors": [
+            "Nicolas Koh",
+            "Zachary Kincaid"
+          ],
+          "published": "2026-11-27T13:42:30+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37447v1",
+          "entry_id": "http://arxiv.org/abs/2611.37447v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37447v1",
+          "title": "Stability analysis of coupled abstract systems with possibly unstable subsystem",
+          "summary": "We consider a two-component coupled system of differential equations with operator coefficients. In contrast to the well-known small-gain approach, we assume the presence of the exponential stability property of only one subsystem. We introduce a new concept of \"dominance\" of this subsystem, which allows us to find conditions on the exponential stability of a coupled system, and testing these on an example of infinite networks. The results are compared with a small-gain approach based on the Lyapunov vector function.",
+          "authors": [
+            "I. V. Atamas",
+            "D. Ye. Kulish",
+            "A. A. Martynyuk",
+            "V. I. Slynko"
+          ],
+          "published": "2026-11-27T13:33:57+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37436v1",
+          "entry_id": "http://arxiv.org/abs/2611.37436v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37436v1",
+          "title": "Diagonal Boolean Ramsey numbers are superlinear",
+          "summary": "For a positive integer $n$, the Boolean lattice of order $n$, denoted $\\mathcal{B}_n$, is the family of all subsets of $\\{1,\\dots,n\\}$ ordered by inclusion. The diagonal Boolean Ramsey number $R(n)$ is the least integer $N$ such that every $2$-coloring of $\\mathcal{B}_N$ contains a monochromatic induced copy of $\\mathcal{B}_n$. We show that $R(n) = \\widetildeΩ(n^{3/2})$, which improves the previous linear bound of Ivan and Wessels. The upper bound remains $\\mathcal{O}(n^2)$. The proof was found by OpenAI's ChatGPT-6 Astra.",
+          "authors": [
+            "Krystian Gajdzica",
+            "Jędrzej Hodor",
+            "Piotr Micek"
+          ],
+          "published": "2026-11-27T13:23:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37412v1",
+          "entry_id": "http://arxiv.org/abs/2611.37412v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37412v1",
+          "title": "Generating highly connected even regular graphs and the number of small cuts",
+          "summary": "We give a construction of $(k+1)$-edge-connected $k$-regular graphs in the case of even $k$ and identify the graphs that maximize the number of $(k+2)$-edge cuts. Furthermore, we show that this number is invariant under several graph transformations related to Feynman integrals in quantum field theory.",
+          "authors": [
+            "Shuborno Das",
+            "Isabella Fosberry",
+            "Jacob Mercer",
+            "Erik Panzer"
+          ],
+          "published": "2026-11-27T13:10:55+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37388v1",
+          "entry_id": "http://arxiv.org/abs/2611.37388v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37388v1",
+          "title": "From Tarski to Russell : Bridging Explicit and Implicit presentations of Type Theory",
+          "summary": "We present a modular and elementary proof for the equivalence of different presentations of type theory, notably relating Russell and Tarski presentations of cumulative universe hierarchies. More generally, we relate the generalised algebraic and pure type system formulations of the syntax, bridging the gap between the type theory used to prove metatheoretical results, and the one used in practical proof systems. Our work extends initiality results to implicit presentations of type theory.",
+          "authors": [
+            "Thierry Coquand",
+            "Raphaël Sterbac"
+          ],
+          "published": "2026-11-27T12:54:58+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37383v1",
+          "entry_id": "http://arxiv.org/abs/2611.37383v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37383v1",
+          "title": "Counterexamples to the Bilu--Linial signing conjecture in every degree $d\\ge3$ and an improved upper bound",
+          "summary": "For every integer $d\\ge3$, we construct a finite $d$-regular graph $G$ such that every edge signing $s$ satisfies $\\|A_s\\|>2\\sqrt{d-1}$. This disproves the Bilu--Linial signing conjecture in every degree. We also prove that every finite simple graph of maximum degree at most $d$ has an edge signing satisfying \\[ \\|A_s\\|<(1+\\sqrt2)\\sqrt{d-1} \\approx2.414213\\ldots\\sqrt{d-1}. \\] Our proof uses direct, elementary linear-algebraic techniques and improves the best known universal coefficient for two-sided graph signing bounds. Using the same proof technique, we also recover the celebrated bound $2\\sqrt{d-1}$ for bipartite graphs.",
+          "authors": [
+            "Jonatan Beiruty"
+          ],
+          "published": "2026-11-27T12:49:46+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37382v1",
+          "entry_id": "http://arxiv.org/abs/2611.37382v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37382v1",
+          "title": "Gowers uniformity of primes with sum-of-digits restrictions",
+          "summary": "We prove power-saving Gowers uniformity (relative to all primes) for primes whose base-$q$ sum-of-digits is constrained to lie in some fixed residue class. This extends Mauduit and Rivat's celebrated resolution of Gelfond's conjecture to asymptotics for finite-complexity linear systems. We additionally discuss related questions about Gowers uniformity (relative to suitable model functions) of primes with a large number of preassigned digits.",
+          "authors": [
+            "Siddarth Menon"
+          ],
+          "published": "2026-11-27T12:48:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37339v1",
+          "entry_id": "http://arxiv.org/abs/2611.37339v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37339v1",
+          "title": "Non-PORC ideal counting in two-generator free nilpotent Lie rings",
+          "summary": "We show that the normal subgroup zeta function of the free nilpotent group $F_{8,2}$ of class eight on two generators is not a rational function on residue classes of primes. More precisely, the number of its normal subgroups of index $p^{13}$ is not polynomial on residue classes. This gives a counterexample to the uniformity conjecture of Grunewald, Segal, and Smith for normal subgroup zeta functions of free nilpotent groups.\n  We were led to this counterexample by counting graded ideals over finite fields. In sufficiently large characteristic the number of graded ideals of each codimension in $\\mathfrak{f}_{c,2}(\\mathbb{F}_q)$is polynomial in $q$ through class seven. In class eight the first exception occurs in codimension thirteen, where the bracket conditions give the cubic $4z^3-10z^2-6z+9$. The number of its roots modulo $p$ survives with nonzero coefficient when we count all ideals of index $p^{13}$ in $\\mathfrak{f}_{8,2}(\\mathbb{Z}_p)$. The same root count occurs when the two-generator naturally graded Lie algebras of dimension thirteen and class eight over $\\mathbb{F}_p$ are counted up to isomorphism. The Lazard correspondence thus gives a non-PORC count for a family of groups of order $p^{13}$.",
+          "authors": [
+            "Marcus du Sautoy",
+            "Seungjai Lee"
+          ],
+          "published": "2026-11-27T12:14:41+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37336v1",
+          "entry_id": "http://arxiv.org/abs/2611.37336v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37336v1",
+          "title": "Semantic Entropy of Compressed Proofs: Sheaf Geometry and Quantum Verification of DLDS Certificates",
+          "summary": "We introduce semantic entropy, a structural invariant of compressed Dag-Like Derivability Structures (DLDS), and show that it governs both the robustness and the quantum detectability of invalid proof certificates. Assuming natural structural properties of compressed derivations, semantic entropy equals the logarithmic multiplicity of global sections of a sheaf of admissible local proof choices and simultaneously the minimal Hilbert-space dimension hidden from closure-verification observables.\n  Polynomial semantic entropy implies inverse-polynomial density of invalid certificates and efficient detection via quantum amplitude amplification. Conceptually, this establishes a bridge between proof compression, sheaf-theoretic geometry of information, and quantum verification complexity.",
+          "authors": [
+            "Edward Hermann Haeusler",
+            "Lorenzo Saraiva"
+          ],
+          "published": "2026-11-27T12:13:17+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37269v1",
+          "entry_id": "http://arxiv.org/abs/2611.37269v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37269v1",
+          "title": "A counterexample to Cowling's conjecture",
+          "summary": "We disprove the remaining implication in Cowling's conjecture by constructing a four-generator discrete group $G$ with Cowling--Haagerup constant one and without the Haagerup property. The obstruction comes from an infinite cyclic central subgroup $C$ for which $(G,C)$ has relative property (T).",
+          "authors": [
+            "Yafei Zhao",
+            "Zhe Dong"
+          ],
+          "published": "2026-11-27T11:08:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37261v1",
+          "entry_id": "http://arxiv.org/abs/2611.37261v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37261v1",
+          "title": "Non-archimedean uniformization of fake quadrics",
+          "summary": "We construct the first $p$-adically uniformized fake quadrics in characteristic zero, analogous to the fake quadrics in positive characteristic of Stix--Vdovina and Rungtanapirom. We find these surfaces using an algorithm, implemented in Magma, that computes fundamental domains and presentations for quaternionic semilinear $S$-arithmetic groups. With the same methods, we construct other interesting $S$-arithmetic lattices acting on products of two or more trees. We classify the torsion-free arithmetic lattices of Euler characteristic one acting on a product of two trees in characteristic zero. We also give infinite families of torsion-free lattices that act simply transitively on the vertices of a product of two or three trees.",
+          "authors": [
+            "Jonah Mendel",
+            "Alina Vdovina"
+          ],
+          "published": "2026-11-27T11:03:10+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37245v1",
+          "entry_id": "http://arxiv.org/abs/2611.37245v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37245v1",
+          "title": "Approximate Counting for Symbolic Automata",
+          "summary": "Given a nondeterministic finite automaton $\\mathcal{A}$ and a length $n$ in unary, the problem #NFA seeks to compute the number of words of length $n$ accepted by $\\mathcal{A}$. A celebrated result of Arenas, Croquevielle, Jayaram, and Riveros established that #NFA admits a fully polynomial-time randomized approximation scheme (FPRAS). Subsequent works have brought the running time down to $O(n^2m^3\\log(nm)ε^{-2}\\log(1/δ))$ for an NFA with $m$ states over a binary alphabet, with relative error at most $ε$ and failure probability at most $δ$. These running-time bounds concern explicitly represented alphabets, whereas automata arising from programs, strings, and structured data are naturally symbolic, i.e., their transitions carry predicates, or guards, over a large concrete alphabet $\\mathbb{D}$. In this work, we study #Symbolic-NFA, which asks to count the number of words of a given length accepted by a symbolic NFA. We present a randomized approximation algorithm for this #P-hard problem. We formulate the algorithm using an oracle interface that supports membership testing, approximate counting, and almost-uniform sampling for transition guards. With polynomial-time implementations of these guard operations, the algorithm yields an FPRAS. Our algorithm extends the recent dependent sampling approach of Meel and de Colnet to symbolic automata. Our FPRAS queries only the input guards, avoiding the potentially exponential blowup from constructing Boolean combinations. For an automaton with transition set $Δ$, the algorithm makes $O(n^2|Δ|\\log(n|Δ|)ε^{-2}\\log(1/δ))$ counting and sampling queries. For constant-size explicit alphabets, our algorithm recovers the above running-time bound for #NFA. We also formalize the core probabilistic analysis, including concentration and confidence amplification, in Lean 4.",
+          "authors": [
+            "Kuldeep S. Meel",
+            "Umang Mathur",
+            "Alexis de Colnet"
+          ],
+          "published": "2026-11-27T10:55:35+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37231v1",
+          "entry_id": "http://arxiv.org/abs/2611.37231v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37231v1",
+          "title": "On isomorphism problem of axial algebras over graphs",
+          "summary": "An axial algebra is a non-associative algebra generated by idempotents whose adjoint actions are semisimple and obey a fusion law. Recently, Cuypers [6] introduced in [J. Algebra, 696(2026) 214-244] a class of axial algebra $A_Γ$ over a weighted graph $Γ$ in which each edge is endowed with a nonzero weight from a field $\\mathbb F$. Cuypers proved that these algebras are simple in almost all cases, and they are axial algebras if none of the edge of the graph has weight 1. Moreover, Cuypers determined the automorphism group of such an algebra over an undirected connected graph in certain conditions. Based on classification of co-dimensional one subalgebra of $A_Γ$ and by application of adjoint automorphism of $A_Γ^*$, we prove that $A_Γ$ has only graphic automorphisms for triangle-free graphs, which improves a main result of [6] a lot.\n  Indeed, we study a more general problem: ``Isomorphism Problem'' of axial algebras. If $σ$ is an isomorphism from a weighted graph $Γ$ to another one $Δ$, then it can be naturally extended to an isomorphism from $A_Γ$ to $A_Δ$. A natural problem is:Whether every isomorphism from $A_Γ$ to $A_Δ$ is the extension of an isomorphism from $Γ$ to $Δ$?\n  If $Γ$ and $Δ$ contain triangles, we can find isomorphism from $A_Γ$ to $A_Δ$ which is not the extension of any isomorphism from $Γ$ to $Δ$. However, if we work on triangle-free graphs, we can give a positive answer to the above problem.",
+          "authors": [
+            "Songnian Xu",
+            "Dein Wong",
+            "Jinxing Zhao"
+          ],
+          "published": "2026-11-27T10:46:07+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37215v1",
+          "entry_id": "http://arxiv.org/abs/2611.37215v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37215v1",
+          "title": "The membership problem for right-angled Artin groups and mapping class groups",
+          "summary": "We prove that the membership problem in a right-angled Artin group $G(Γ)$ is decidable if and only if $G(Γ)$ is coherent, i.e. $Γ$ does not have induced $m$-cycles as subgraphs, for $m\\ge 4$. More precisely, we show that any right-angled Artin group (raag) defined by an $n$-cycle of length $n\\ge 5$ contains a fixed finitely generated free subgroup with undecidable membership problem.\n  Consequently the membership problem in the mapping class group $M=\\Mod(S)$ is decidable only if $M$ is virtually free or $S$ is the twice-punctured Klein bottle. In every other case, $M$ contains a fixed finitely generated free subgroup with undecidable membership problem.",
+          "authors": [
+            "Ilya Kazachkov"
+          ],
+          "published": "2026-11-27T10:31:42+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37210v1",
+          "entry_id": "http://arxiv.org/abs/2611.37210v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37210v1",
+          "title": "Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification",
+          "summary": "State-of-the-art tools for the verification of multiplier circuits combine computer algebra with SAT solving. AMulet2 replaces a final- stage adder that algebraic reasoning cannot handle efficiently and uses SAT to justify this replacement. TalisMan2 uses SAT to prove guessed linear relations, which serve as additional algebraic axioms. Proof logging increases the trust in both tools. The algebraic part can be certified by a PAC certificate and the SAT part by LRAT refutations. Checking both certificates separately, however, does not establish that the circuit is correct, because no existing checker relates the axioms of the PAC certificate to the input circuit or to the facts established by the SAT solver. In this paper, we close this gap by composing both certificates into a single Lean 4 theorem stating that the circuit in the input AIGER file is a correct multiplier. We show that each method needs SAT for exactly one step of this proof and discharge this step with LRAT refutations. Both methods certify all 192 AOKI multipliers with 64-bit operands and Lean checks each theorem in under seven minutes.",
+          "authors": [
+            "Daniela Kaufmann",
+            "Pedro Saccomani"
+          ],
+          "published": "2026-11-27T10:30:02+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37199v1",
+          "entry_id": "http://arxiv.org/abs/2611.37199v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37199v1",
+          "title": "$Π$-shape Trees Are Determined by Their 2-Adjacency Spectra",
+          "summary": "Determining graphs by their spectra is a central problem in spectral graph theory, yet many tree families remain difficult to characterize using the classical adjacency or Laplacian spectra. Recently, the $2$-adjacency matrix was introduced, providing a new spectral invariant. In this paper, we prove that every $Π$-shape graph is determined by its $2$-adjacency spectrum among triangle-free connected graphs, providing a spectral characterization for a graph family that is not determined by the Laplacian spectrum. These results demonstrate the effectiveness of the $2$-adjacency spectrum in distinguishing non-isomorphic trees.",
+          "authors": [
+            "Yunjae Nam",
+            "Mary Yoon"
+          ],
+          "published": "2026-11-27T10:23:12+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37198v1",
+          "entry_id": "http://arxiv.org/abs/2611.37198v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37198v1",
+          "title": "An Equivariant Approach to Topological Dynamics",
+          "summary": "Computational topological methods for analyzing global dynamics suffer from the curse of dimensionality and, in efficient implementations, rely on restrictive topological conditions. These limitations make the methods difficult to apply to high-dimensional manifolds, including the state spaces of robotic systems. We extend a framework for latent dynamics to equivariant systems by taking the orbit space as the latent space. We learn the encoder and latent map from data using equivariant networks. Equivariant outer approximations then reduce the combinatorial computation to the latent grid. A bound on the latent prediction error modulo the group certifies that latent attracting blocks pullback to attracting blocks for the original dynamics. Under additional hypotheses, we reconstruct Conley indices in the original space from lifted index pairs. We illustrate the framework with learned models of an $\\mathrm{SO}(2)$-equivariant flow on the sphere and an $\\mathrm{O}(3)$-equivariant flow, and with a quadrotor model learned from full rigid-body trajectories under reduced attitude control.",
+          "authors": [
+            "Bernardo Rivas",
+            "Kaito Iwasaki",
+            "Ram Vasudevan"
+          ],
+          "published": "2026-11-27T10:22:06+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37167v1",
+          "entry_id": "http://arxiv.org/abs/2611.37167v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37167v1",
+          "title": "\"Not Used Elsewhere\" Is Not \"Unused\" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics",
+          "summary": "On 20 November 2026 a Lean 4 proof of the Riemann Hypothesis of about 175,000 files was released, and some 200 volunteers began to consolidate and prune it. Deciding that a declaration is unused, and can be deleted, is a reverse lookup: it is only as reliable as the forward links it is built from. From the compiled files of the consolidated branch (commit e497a66) we built a forward and reverse index of all declarations, covering 47,780 of 47,885 modules. Of the 454,574 declarations that no other file uses, 96.5% are used inside their own file, so \"not used elsewhere\" badly overstates \"unused\"; a deletion based on it broke the build and had to be partly reverted. Restoring the pre-consolidation partition of 174,793 files while holding the use relation fixed leaves this share unchanged (96.7% on the mapped declarations), so the false zeros are not an artifact of the consolidation: helper declarations already sat in the files of their users. We then asked how much a capture-recapture estimate built from source text alone can say about use. When the compiled index serves both as one capture and as the ground truth, the ratio of the Lincoln-Petersen estimate to the truth equals the reciprocal of the text matcher's precision by construction; we make this identity explicit, and report what the comparison still shows: how low the precision of plausible text matchers is, how recall differs between same-file and cross-file uses, and which uses text cannot see at all. We give a procedure for safe deletion based on the compiled index.",
+          "authors": [
+            "Kunihiko Takamatsu",
+            "Katsuhiko Murakami",
+            "Sayaka Matsumoto",
+            "Tomohiro Akiyama",
+            "Shimpei Matsumoto",
+            "Katsuyuki Kunida",
+            "Satoshi Takahashi",
+            "Tokuro Matsuo",
+            "Sachio Hirokawa",
+            "Kazuya Tsuruta",
+            "Ryosuke Kozaki",
+            "Shuto Nishida",
+            "Koma Takamatsu",
+            "Ford Lumban Gaol",
+            "Masao Mori"
+          ],
+          "published": "2026-11-27T10:04:25+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37156v1",
+          "entry_id": "http://arxiv.org/abs/2611.37156v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37156v1",
+          "title": "Differentiable invariant tori in nearly integrable Hamiltonian systems with $C^{2n}$ perturbations satisfying a Dini condition",
+          "summary": "We consider a Hamiltonian system with $n\\ge2$ degrees of freedom which is a small perturbation of an analytic, integrable and non-degenerate system. The frequency vector $ω$ of the unperturbed torus is assumed to satisfy a Diophantine condition with the smallest possible exponent $n-1$. The perturbation is $2n$ times continuously differentiable, and the moduli of continuity of its pure derivatives of order $2n$ satisfy a Dini condition, which is as such weaker than any Hölder condition. We prove that the perturbed system has an invariant torus with frequency $ω$, which is a continuously differentiable Lagrangian graph, and on which the flow is $C^1$ conjugate to the linear flow with frequency $ω$. In an earlier version of this result the torus was only shown to be continuous. The proof follows Moser's method of analytic smoothing; the analytic KAM theorem used in each step is proved in full, based on Rüssmann's optimal estimate for the linearized equation.",
+          "authors": [
+            "Joachim Paulusch"
+          ],
+          "published": "2026-11-27T09:51:57+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37153v1",
+          "entry_id": "http://arxiv.org/abs/2611.37153v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37153v1",
+          "title": "A transversal Dirac theorem for Berge Hamilton cycles",
+          "summary": "Let $\\mathcal{H}=(H_1,\\ldots,H_n)$ be an $r$-graph system on $n$ vertices, $3\\le r<n$. We prove that $\\mathcal{H}$ has a rainbow Berge Hamilton cycle if every $H_i$ has minimum vertex degree at least $\\binom{\\lfloor(n-1)/2\\rfloor}{r-1}+1$ for $2r<n$, or at least $r$ for $2r\\ge n$. The bound is sharp for every $(n,r)$, even for identical layers.",
+          "authors": [
+            "Ailian Chen",
+            "Nayi Jin",
+            "Zihao Wei"
+          ],
+          "published": "2026-11-27T09:49:27+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37150v1",
+          "entry_id": "http://arxiv.org/abs/2611.37150v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37150v1",
+          "title": "Bases for shift invariant symmetric polynomials",
+          "summary": "We revisit a special class of symmetric polynomials of $N$ variables that are invariant under simultaneous shifts $x_i \\to x_i + c$ of all variables. Our main goal is to look at the Schur expansion of such symmetric functions. We construct new bases in the space of shift invariant symmetric polynomials and revisit some previously known ones. We call them the fusion, fission, decay, and character bases. The basis elements have explicit and computable expansion coefficients in the Schur polynomial basis. The character and decay bases are only defined for polynomials of degree $d \\leq N$. On the other hand, the fusion and fission bases exist in every degree. Moreover, we find that after a proper rescaling, they define a family of symmetric functions, depending on an extra parameter $u$ that interpolates between all $N$. Shift invariant symmetric polynomials have appeared in various contexts, in particular, in problems motivated by physics. As such, we briefly discuss several properties and applications of our bases, relevant in different scenarios.",
+          "authors": [
+            "Victor Mishnyakov",
+            "Nikita Tselousov"
+          ],
+          "published": "2026-11-27T09:40:11+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37137v1",
+          "entry_id": "http://arxiv.org/abs/2611.37137v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37137v1",
+          "title": "Adjoint-based reduction approach for position and phase control of chimera states",
+          "summary": "Chimera states, in which coherent and incoherent oscillator groups coexist within the same system of coupled oscillators, represent a hallmark of nonlinear collective dynamics. In this work, we develop a reduced-order description of the position and phase of a stationary chimera in a nonlocally coupled ring of Kuramoto-Sakaguchi oscillators. The chimera state corresponds to a stationary solution of a nonlocal field equation for the complex order parameter. This equation possesses a two-parameter family of neutrally stable solutions associated with continuous symmetries under spatial translation on the ring and global phase shifts of the oscillators. By introducing position and phase sensitivity functions, obtained as zero eigenfunctions of the adjoint linearized field equation, the spatiotemporal dynamics of the chimera state are reduced to a pair of ordinary differential equations for its position and phase. The reduced equations predict how a weak applied field drives the chimera state, providing a method to identify the optimal field profiles for control. Through numerical simulations, we validate the predicted response of the chimera to spatial perturbations and demonstrate position control of the chimera via frequency modulations of the oscillators.",
+          "authors": [
+            "Petar Mircheski",
+            "Hiroya Nakao"
+          ],
+          "published": "2026-11-27T09:27:02+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37094v1",
+          "entry_id": "http://arxiv.org/abs/2611.37094v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37094v1",
+          "title": "Counting distributive and modular lattices with a frontier transfer matrix",
+          "summary": "We describe a transfer-matrix method for counting unlabelled graded lattices by their rank layers, and apply it to distributive and to modular lattices. Earlier counts generate the lattices one at a time. Here all lower parts of lattices that look the same from above are merged into one state. For a distributive lattice J(P) the state after rank r is the poset of those elements of P that lie in some but not all down-sets of size r, together with the symmetry group induced on it; for a modular lattice it is the poset of pairwise meets of the elements of rank r. We prove that these states determine all possible continuations up to isomorphism, so that the work grows with the number of states and not with the number of lattices. For modular lattices the number of states is reduced further by a bound that rests on self-duality of the class. We obtain the number of distributive lattices up to 160 elements; the previous record was 60. For modular lattices we reproduce the known numbers up to 38 elements in 142 minutes on one processor core. The frontier for modular lattices also serves for semimodular lattices, for which we obtain two further values (26 and 27 elements). For distributive lattices with layers of bounded size the transfer matrix is a finite automaton; from it we derive the certified bounds 1.7265363 and 1.84337061 for the exponential growth rates of the vertically indecomposable and of all distributive lattices (previously 1.7250 and 1.84), and 2.3951 for vertically indecomposable modular lattices (previously 2.3122). The 60 previously known values for distributive lattices take 0.1 seconds. The new values are supported by the known ones, by duality checks, by brute force over all posets on at most 11 points, and by agreement of the two programs on distributive lattices.",
+          "authors": [
+            "Jobst Heitzig"
+          ],
+          "published": "2026-11-27T08:50:46+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37046v1",
+          "entry_id": "http://arxiv.org/abs/2611.37046v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37046v1",
+          "title": "Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence",
+          "summary": "Language-based information flow control is varied by necessity: no single security notion fits every setting. Perfect security forbids all flow from secret to public, but real systems must release information in controlled ways, and the appropriate declassification policies depend on the application context. This diversity of definitions is matched by a proliferation of verification methods, from type systems and logical relations to bisimulations, relational program logics, and hyperlogics.\n  Our thesis is that underneath this variety sits a single notion: Conditional independence between secret and public information. As a conditional version of Sutherland's non-deducibility, conditional independence captures perfect security, generalizes cleanly to declassification, and applies uniformly to nondeterministic programs. We realize this potential by internalizing conditional independence in a modal separation logic, Violet. Reading the separating conjunction as independence and a partitioning modality as conditioning, Violet becomes at once a language for specifying security policies and a proof system for verifying programs against them. Because assertions are predicates over sets of states, reasoning stays unary in feel despite a relational target. From a small set of general-purpose rules over these connectives, we specify and verify perfect security and several declassification policies across deterministic and nondeterministic programs, and we recover a standard information flow type system as derived rules.",
+          "authors": [
+            "Flavio Ascari",
+            "Emanuele D'Osualdo",
+            "Deepak Garg",
+            "Ana Oliveira da Costa"
+          ],
+          "published": "2026-11-27T08:08:24+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37028v1",
+          "entry_id": "http://arxiv.org/abs/2611.37028v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37028v1",
+          "title": "Maximum forcing number of TUC_4C_8 nanotubes and nanorings",
+          "summary": "The maximum forcing number is an important topological index reflecting the chemical stability of molecules. Carbon nanotubes, distinguished by their unique polycyclic configurations, are valuable in chemical synthesis, biosensing, and the design of novel functional materials. Diudea et al. (2004) constructed two classes of 3-regular graphs on carbon nanotubes, TUC_4C_8(R) and TUC_4C_8(S) nanotubes, denoted by T_{p,q} and N_{p,q}, where p and q count the rhombi in the horizontal rows and vertical columns of T_{p,q}, and the regular octagons in those of N_{p,q}, respectively. When the vertices on the two horizontal boundaries are joined pairwise, these nanotubes close up into the corresponding nanorings Tori_{p,q} and H_{p,q}. Jiang and Zhang (2016) determined the maximum forcing number of Tori_p,q to be pq. In this paper we determine all remaining cases: T_{p,q} and H_{p,q} have maximum forcing numbers pq and 2pq, respectively, while N_{p,q} has maximum forcing number 2q when p=1 and p(2q-1) when p>1.",
+          "authors": [
+            "Shouang Sun",
+            "Qianqian Liu"
+          ],
+          "published": "2026-11-27T07:42:37+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37020v1",
+          "entry_id": "http://arxiv.org/abs/2611.37020v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37020v1",
+          "title": "Sharp minimum-degree thresholds and stability for clique joins of odd cycles",
+          "summary": "For an integer $c\\ge2$, the chromatic profile of a graph $H$, denoted by $δ_χ(H,c)$, is the infimum of all $d\\in[0,1]$ such that every sufficiently large $H$-free graph $G$ with $δ(G)\\ge d|V(G)|$ is $c$-colourable. For vertex-disjoint graphs $H_1$ and $H_2$, let $H_1\\vee H_2$ denote their join, obtained by adding all edges between them. We write $C_k$ and $K_r$ for the cycle on $k$ vertices and the complete graph on $r$ vertices, respectively. In this paper, we determine $δ_χ(K_r\\vee C_{2k+1},r+2)$ for all integers $r\\ge1$ and $k\\ge2$. We also establish quantitative stability results describing the structure of non-$(r+2)$-colourable $(K_r\\vee C_{2k+1})$-free graphs whose minimum degree is close to the corresponding threshold. We further determine the fixed-target homomorphism threshold for odd wheels, proving that $δ_{\\hom}(K_1\\vee C_{2k+1},\\overline{C_7})=\\max\\{5/9,(2k+3)/(4k+4)\\}$ for every $k\\ge2$.",
+          "authors": [
+            "Jinze Hu",
+            "Yanmei Hong",
+            "Menghan Ma",
+            "Qinghai Liu",
+            "Liping Zhang"
+          ],
+          "published": "2026-11-27T07:26:25+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37017v1",
+          "entry_id": "http://arxiv.org/abs/2611.37017v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37017v1",
+          "title": "Disjunctive programming for bi-objective combinatorial optimization problems with integer data and box uncertainty",
+          "summary": "In this paper we study bi-objective combinatorial optimization problems with integer data and box uncertainty. By employing extreme scenario characterizations on the uncertainty box, we define preorders on the feasible set whose induced posets allow us to identify coverages by finding minimal elements. We present exact and approximate parametric algorithms based on set-covering formulations to characterize the trade-off between cardinality and quality for coverages. Computational experience on bi-objective set covering, selection and shortest path problems is presented.",
+          "authors": [
+            "Alejandro Crema"
+          ],
+          "published": "2026-11-27T07:24:18+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.37002v1",
+          "entry_id": "http://arxiv.org/abs/2611.37002v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37002v1",
+          "title": "A proof of the Letzter--Morrison conjecture on reduced multisets",
+          "summary": "A finite multiset over an abelian group is reduced if every proper submultiset has fewer distinct subsequence sums. Letzter and Morrison introduced reduced multisets in 2023 to study zero-sum cycles in complete digraphs. For a prime $p$, let $h_p(2)$ be the maximum size of a reduced multiset over $C_p^2$. Letzter and Morrison [7] established the lower bound $h_p(2)\\ge2p-2$ and conjectured that $h_p(2)\\le2p+c$ for some absolute constant $c$. %, and the upper bound $h_p(2)\\le2p-1$ follows from Peng's result on additive bases. In this paper, we use two different methods to prove that $h_p(2)=2p-2$ for every prime $p$, and formed this construction.",
+          "authors": [
+            "Wenkai Yang",
+            "Chuhan Lei"
+          ],
+          "published": "2026-11-27T07:06:29+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36997v1",
+          "entry_id": "http://arxiv.org/abs/2611.36997v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36997v1",
+          "title": "On the Maximum Length of MDS and NMDS Algebraic Geometry Codes",
+          "summary": "We study the maximum length of MDS and near-MDS (NMDS) algebraic geometry codes over $\\mathbb{F}_q$. For sufficiently large dimension and codimension, we prove that MDS codes of genus $g\\ge 2$ and NMDS codes of genus $g\\ge 3$ have length less than $20g\\sqrt{q}$, and obtain the sharp upper bound $\\#X(\\mathbb{F}_q)/2+\\sqrt{q}$ for NMDS codes on a genus-two curve $X$. For each fixed genus $g\\ge2$ and infinitely many $q$, Hu and Ma constructed MDS codes of length $\\sqrt{q}+2gq^{1/4}+1<2\\sqrt{q}$, and we construct NMDS codes of the same length. Thus the square-root upper bounds have the correct order of magnitude. We also show that, for each fixed genus, the MDS and NMDS conjectures hold for algebraic geometry codes over all sufficiently large finite fields.",
+          "authors": [
+            "Lian Duan",
+            "Dongchun Han"
+          ],
+          "published": "2026-11-27T06:58:44+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36993v1",
+          "entry_id": "http://arxiv.org/abs/2611.36993v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36993v1",
+          "title": "Combinatorial criteria for diagonality in magnitude homology",
+          "summary": "Magnitude homology is a bigraded homology theory of graphs. A graph is diagonal if its magnitude homology vanishes whenever the homological degree differs from the length degree. We introduce a combinatorial condition called reducivity and prove that every reducive graph is diagonal. We characterize reducivity in terms of distances and common neighbors. In particular, we show that weakly modular graphs, basis graphs of even \\(Δ\\)-matroids, and basis graphs of \\(q\\)-matroids are reducive and hence diagonal. Every graph in these three classes is meshed. We construct a meshed graph on \\(10\\) vertices with nonzero off-diagonal magnitude homology. Among connected strongly regular graphs with smallest eigenvalue \\(-2\\), the Petersen and Shrikhande graphs are the only ones that are not diagonal. A Taylor graph is diagonal exactly when it is not isomorphic to \\(C_6\\).",
+          "authors": [
+            "Ryutaro Misawa",
+            "Yusaku Nishimura",
+            "Takuya Saito",
+            "Yuuho Tanaka"
+          ],
+          "published": "2026-11-27T06:56:04+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36972v1",
+          "entry_id": "http://arxiv.org/abs/2611.36972v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36972v1",
+          "title": "Classification of Higher Rank Codimension One Actions",
+          "summary": "Let $G$ be a simple, connected, non-compact, higher rank Lie group, with finite center(e.g., $\\operatorname{SL}(n,\\mathbb R), n\\geq 3$). We prove that any smooth and locally free action of $G$ on a closed and connected manifold $M$ of dimension $\\dim(G)+1$ is $G$-equivariantly and finitely covered by $G/Γ\\times S^1$ for some cocompact lattice $Γ\\le G$, where $G$ acts trivially on $S^1$. This is proved by showing all such actions have a $G$-invariant probability measure combined with work of Stuck and Zimmer.\n  This gives a complete classification of all such actions. This result is in the spirit of the Zimmer program.",
+          "authors": [
+            "Camilo Arosemena Serrato"
+          ],
+          "published": "2026-11-27T06:36:48+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36940v1",
+          "entry_id": "http://arxiv.org/abs/2611.36940v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36940v1",
+          "title": "Discrepancy of the words $\\lfloor(2n+k)r\\rfloor-\\lfloor(n+k)r\\rfloor-\\lfloor nr\\rfloor$ and twenty-two conjectures of Kimberling",
+          "summary": "For an irrational $r>0$ and an integer $k\\ge1$, the word $s_k(n)=\\lfloor(2n+k)r\\rfloor-\\lfloor(n+k)r\\rfloor-\\lfloor nr\\rfloor$ takes only the values $0$ and $1$, each with density $1/2$. In 2019 Kimberling added to the OEIS eleven such words, for $r\\in\\{\\varphi,\\sqrt2,\\sqrt3,e\\}$ and $k\\le4$, together with the $22$ sequences $a(n)$ listing the positions of their $0$s and $1$s. For $21$ of these he conjectured that $2n-a(n)$ is unbounded below and above, and for the remaining one that $a(n)-2n$ is unbounded above. We settle all $22$ conjectures: $19$ are true and $3$ are false. The false ones all come from $r=\\sqrt2$ with $k\\in\\{2,4\\}$: the partial sums of $2s_k(n)-1$ never exceed $0$ (for $k=2$) or $1$ (for $k=4$). Hence $a(n)\\ge2n$ for A327207, $2n-a(n)\\ge1$ for A327206, and $2n-a(n)\\ge0$ for A327223. For even $k$ the qualitative statements follow, through a short reduction, from a theorem of Ying and Zheng on the one-sided boundedness of the local discrepancy $D_N(α,1/2)$, and also from earlier formulas of Rocadas and Schoissengeier, which Amoroso and Omarjee applied to $r=e$; for $r\\in\\{\\varphi,\\sqrt2,\\sqrt3\\}$ they also follow from results of Boshernitzan and Ralston and of Dolgopyat and Sarig. The cases with odd $k$, where that reduction leads to a sum of two local discrepancies with irrational cut points, are new, and so are the exact bounds. For quadratic $r$ we prove the results with Ostrowski-automatic sequences, verified in Walnut, and an exact block-sum analysis that also gives the growth rates of the extremes; for even $k$ these rates also follow from known results on $D_N(α,1/2)$. For $r=e$ we prove an exact formula for the discrepancy at $N=tq_i$, where $q_i$ are the convergent denominators of $e$, and obtain closed forms along $N=tq_{3j-2}$.",
+          "authors": [
+            "Alex Ashburn"
+          ],
+          "published": "2026-11-27T05:54:23+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36932v1",
+          "entry_id": "http://arxiv.org/abs/2611.36932v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36932v1",
+          "title": "Rigorous computation of norm exponents of real and complex self-projective IFS, with applications to circle packings, continued fractions and the Levitt--Yoccoz gaskets",
+          "summary": "The norm exponent $s_N$ of a self-projective iterated function system (IFS) on $RP^d$ or $CP^d$ is the critical exponent of the series $\\sum_I\\|A_I\\|^{-t}$, where the $A_I$ are the products of the matrices, normalised by $|\\det A|=1$, that induce its generators. For $d=1$ and under the hypotheses of Bowen's formula, $s_N$ is twice the Hausdorff dimension of the limit set. We present an algorithm for the rigorous computation of $s_N$ to many digits.\n  Our method builds on the method of Vytnova and Wormell and changes the way the computation is carried out in three respects: (1) the transfer operator is applied directly to the test function; (2) the discrete eigenproblem is solved by mixed-precision refinement; (3) the proof is run with a few extra digits and evaluates the test function from its Chebyshev coefficients, rather than from its values at the nodes, so that rounding has a negligible effect on the certified interval and the proof is up to ten times faster in our tests. These changes do not depend on the system: what a new system requires is its own error bounds.\n  We apply the algorithm to five cases. We compute the Hausdorff dimension of the Apollonian gasket to 259 decimal places and that of the set $E_2$ to 17002 decimal places; the previous records were 128 decimal places (Vytnova and Wormell) and 200 (Pollicott and Vytnova). We compute to more than 1000 decimal places the dimensions of five sets of continued fractions with digits in an arithmetic progression and to $148$ decimal places that of the residual set of the separation-3 packing. Finally, we compute to 251, 58 and 27 decimal places the norm exponents of the semigroups that generate the Levitt--Yoccoz gaskets of dimensions 2, 3 and 4, which are also Baragar's exponents of the Markoff--Hurwitz equations in 4, 5 and 6 variables.",
+          "authors": [
+            "Roberto De Leo"
+          ],
+          "published": "2026-11-27T05:48:24+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36931v1",
+          "entry_id": "http://arxiv.org/abs/2611.36931v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36931v1",
+          "title": "Kimberling's linear complementary equations: automatic structure and exact bounds",
+          "summary": "In 2018 Kimberling added to the On-Line Encyclopedia of Integer Sequences the solutions of complementary equations such as $a(n)=2b(n-1)-b(n-2)+2n$, where $a(0)=1$, $a(1)=2$, $b(0)=3$, $b(1)=4$, and $b$ is the increasing sequence of positive integers not in $a$. For $21$ of these sequences he conjectured bounds of the form $L<x(n)-ρn<U$ for $n\\ge1$, where $ρ$ is the growth constant of $x$. The $11$ equations behind these conjectures have the form $a(n)=2b(n-s)-b(n-s-1)+kn+c$ with $s\\in\\{0,1\\}$ and $k\\in\\{2,3,4\\}$. For each of them we show that $a(n)-(k+1)n$ and $b(n)-n$ are sums of an explicit shift function and an automatic sequence in the Ostrowski numeration system of $[0;k,k,k,\\dots]$, and we verify this with the Walnut prover. From this we compute the exact infimum and supremum of $x(n)-ρn$ for all $22$ sequences; they lie in $\\mathbb{Q}(\\sqrt{k^2+4})$. Twenty of the $21$ conjectures are true, three of them after a misprint is corrected. The conjecture for A297836 is false: it fails at $n=2$ and for infinitely many $n$. We also prove a conjecture of Kimberling and Moses (2019) on three sequences defined by a mex rule, by showing that the first of them is $\\lfloor(1+\\sqrt2)n+1+\\sqrt2/2\\rfloor$.",
+          "authors": [
+            "Alex Ashburn"
+          ],
+          "published": "2026-11-27T05:47:24+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36895v1",
+          "entry_id": "http://arxiv.org/abs/2611.36895v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36895v1",
+          "title": "Prime-level congruence rigidity for $\\mathrm{SL}_2(\\mathbb F_q[t])$",
+          "summary": "Let $A=\\mathbb F_q[t]$. We classify the automorphisms of $\\mathrm{SL}_2(A)$ that send the principal congruence subgroup $Γ(p)$ to a congruence subgroup for infinitely many primes $p$. They are precisely those obtained by applying a ring automorphism of $A$ entrywise and then conjugating by a matrix in $\\mathrm{GL}_2(A)$. For any finite set of primes, we construct a Reiner automorphism sending $Γ(p)$ to a congruence subgroup at exactly those primes. Let $L$ be the linear map defining a Reiner automorphism. For each prime $s$, $Γ(s)$ is the image of some prime-level subgroup $Γ(p)$ precisely when $f\\mapsto L(f)\\bmod s$ is multiplicative on $A$. If the residue field at $p$ has at least four elements, then every noncongruence image of $Γ(p)$ has the same reduction as $\\mathrm{SL}_2(A)$ modulo every nonzero polynomial.",
+          "authors": [
+            "Sanghoon Kwon"
+          ],
+          "published": "2026-11-27T04:48:47+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36863v1",
+          "entry_id": "http://arxiv.org/abs/2611.36863v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36863v1",
+          "title": "Positive diagonal congruence and weight transformations of Ihara zeta functions",
+          "summary": "We construct identities relating the values of the Ihara zeta function at two sets of independent edge weights in $(0,1)$ on the same finite graph. Positive diagonal congruences between weighted vertex matrices in the Ihara--Bass formula are parameterized by positive solutions of the Gaussian cavity equations with positive associated vertex coefficients. When the non-backtracking edge adjacency matrix is irreducible, a unique such cavity solution exceeding an explicit reference solution in every component exists exactly when that edge adjacency matrix, weighted by the squared input edge weights, has spectral radius greater than one. This cavity solution determines a real-analytic weight transformation and an explicit prefactor relating the input and output zeta functions. The non-backtracking edge adjacency matrix weighted by the squared output edge weights has spectral radius below one. Positive definiteness of the weighted vertex matrix permits only the identity weight transformation. On a chain of $k$ labelled copies of $K_4$ joined by sufficiently weak edges, we prove that there are at least $2^k$ distinct positive cavity solutions with positive vertex coefficients. For uniform weights, the resulting functional equations recover the regular and biregular reciprocal relations.",
+          "authors": [
+            "Yuma Furuta",
+            "So Matsuura"
+          ],
+          "published": "2026-11-27T04:04:32+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36857v1",
+          "entry_id": "http://arxiv.org/abs/2611.36857v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36857v1",
+          "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+          "summary": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces.\n  On tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves the functional equivalence of silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, as well as the PicoRV32 core against the official RISC-V Sail spec, finding a real RISC-V spec bug (in the FENCE instruction) in PicoRV32.",
+          "authors": [
+            "Chenrui Cao",
+            "Chongxiao Li",
+            "Yutong Wu",
+            "Hongqin Lyu",
+            "Di Huang",
+            "Chuanhao Wang",
+            "Lei Zhang",
+            "Chao Wang",
+            "Tian Zhi",
+            "Rui Zhang",
+            "Zidong Du",
+            "Qi Guo",
+            "Xing Hu",
+            "Yunji Chen"
+          ],
+          "published": "2026-11-27T03:52:26+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36835v1",
+          "entry_id": "http://arxiv.org/abs/2611.36835v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36835v1",
+          "title": "Improved bounds for non-vanishing transversals",
+          "summary": "Given $A_1,\\ldots,A_m \\subseteq \\mathbb{Z}$, a non-vanishing transversal is a sequence $(a_1,\\ldots,a_m) \\in A_1\\times\\ldots\\times A_m$ with no non-empty zero-sum subsequence. Let $g(m)$ be the least positive integer $n$ such that any $A_1,\\ldots,A_m$ of size $n$ have a non-vanishing transversal. It is not difficult to see that $g(m) \\geq m+1$, and Goddyn and Tarsi conjectured that this is tight. In this direction, Alon and Ruzsa proved the upper bound $g(m) \\leq m^{1+o(1)}$, in the quantitative form $g(m) \\leq m\\exp\\bigl(O(\\sqrt{\\log m\\log\\log m})\\bigr)$. In this paper, we improve this to $g(m) = O\\bigl(m(\\log m)^2\\bigr)$. The key ingredient is an improved upper bound on the expected minimum fractional part in a random dilate of a set of $n$ integers, which was found by GPT-6 Astra.",
+          "authors": [
+            "Adrian Beker"
+          ],
+          "published": "2026-11-27T03:11:36+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36833v1",
+          "entry_id": "http://arxiv.org/abs/2611.36833v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36833v1",
+          "title": "A sharp convergence criterion for a Yamabe-type flow",
+          "summary": "Let $(M^n,g)$ be a closed connected Riemannian manifold and $Ψ$ a smooth potential with positive generalized Yamabe constant. For $n\\ge4$, we prove that the normalized Yamabe-type flow converges smoothly from every positive smooth initial value if and only if $Ψ\\le R_g$.\n  In dimension three, either $Ψ\\le R_g$ or positivity of the Green function's regular part at every pole ensures convergence at arbitrary initial energy. On the unit round $\\mathbb{RP}^3$, all trajectories converge for constant potentials $6<Ψ<8$, which exceed the scalar curvature. In dimension four, at any prescribed point where $Ψ>R_g$, we construct a concentrating trajectory with initial energy arbitrarily close to the spherical value from above.",
+          "authors": [
+            "Hongyu Chen",
+            "Li Ma"
+          ],
+          "published": "2026-11-27T03:07:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36828v1",
+          "entry_id": "http://arxiv.org/abs/2611.36828v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36828v1",
+          "title": "Weighted designs of harmonic index",
+          "summary": "Let $X$ be a finite subset of the unit sphere $\\mathbb{S}^{d-1}$, $d\\ge3$. We introduce the \\emph{weighted harmonic strength} $T_\\ast(X)$: the set of positive integers $\\ell$ such that, for some positive weight $w$ on $X$, the weighted sum $\\sum_{\\boldsymbol{x}\\in X}w(\\boldsymbol{x})P(\\boldsymbol{x})$ vanishes for every harmonic polynomial $P$ of degree $\\ell$; here the weight may depend on $\\ell$. It contains the harmonic strength $T(X)$, and the two sets agree whenever $X$ is a single orbit of a finite subgroup of the orthogonal group. Our main tool is a criterion, uniform in the weight, which excludes from $T_\\ast(X)$ every even index beyond an explicit threshold; the threshold is obtained from the Laplace integral representation of the Gegenbauer polynomials, and can be determined in exact arithmetic. Together with a reduction of the design condition to a Gram matrix attached to the orbits of a symmetry group, this turns the determination of $T_\\ast(X)$ into a finite computation. We carry it out for unions of normalized shells of $\\mathbb{Z}^3$, of $D_4\\cup\\sqrt{2}D_4^\\ast$ and of $E_8$. In particular, the point sets underlying the spherical cubature formulas of de la Harpe, Pache and Venkov carry a long list of sporadic harmonic indices far beyond their design strength.",
+          "authors": [
+            "Masatake Hirao",
+            "Hiroshi Nozaki",
+            "Koji Tasaka",
+            "Satoshi Wakatsuki"
+          ],
+          "published": "2026-11-27T02:59:13+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36811v1",
+          "entry_id": "http://arxiv.org/abs/2611.36811v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36811v1",
+          "title": "Erdős-Szekeres bound for induced Ramsey numbers",
+          "summary": "The Erdős-Szekeres bound from 1935 gives $\\log r(F,H)=O(s\\log(2t/s))$ for all graphs $F$ and $H$ on $s$ and $t$ vertices, respectively, where $2\\le s\\le t$. We prove that this bound extends to induced Ramsey numbers. The dependence on $s$ and $t$ is optimal in general, up to an absolute constant factor.",
+          "authors": [
+            "Rajko Nenadov"
+          ],
+          "published": "2026-11-27T02:33:12+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36796v1",
+          "entry_id": "http://arxiv.org/abs/2611.36796v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36796v1",
+          "title": "The Entire Integer-antimagic Spectra of Connected Graphs",
+          "summary": "For a connected simple graph $G$, let $\\IAM(G)$ denote the set of integers $k\\geq2$ for which $G$ admits a nowhere-zero $\\Z_k$-antimagic edge labeling.\n  We prove that every connected simple graph of order at least three has an integer-antimagic spectrum consisting of all integers above its least admissible modulus. Combined with the known minimum-modulus classification of Jones and Zhang, this gives the complete integer-antimagic spectrum of every such graph and establishes the interval-spectrum conjecture.\n  The principal new ingredient is a constructive theorem for trees: every tree of order $n\\geq3$ is $\\Z_k$-antimagic for $k\\geq n+2$, and the bound improves to $k\\geq n+1$ except for even-order stars.\n  The proof uses feasible vertex weights, path switching, and a zero-edge elimination method. When a unique zero vertex weight occurs at an internal vertex, a matching argument first repairs its incident edges. The edge-addition theorem of Odabasi, Roberts, and Low then transfers the tree result to all connected graphs.",
+          "authors": [
+            "Richard M. Low",
+            "Ugur Odabasi",
+            "Dan Roberts"
+          ],
+          "published": "2026-11-27T02:02:51+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36789v1",
+          "entry_id": "http://arxiv.org/abs/2611.36789v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36789v1",
+          "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
+          "summary": "We prove that every finite weakly reversible reaction network, modelled as a continuous-time Markov chain with stochastic mass-action kinetics, is positive recurrent on each of its communicating classes for every choice of positive rate constants. The minimal chain is non-explosive, every state has a finite mean return time, and on each infinite class the stationary distribution $π$ has factorial-type tails: for every $δ>0$ there is $C_δ<\\infty$ with $x!\\,π(x)\\le C_δ\\exp\\big(δ\\, m(x)\\log(2+m(x))\\big)$, where $m(x)=\\max_i x_i$. This resolves a conjecture of Anderson and Kim. The proof constructs a Lyapunov function for the embedded jump chain from local potentials, one for each logarithmic direction in which the class is unbounded. Each local potential is defined through minimal-peak levels of the network projected onto its direction and is controlled by a layered Poisson sampling argument. The local potentials are glued by an affine approximation lemma with arbitrary tolerances, and the resulting shell drift, combined with a pointwise return estimate, gives a factorial bound on the occupation measure of an excursion. The factorial occupation bound and the finiteness of the mean return time have been formally verified in Lean 4.",
+          "authors": [
+            "Sibo Peng",
+            "Chen Deng",
+            "Yuntao Zou"
+          ],
+          "published": "2026-11-27T01:54:09+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36768v1",
+          "entry_id": "http://arxiv.org/abs/2611.36768v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36768v1",
+          "title": "Clique-cutsets and spanning trees without small-degree stems",
+          "summary": "For an integer $k\\ge2$, a $[2,k]$-ST is a spanning tree\n  with no vertex of degree $2$ through $k$. Let $G$ be a\n  connected graph of sufficiently large order $n$. We prove\n  that if $|N_G(x)\\cup N_G(y)|\\ge(n-2)/2$ for every pair of\n  nonadjacent vertices $x,y$, then $G$ has a $[2,k]$-ST\n  if and only if it does not belong to either of the two\n  exceptional families. In particular, we answer\n  Conjecture~1.7 proposed in [10].",
+          "authors": [
+            "Yibo Li"
+          ],
+          "published": "2026-11-27T01:15:56+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36760v1",
+          "entry_id": "http://arxiv.org/abs/2611.36760v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36760v1",
+          "title": "Accumulation points and small values of the group-theoretical Gauss function",
+          "summary": "For a finite group $G$, Fasolă and Tărnăuceanu introduced the group-theoretical Gauss function $f(G)=\\frac{1}{|G|}\\sum_{H\\le G}|\\mathrm{Aut}(H)|$. Tărnăuceanu recently solved three open problems on $f$ and asked for the accumulation points of $\\mathrm{Im}(f)$, or whether $\\mathrm{Im}(f)$ is closed and discrete in $[1,\\infty)$. Using the identity $S(G)=\\sum_{[H]}|\\mathrm{Inj}(H,G)|$, we obtain closed forms of $f$ for all rank-2 abelian $p$-groups, for $\\mathbb{Z}_{p^k}\\times\\mathbb{Z}_p^r$, and for the modular $p$-groups $M_{p^n}$. In particular $f(\\mathbb{Z}_{2^k}\\times\\mathbb{Z}_2)=3-2^{-k}\\to 3=f(D_{10})$, so $\\mathrm{Im}(f)$ is not discrete. Coprime multiplicativity then yields infinitely many accumulation points, and every finite derived set of $\\mathrm{Im}(f)$ is nonempty and contains non-integers, so the Cantor-Bendixson rank of its closure is at least $ω$. We classify the finite abelian groups with $f(G)<3$, so that $3$ is the smallest accumulation point of $f$ on abelian groups, observe that $3$ is also approached by nonabelian groups, and give an elementary proof of the bound $f(G)\\ge 5/2$ for noncyclic abelian groups. We also correct four entries of a table and two inline computations in Tărnăuceanu's paper, including $|\\mathrm{Aut}(\\mathbb{Z}_9\\rtimes\\mathbb{Z}_{2^k})|=27\\cdot 2^k$ and $f(\\mathbb{Z}_9\\rtimes\\mathbb{Z}_{2^k})=5$. All main results are formally verified in Lean 4 with Mathlib.",
+          "authors": [
+            "Alejandro Rey Sanchez"
+          ],
+          "published": "2026-11-27T01:00:47+00:00"
+        },
+        {
+          "paper_id": "http://arxiv.org/abs/2611.36743v1",
+          "entry_id": "http://arxiv.org/abs/2611.36743v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36743v1",
+          "title": "Generalizing Cobham's Theorem to $F$-Automata",
+          "summary": "We provide two generalizations of Cobham's Theorem from automata theory to the setting of $F$-automatic sequences and sets for a linear map $F: \\mathbb{Z}^d \\rightarrow \\mathbb{Z}^d$. We produce as special cases in dimension $2$ a proof of a conjecture of Hansel and Safer distinct from the recent proof by Bustos-Gajardo, Fokkink, and Yassawi, as well as a proof that Cobham's Theorem is satisfied for any imaginary quadratic integers $w$ and $z$ with multiplicatively independent moduli greater than $1$, and with at least one of $w$ and $z$ having no real power. We also provide a classification of which Presburger definable sets are $F$-automatic.",
+          "authors": [
+            "Laindon Burnett"
+          ],
+          "published": "2026-11-27T00:21:53+00:00"
+        }
+      ],
+      "interest_results": {
+        "http://arxiv.org/abs/2611.37919v1": false,
+        "http://arxiv.org/abs/2611.37908v1": false,
+        "http://arxiv.org/abs/2611.37907v1": false,
+        "http://arxiv.org/abs/2611.37903v1": false,
+        "http://arxiv.org/abs/2611.37890v1": false,
+        "http://arxiv.org/abs/2611.37864v1": false,
+        "http://arxiv.org/abs/2611.37859v1": false,
+        "http://arxiv.org/abs/2611.37848v1": false,
+        "http://arxiv.org/abs/2611.37827v1": false,
+        "http://arxiv.org/abs/2611.37821v1": false,
+        "http://arxiv.org/abs/2611.37813v1": false,
+        "http://arxiv.org/abs/2611.37811v1": false,
+        "http://arxiv.org/abs/2611.37803v1": false,
+        "http://arxiv.org/abs/2611.37797v1": false,
+        "http://arxiv.org/abs/2611.37789v1": false,
+        "http://arxiv.org/abs/2611.37780v1": false,
+        "http://arxiv.org/abs/2611.37757v1": false,
+        "http://arxiv.org/abs/2611.37742v1": false,
+        "http://arxiv.org/abs/2611.37709v1": true,
+        "http://arxiv.org/abs/2611.37707v1": false,
+        "http://arxiv.org/abs/2611.37698v1": false,
+        "http://arxiv.org/abs/2611.37697v1": false,
+        "http://arxiv.org/abs/2611.37696v1": false,
+        "http://arxiv.org/abs/2611.37666v1": false,
+        "http://arxiv.org/abs/2611.37654v1": false,
+        "http://arxiv.org/abs/2611.37651v1": false,
+        "http://arxiv.org/abs/2611.37649v1": false,
+        "http://arxiv.org/abs/2611.37638v1": false,
+        "http://arxiv.org/abs/2611.37621v1": false,
+        "http://arxiv.org/abs/2611.37603v1": false,
+        "http://arxiv.org/abs/2611.37599v1": false,
+        "http://arxiv.org/abs/2611.37591v1": false,
+        "http://arxiv.org/abs/2611.37577v1": false,
+        "http://arxiv.org/abs/2611.37572v1": false,
+        "http://arxiv.org/abs/2611.37570v1": false,
+        "http://arxiv.org/abs/2611.37567v1": false,
+        "http://arxiv.org/abs/2611.37533v1": false,
+        "http://arxiv.org/abs/2611.37530v1": false,
+        "http://arxiv.org/abs/2611.37518v1": false,
+        "http://arxiv.org/abs/2611.37492v1": true,
+        "http://arxiv.org/abs/2611.37457v1": false,
+        "http://arxiv.org/abs/2611.37447v1": false,
+        "http://arxiv.org/abs/2611.37436v1": false,
+        "http://arxiv.org/abs/2611.37412v1": false,
+        "http://arxiv.org/abs/2611.37388v1": false,
+        "http://arxiv.org/abs/2611.37383v1": false,
+        "http://arxiv.org/abs/2611.37382v1": false,
+        "http://arxiv.org/abs/2611.37339v1": false,
+        "http://arxiv.org/abs/2611.37336v1": false,
+        "http://arxiv.org/abs/2611.37269v1": false,
+        "http://arxiv.org/abs/2611.37261v1": false,
+        "http://arxiv.org/abs/2611.37245v1": false,
+        "http://arxiv.org/abs/2611.37231v1": false,
+        "http://arxiv.org/abs/2611.37215v1": false,
+        "http://arxiv.org/abs/2611.37210v1": false,
+        "http://arxiv.org/abs/2611.37199v1": false,
+        "http://arxiv.org/abs/2611.37198v1": false,
+        "http://arxiv.org/abs/2611.37167v1": false,
+        "http://arxiv.org/abs/2611.37156v1": false,
+        "http://arxiv.org/abs/2611.37153v1": false,
+        "http://arxiv.org/abs/2611.37150v1": false,
+        "http://arxiv.org/abs/2611.37137v1": false,
+        "http://arxiv.org/abs/2611.37094v1": false,
+        "http://arxiv.org/abs/2611.37046v1": false,
+        "http://arxiv.org/abs/2611.37028v1": false,
+        "http://arxiv.org/abs/2611.37020v1": false,
+        "http://arxiv.org/abs/2611.37017v1": false,
+        "http://arxiv.org/abs/2611.37002v1": false,
+        "http://arxiv.org/abs/2611.36997v1": false,
+        "http://arxiv.org/abs/2611.36993v1": false,
+        "http://arxiv.org/abs/2611.36972v1": false,
+        "http://arxiv.org/abs/2611.36940v1": true,
+        "http://arxiv.org/abs/2611.36932v1": true,
+        "http://arxiv.org/abs/2611.36931v1": true,
+        "http://arxiv.org/abs/2611.36895v1": false,
+        "http://arxiv.org/abs/2611.36863v1": false,
+        "http://arxiv.org/abs/2611.36857v1": false,
+        "http://arxiv.org/abs/2611.36835v1": false,
+        "http://arxiv.org/abs/2611.36833v1": false,
+        "http://arxiv.org/abs/2611.36828v1": false,
+        "http://arxiv.org/abs/2611.36811v1": false,
+        "http://arxiv.org/abs/2611.36796v1": false,
+        "http://arxiv.org/abs/2611.36789v1": false,
+        "http://arxiv.org/abs/2611.36768v1": false,
+        "http://arxiv.org/abs/2611.36760v1": false,
+        "http://arxiv.org/abs/2611.36743v1": true
+      },
+      "interest_reasons": {
+        "http://arxiv.org/abs/2611.37919v1": "noul=0.350 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37908v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37907v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37903v1": "noul=0.400 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37890v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37864v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37859v1": "noul=0.240 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37848v1": "noul=0.110 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37827v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37821v1": "noul=0.220 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37813v1": "noul=0.240 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37811v1": "noul=0.380 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37803v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37797v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37789v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37780v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37757v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37742v1": "noul=0.290 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37709v1": "noul=0.540 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37707v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37698v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37697v1": "noul=0.110 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37696v1": "noul=0.090 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37666v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37654v1": "noul=0.120 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37651v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37649v1": "noul=0.120 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37638v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37621v1": "noul=0.460 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37603v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37599v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37591v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37577v1": "noul=0.230 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37572v1": "noul=0.090 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37570v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37567v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37533v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37530v1": "noul=0.230 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37518v1": "noul=0.100 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37492v1": "noul=0.680 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37457v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37447v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37436v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37412v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37388v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37383v1": "noul=0.090 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37382v1": "noul=0.220 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37339v1": "noul=0.160 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37336v1": "noul=0.080 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37269v1": "noul=0.180 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37261v1": "noul=0.130 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37245v1": "noul=0.170 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37231v1": "noul=0.080 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37215v1": "noul=0.480 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37210v1": "noul=0.330 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37199v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37198v1": "noul=0.080 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37167v1": "noul=0.400 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37156v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37153v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37150v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37137v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37094v1": "noul=0.280 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37046v1": "noul=0.040 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37028v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37020v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37017v1": "noul=0.030 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.37002v1": "noul=0.260 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36997v1": "noul=0.130 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36993v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36972v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36940v1": "noul=0.920 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36932v1": "noul=0.530 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36931v1": "noul=0.890 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36895v1": "noul=0.130 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36863v1": "noul=0.230 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36857v1": "noul=0.080 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36835v1": "noul=0.110 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36833v1": "noul=0.030 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36828v1": "noul=0.080 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36811v1": "noul=0.050 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36796v1": "noul=0.070 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36789v1": "noul=0.380 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36768v1": "noul=0.060 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36760v1": "noul=0.240 (threshold 0.5)",
+        "http://arxiv.org/abs/2611.36743v1": "noul=0.810 (threshold 0.5)"
+      },
+      "summaries": {
+        "http://arxiv.org/abs/2611.37709v1": {
+          "title": "唯一の平衡測度のベルヌーイ性と圧力の微分可能性",
+          "summary": "可算従順群 G 上の部分シフト X ⊂ A^G とポテンシャル φ ∈ C(X) を考える。熱力学形式の枠組みでは、φ の平衡測度は φ における topological pressure 汎関数の支持超平面に対応し、φ が唯一の平衡測度を持つことと圧力汎関数が φ で Gateaux 微分可能であることが同値になる。本論文は、唯一の平衡測度が Bernoulli であるための対応する特徴づけを与える。φ が唯一の平衡測度を持つとき、その測度が Bernoulli となるためには、C(X) の稠密部分空間に属する連続関数による摂動に関して圧力汎関数がその部分空間上の自然な seminorm に関して Fréchet 微分可能であることが必要である。d-bar-stable と呼ばれる部分シフトのクラスでは、この条件は十分でもある。証明は測度集中論における輸送-エントロピー不等式の同変類似を用いて導かれ、平衡測度のパラメータに関する d-bar-連続性や統計力学に現れる平衡測度の Bernoulli 性の証明への応用が示される。",
+          "keywords": [
+            "equilibrium measure",
+            "Bernoulli shift",
+            "topological pressure",
+            "Fréchet differentiability",
+            "subshift",
+            "amenable group"
+          ],
+          "appendix": "関連分野: symbolic dynamics（部分シフト、シフト空間）、ergodic theory に関連。測度集中論の輸送-エントロピー不等式の同変類似を用いる点で、enumerative combinatorics や computer-assisted proofs との直接の関連は薄い。"
+        },
+        "http://arxiv.org/abs/2611.37492v1": {
+          "title": "自明に真な述語はカーネル検証済み証明を無効化するか？リーマン予想に関するAlpöge Leanアーカイブの独立ビルドと依存関係監査",
+          "summary": "2026年11月20日にL. Alpögeが公開したLean 4アーカイブ（175,187ソースファイル）の主要定理はRiemannHypothesis型を持つ。Nielsenの批判は、幾何学的証人が自明・退化であり、関連する等式が定義により成立するため形式化が失敗すると主張する。定理の依存経路上の幾何述語は定数述語Trueである。著者らは固定Leanツールチェーンと固定コミットのMathlibキャッシュを用いて独立にソースビルドを行い、エラーなく完了した。ステートメントはMathlibのリーマン予想であり、公理依存はpropext、Classical.choice、Quot.soundのみである。コンパイル済み環境を2つの推移的依存関係走査で調べ、結果は1,478,219個の定数を含み完全一致した。anyGeometryには到達するが非自明述語geoOfには到達しないことを確認した。幾何証明書は構成・輸送されるが明示的な除去は検出されず、それを保持する2型のrecursorには到達しない。監査はprimitive projectionを検出し、合成開発で検証済みである。これらの知見は批判が混同する2つの問い、すなわち中間構成の意味と閉じた形式的導出の妥当性を分離する。自明にinhabitedな述語、定義的等式、明示的に割り当てられた中間量は、それ自体では健全な検証連鎖に受け入れられた定理を無効化しない。幾何証明書の除去可能性、アーカイブの数学的機構、批判が報告する他の構成の追跡は行っていない。他者による独立カーネル検証の報告は再現していない。本結果は特定の論理的異議に答えるものであり、主張された証明の認証ではない。",
+          "keywords": [
+            "Lean 4",
+            "Riemann Hypothesis",
+            "kernel-checked proof",
+            "transitive dependency traversal",
+            "axiom dependencies"
+          ],
+          "appendix": "関連分野: computer-assisted proofs and validated numerics (Lean)。形式的証明支援系Leanによる定理証明とカーネル検証、依存関係監査に関する研究であり、本分野に直接関連する。"
+        },
+        "http://arxiv.org/abs/2611.36940v1": {
+          "title": "語 ⌊(2n+k)r⌋−⌊(n+k)r⌋−⌊nr⌋ の非一様性と Kimberling の22の予想について",
+          "summary": "無理数 r>0 と整数 k≥1 に対し、語 s_k(n)=⌊(2n+k)r⌋−⌊(n+k)r⌋−⌊nr⌋ は 0 と 1 のみを値にとり、それぞれ密度 1/2 で現れる。2019年に Kimberling は r∈{φ, √2, √3, e} と k≤4 に対する11個のそのような語と、0 と 1 の位置を列挙する22個の数列 a(n) を OEIS に追加した。そのうち21個については 2n−a(n) が上下に非有界であること、残り1個については a(n)−2n が上に非有界であることを予想した。本研究はこれら22個の予想をすべて決着させ、19個が真で3個が偽であることを示す。偽となるのは r=√2 かつ k∈{2,4} の場合で、2s_k(n)−1 の部分和は k=2 では決して 0 を超えず、k=4 では決して 1 を超えない。偶数 k の場合、質的な主張は局所的非一様性 D_N(α,1/2) の片側有界性に関する Ying–Zheng の定理や Rocadas–Schoissengeier の公式から従い、r∈{φ, √2, √3} では Boshernitzan–Ralston や Dolgopyat–Sarig の結果からも従う。奇数 k の場合は新しい結果であり、厳密な上界・下界も与える。二次無理数 r に対しては Ostrowski 自動列を用い Walnut で検証し、極値の増大率も与える厳密なブロック和解析を行う。r=e に対しては収束分母 q_i に対し N=tq_i における非一様性の厳密公式を示し、N=tq_{3j−2} に沿った閉形式を得る。",
+          "keywords": [
+            "discrepancy",
+            "Sturmian word",
+            "Ostrowski-automatic sequence",
+            "Walnut",
+            "OEIS"
+          ],
+          "appendix": "combinatorics on words（語の非一様性・自動列）と computer-assisted proofs（Walnut による検証）に関連。Ostrowski 自動列やブロック和解析は語の組合せ論および計算機支援証明の文脈に位置する。"
+        },
+        "http://arxiv.org/abs/2611.36932v1": {
+          "title": "実および複素自己射影IFSのノルム指数の厳密計算：円充填、連分数、Levitt--Yoccozガスケットへの応用",
+          "summary": "実射影空間または複素射影空間上の自己射影反復関数系（IFS）に対し、行列積のノルムに基づく級数の臨界指数であるノルム指数 s_N を多桁で厳密に計算するアルゴリズムを提示する。d=1 かつ Bowen の公式の仮定の下では、s_N は極限集合のハウスドルフ次元の2倍に等しい。既存の Vytnova--Wormell 法を基に、(1) 転送作用素をテスト関数に直接作用させる、(2) 離散固有値問題を混合精度の反復改良で解く、(3) チェビシェフ係数からテスト関数を評価しつつ数桁余分に計算して証明を行う、という3点の改良により、丸め誤差の影響を無視できるほど小さくし、証明を最大10倍高速化する。応用として、Apollonian ガスケットのハウスドルフ次元を259桁、集合 E_2 の次元を17002桁で計算し、従来記録を更新する。さらに等差数列上の数字を持つ5つの連分数集合の次元を1000桁以上、分離3充填の残差集合の次元を148桁で計算し、次元2, 3, 4の Levitt--Yoccoz ガスケットを生成する半群のノルム指数をそれぞれ251桁、58桁、27桁で計算する。これらは4, 5, 6変数の Markoff--Hurwitz 方程式における Baragar 指数でもある。",
+          "keywords": [
+            "self-projective IFS",
+            "norm exponent",
+            "Hausdorff dimension",
+            "transfer operator",
+            "rigorous computation"
+          ],
+          "appendix": "興味ある分野との関連：computer-assisted proofs and validated numerics（区間演算・厳密計算による次元の認証）および complex and one-dimensional real dynamics（極限集合のハウスドルフ次元）に関連する。"
+        },
+        "http://arxiv.org/abs/2611.36931v1": {
+          "title": "Kimberlingの線形相補方程式：自動構造と厳密な界限",
+          "summary": "KimberlingがOEISに追加した相補方程式の解の列について、a(n)=2b(n-s)-b(n-s-1)+kn+c (s∈{0,1}, k∈{2,3,4}) の形の11方程式を扱う。各方程式に対し、a(n)-(k+1)n と b(n)-n が Ostrowski 記数法 [0;k,k,k,…] における明示的なシフト関数と自動列の和で表されることを示し、Walnut prover で検証する。これにより22列すべてについて x(n)-ρn の厳密な下限と上限を計算し、それらが ℚ(√(k²+4)) に属することを示す。21個の予想のうち20個が真であり（3つは誤植訂正後）、A297836 に関する予想は n=2 および無限個の n で反例となる。さらに Kimberling–Moses (2019) の mex 規則による3列に関する予想を、最初の列が ⌊(1+√2)n+1+√2/2⌋ であることを示して証明する。",
+          "keywords": [
+            "complementary equations",
+            "automatic sequence",
+            "Ostrowski numeration",
+            "Walnut prover",
+            "mex rule"
+          ],
+          "appendix": "combinatorics on words（自動列・Ostrowski記数法）、computer-assisted proofs and validated numerics（Walnutによる検証）、equational theories of words and monoids（相補方程式）に関連。数式はUnicodeで表記した。"
+        },
+        "http://arxiv.org/abs/2611.36743v1": {
+          "title": "コブハムの定理のF-オートマトンへの一般化",
+          "summary": "線形写像 F: ℤ^d → ℤ^d に対して、F-自動列およびF-自動集合の設定でコブハムの定理の2つの一般化を与える。2次元の場合の特別な系として、Bustos-Gajardo, Fokkink, Yassawiによる最近の証明とは異なる方法でHanselとSaferの予想を証明し、さらに乗法的に独立な絶対値が1より大きい虚二次整数 w, z であって w と z の少なくとも一方が実冪を持たないものに対してコブハムの定理が成立することを示す。また、どのPresburger定義可能集合がF-自動であるかの分類も与える。",
+          "keywords": [
+            "Cobham's Theorem",
+            "F-automatic sequences",
+            "F-automatic sets",
+            "Presburger definable sets",
+            "imaginary quadratic integers"
+          ],
+          "appendix": "関連分野: combinatorics on words（自動列）、数論的力学（虚二次整数の乗法的独立性）、計算機支援証明（分類・証明手法に関連する可能性）。"
+        }
+      },
+      "sent_paper_ids": [
+        "http://arxiv.org/abs/2611.37709v1",
+        "http://arxiv.org/abs/2611.37492v1",
+        "http://arxiv.org/abs/2611.36940v1",
+        "http://arxiv.org/abs/2611.36932v1",
+        "http://arxiv.org/abs/2611.36931v1",
+        "http://arxiv.org/abs/2611.36743v1"
+      ],
+      "discord_messages": {
+        "http://arxiv.org/abs/2611.37709v1": {
+          "message_id": "1576975626928398377",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        },
+        "http://arxiv.org/abs/2611.37492v1": {
+          "message_id": "1576975653549641752",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        },
+        "http://arxiv.org/abs/2611.36940v1": {
+          "message_id": "1576975689041842187",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        },
+        "http://arxiv.org/abs/2611.36932v1": {
+          "message_id": "1576975713519538320",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        },
+        "http://arxiv.org/abs/2611.36931v1": {
+          "message_id": "1576975733547475025",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        },
+        "http://arxiv.org/abs/2611.36743v1": {
+          "message_id": "1576975750488395787",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
           "read_requested": false,
           "read_window_expired": false,
           "reading_memo_sent": false,
@@ -12770,9 +14192,9 @@
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
-      "created_at": "2026-11-30T03:53:48.362835+00:00",
-      "updated_at": "2026-11-30T03:54:43.319260+00:00",
-      "finalized_at": "2026-11-30T03:54:43.319227+00:00"
+      "created_at": "2026-11-30T14:57:02.111512+00:00",
+      "updated_at": "2026-11-30T14:58:39.471017+00:00",
+      "finalized_at": "2026-11-30T14:58:39.470997+00:00"
     }
   ]
 }
