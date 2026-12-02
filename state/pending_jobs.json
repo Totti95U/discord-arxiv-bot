@@ -12764,10 +12764,11 @@
           "read_window_expired": false,
           "reading_memo_sent": true,
           "paper_thread_id": "1576975980017221693",
-          "qa_last_read_message_id": "1576975980017221693",
+          "qa_last_read_message_id": "1577205734075015179",
           "read_requested_at": "2026-11-30T14:59:20.483243+00:00",
           "reading_last_error": null,
-          "reading_memo_sent_at": "2026-11-30T14:59:32.535822+00:00"
+          "reading_memo_sent_at": "2026-11-30T14:59:32.535822+00:00",
+          "qa_last_error": null
         }
       },
       "reading_memos": {
@@ -15228,31 +15229,40 @@
           "message_id": "1577198022083870854",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1577481383541088370",
+          "qa_last_read_message_id": "1577481383541088370",
+          "read_requested_at": "2026-12-02T00:27:39.331723+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-02T00:27:50.192343+00:00"
         },
         "http://arxiv.org/abs/2611.38850v1": {
           "message_id": "1577198043818623059",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1577481436707946579",
+          "qa_last_read_message_id": "1577481436707946579",
+          "read_requested_at": "2026-12-02T00:27:50.397470+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-02T00:28:02.802393+00:00"
         },
         "http://arxiv.org/abs/2611.38689v1": {
           "message_id": "1577198062202388562",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1577481482602287145",
+          "qa_last_read_message_id": "1577481482602287145",
+          "read_requested_at": "2026-12-02T00:28:02.948370+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-02T00:28:13.998927+00:00"
         },
         "http://arxiv.org/abs/2611.38653v1": {
           "message_id": "1577198082603483218",
@@ -15275,7 +15285,44 @@
           "qa_last_read_message_id": null
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2611.38966v1": {
+          "conclusion": "Qp 上の代数係数を持つ任意の有理写像（次数 2 以上）について、p 進 Julia 集合 J(f) が反発周期点の閉包に一致するという Repelling Density Conjecture を解決した論文。核心は「J(f) が空でないコンパクト前向き不変部分集合を含めば Repelling(f)=J(f)」という判定法（Theorem B）と、代数係数なら J(f) が Qp 内の点を含むという事実（Proposition 5.1）の組合せにある。p 進複素力学の基本予想の一つを代数係数という広いクラスで肯定的に決着させた点に読む価値がある。",
+          "main_claims": "主結果は Theorem A（§1, p.1）: f ∈ Qp(z), deg f ≥ 2 ならば J(f) = Rep(f)（反発周期点の閉包）。これは Theorem B（§1, p.2）: f ∈ Cp(z), deg f ≥ 2 で J(f) が空でないコンパクト前向き不変部分集合を含むならば J(f) = Rep(f) に帰着される。Bézivin [3] により、既に 1 個の反発周期点の存在から密度が出るため、Theorem B の実質は「そのような部分集合の存在が反発周期点の存在を強制する」こと。Theorem A はさらに Proposition 5.1（§5, p.12）: f ∈ Qp(z), deg f ≥ 2, J(f) ≠ ∅ ならば J(f) ∩ Qp ≠ ∅ と Theorem B を組み合わせて導かれる。新規性は、係数の代数性のみを仮定して一般次数で予想を解決した点（従来は 2 次・3 次多項式、2 次有理写像、p > deg f、3 次有理写像などの特殊ケースのみ）。",
+          "method_outline": "1) §2 で p 進円板上の導関数評価（Lemma 2.1〜2.4）を整備。Weierstrass 準備定理と Gauss ノルムに基づく固定点・前像・臨界点の積公式が鍵。2) §3.1 で有限個の円板から puzzle U_N = ∩_{j=0}^N f^{-j}(U) と K_U を構成し、J(f) 上の円板直径が 0 に一様収束することを示す（Lemma 3.1）。3) §3.2 で J(f) 内の無限コンパクト極小集合 M 上の臨界点周りの入れ子円板 V^n_i と return map R_n を構成（Lemma 3.2）。4) §3.3 で return map を central edge と non-central edge を持つ有向多重グラフ G_n で記録し、non-central 部分グラフ N_n の閉歩道の有無で場合分け（Proposition 3.4, 3.5）。5) §4 で Theorem B を証明: Zorn で極小集合 M を取り、M∩Crit(f)=∅ の場合は縮小写像の不動点として反発点を直接構成、M∩Crit(f)≠∅ の場合はグラフ議論で矛盾を導く。6) §5 で Lemma 5.2（代数点を避ける円板分割）と Lemma 5.3（円板上の重み付きグラフと Lipschitz 評価）から Proposition 5.1 を示し、Theorem A を完成。既存道具は Benedetto の p 進力学 [1]（Lemma 14.8, Prop 3.20/3.25/3.29）、Weierstrass 準備、Bézivin [3]、Zorn の補題。新しい部分は return map の多重グラフ記録と、代数点回避円板分割による代数性の利用。",
+          "research_connection": "論文に明記された接点: (a) complex and one-dimensional real dynamics — Fatou/Julia の古典的 Repelling Density 定理の p 進類似であり、Julia の homoclinic 構成と Fatou の非正規性議論を p 進化している（§1）。(b) arithmetic dynamics — Qp 上の有理写像、代数点、有限次拡大の整数環のコンパクト性、臨界点・極の代数性を本質的に使う（§5, Lemma 5.2）。(c) symbolic dynamics 的要素 — return map を有向多重グラフの閉歩道として符号化し、閉歩道の存在を反発周期点の存在に翻訳する（§3.3, Proposition 3.4/3.5）。推測（論文に明記なし）: 同様の多重グラフ符号化は p 進写像の zeta 関数・エントロピー計算（引用 [10] の枠組み）や subshift of finite type との対応に発展しうる。combinatorics on words、monotile、Lean 等との明記された接点は確認できず。",
+          "reading_guide": "前提知識: 非アルキメデス体 Cp と p 進絶対値、円板と Gauss ノルム、Weierstrass 準備定理、p 進有理写像の Fatou/Julia 集合と等連続性（Benedetto [1] の該当章）。まず §1 の予想・Theorem A/B と Bézivin 還元の説明を読み、次に Lemma 2.1〜2.3 の積公式、Lemma 3.1（puzzle の基本性質）、Lemma 3.2（return map の構成）、Definition 3.3 と Proposition 3.4/3.5 を押さえる。Theorem B の証明（§4）は場合分けの骨格だけ追い、詳細は必要に応じて。Theorem A は §5 の Proposition 5.1 と Lemma 5.2/5.3 が本質なので精読推奨。全文精読より「§1 + §2 の補題 + §3.1–3.3 の定義と命題 + §5」の選択精読が効率的。",
+          "follow_up_questions": [
+            "Theorem B の仮定「J(f) が空でないコンパクト前向き不変部分集合を含む」は、代数的でない超越係数の写像でどこまで成り立つか。反例や、代数性を弱めた十分条件はあるか。",
+            "Proposition 5.1 の証明で使う「代数点を避ける円板分割」（Lemma 5.2）は、J(f) が Qp と交わることの証明に有限次拡大の整数環のコンパクト性をどう効かせているか、各ステップを具体例（例: p 進 Chebyshev 型や臨界点が J 上にある写像）で確認したい。",
+            "多重グラフ G_n の central/non-central edge による符号化は、p 進有理写像の zeta 関数や周期点数の数え上げ（引用 [10] の枠組み）にどう接続できるか。N_n の閉歩道の有無と周期構造の対応をもう少し具体的に知りたい。"
+          ]
+        },
+        "http://arxiv.org/abs/2611.38850v1": {
+          "conclusion": "偶数または奇数アルファベット {a,b}（a と b の偶奇が同じ）上の smooth 列（無限回 run-length 微分可能な列。Oldenburger–Kolakoski 列 κ の一般化）を調べた論文。Sing の置換に基づく S-adic 表示を与え、ほぼ全ての smooth 列が一様再帰・線形因子複雑度・一様頻度を持つこと、言語が anti-complement-invariant であることを示し、多くの場合の因子複雑度 p(n) と文字頻度を具体的に決定する。mixed alphabet（a+b 奇数）の場合に未解決な κ 関連の難問に対し、偶奇が揃った場合はかなり構造が分かる、という対比が読みどころ。",
+          "main_claims": "主結果（Proposition 1.32, 1.33; Theorem 1.36, 1.37; Corollary 1.39, 1.41; Theorem 1.42、いずれも Section 1.4 に明記）:\n(1) S-adic 表示: 偶数/奇数アルファベットに対し有限アルファベット Σ、置換 σa,σb:Σ→Σ+ と πa,πb:Σ→A^2、文字 A∈Σ が存在し、C∞ は lim π_{t0}σ_{t1}...σ_{tn}(A^ω) の集合。directive sequence は trace t=T(x)=(D^n(x)_0)_n（Prop 1.32）。\n(2) anti-complement-invariance: D_f(u) が long（short でない）なら u∉L(x)。系として L(x) は complement-invariant でなく、L(x)⊊C∞_f（Prop 1.33, Cor 1.34）。\n(3) 再帰性: 全ての smooth 列は一様再帰。線形再帰 ⟺ x∈M（a>1 なら全列、a=1 なら P1/P2 条件を満たす列）（Theorem 1.36, Def 1.35）。\n(4) 因子複雑度: 偶数アルファベット、または b=a+2 の奇数アルファベットでは、ほぼ全ての smooth 列が同一の p(n) を持ち、b=a+2 なら p(0)=1, p(n)=2n (1≤n≤a+1), 2n+2 (n≥a+2)。偶数で b が大きい場合は 2<liminf p(n)/n<limsup p(n)/n<3 などの領域別評価（Theorem 1.37）。M′=M∪{1,3} 上の列は線形複雑度（Cor 1.39）。\n(5) 頻度: M′ の列は一様頻度を持つ（Cor 1.41）。偶数アルファベットでは文字頻度は各 1/2。奇数アルファベットで trace が cu^ω 型なら頻度は primitive 行列の Perron 固有ベクトルで与えられ、T(x)=(1b)^ω 型なら b の頻度は 1/(√(2b−1)+1)（Theorem 1.42）。\n新規性: 著者は既存結果（Sing の morphic 性、[13] の {1,3} 上の S-adic 表示、[3] の再帰性・辞書式最小列の頻度）を統合・拡張し、一般の偶数/奇数アルファベットでの S-adic 表示、anti-complement-invariance、M による線形再帰の完全特徴づけ、複数ケースでの p(n) 決定、頻度の統一的计算を新規と主張している（Introduction の箇条書き）。",
+          "method_outline": "1. Kolakoski shift: primitive 写像 P_a,P_b を定義し、trace T:x↦(D^n(x)_0) の逆写像 E:A^N→C∞ を構成。(C∞,D) が full shift (A^N,S) と共役であることを示す（Prop 2.6）。ここは既存の Dekking の trace 概念の精緻化。\n2. S-adic 表示: Sing 型の置換 σa,σb と coding πa,πb を定義（Def 2.10）。鍵補題 P_c(y)=π_c σ_{y0} π^{-1}_{y0}(y) を示し、x=lim π_{t0}σ_{t1}...σ_{tn}(A^ω) を得る（Prop 2.11）。\n3. anti-complement-invariance: derivative のパリティ補題（Lemma 3.2）と short/long の区別を用い、D_f(u) が long なら u は現れないことを示す（Prop 3.3）。さらに forbidden factors と mandatory factors のリストを構成し、bispecial 因子の型判定の道具にする（Lemma 3.11–3.16）。\n4. 再帰性: 因子の高さに関する帰納法で一様再帰を示す（Theorem 1.36 (i)）。線形再帰は proper primitive S-adic 系に対する Durand の結果 [10] を適用して M 上で示し、M 外では recognizability（Lemma 4.4）と非線形再帰の反例構成（Lemma 4.5）で否定する。\n5. 因子複雑度: Cassaigne の bispecial 公式 b(n)=bs(n)−bw(n)（Theorem 1.5）と smooth word の bispecial 記述（[5] の Prop 5.4）を、与えられた x の言語に合わせて精密化。finite primitive P_{f,c} の長さ漸化式 ℓ_{n+1}=(a+b)/2·ℓ_n+2a を導き、強/弱 bispecial の長さ順序をアルファベットのパラメータ領域ごとに評価して p(n) を計算（Section 5）。\n6. 頻度: M は線形再帰から、M′\\M は limsup p(n)/n<3 から Boshernitzan の定理 [2] で一様頻度。文字頻度は primitive 置換の incidence 行列の Perron 固有ベクトルから計算（Section 6）。\n既存の道具: Cassaigne の bispecial 公式、Durand の線形再帰/S-adic 定理、Queffélec の primitive 置換の頻度理論、[5] の bispecial smooth word 記述。新しい部分: Sing 置換による一般アルファベットの S-adic 表示、anti-complement-invariance、M/M′ の分類とそれに基づく複雑度・頻度の統一的理解。",
+          "research_connection": "combinatorics on words: 因子複雑度 p(n)、bispecial 因子、再帰性（一様/線形）、文字頻度はど真ん中の話題。run-length encoding の反復で定義される列は repetition avoidance や word complexity の文脈で自然。string attractors や algorithms on words への直接の言及は確認できず。\nsymbolic dynamics: S-adic 系、primitive/proper 置換、線形再帰 subshift、unique ergodicity（一様頻度）が中心的。shift equivalence や zeta 関数への言及は確認できず。C∞ が shift 不変でない（Remark 1.11）点は subshift として扱えないことの注意。\narithmetic dynamics / complex dynamics / aperiodic order / computer-assisted proofs: 論文に明記された接点は確認できず。ただし aperiodic order の文脈では Kolakoski 列が model set と関連するという [1] の引用があり、間接的な接続は推測できる。\nenumerative combinatorics: p(n) の明示式（b=a+2 の場合）は数え上げ的結果。\nequational theories of words and monoids: 明記された接点は確認できず。",
+          "reading_guide": "前提知識: 語の組合せ論の基礎（factor, language, recurrent/uniformly recurrent/linearly recurrent, factor complexity）、置換と morphic/S-adic 列、primitive 置換の Perron–Frobenius 理論、Cassaigne の bispecial 公式。\n最初に読むべき: Definition 1.6–1.14（smooth 列・smooth word・derivative・finite derivative）、Definition 1.31（trace）、Proposition 2.6（trace と expansion の共役）、Definition 2.10 と Proposition 2.11（S-adic 表示）。その後、結果の全体像は Section 1.4 の Figure 1 と Theorem 1.36, 1.37, 1.42 を先に眺める。\n精読範囲: S-adic 表示と再帰性（Section 2, 4）は通読価値が高い。因子複雑度（Section 5）は技術的で長いので、Theorem 1.37 の証明の流れ（Lemma 5.5, 5.8, 5.9, 5.16, 5.17）と b=a+2 の場合（Theorem 1.37 (ii)）を追えば十分。頻度（Section 6）は短く、Theorem 1.42 の証明だけ読めばよい。mixed alphabet の未解決問題（Conjecture 1.20, 1.21）は背景として Section 1.3.1 を軽く読む。",
+          "follow_up_questions": [
+            "M′ に属さない smooth 列（特に a=1 で P2 を持たない {1,b} 上の列で b>3 の場合）の因子複雑度 p(n) と一様頻度の有無について、論文で分かっていることと未解決なことは何か。",
+            "Theorem 1.37 (iii)–(v) の liminf/limsup p(n)/n の評価は、実際に極限が存在しないことを示しているのか、それとも liminf と limsup の間の値に収束する列が存在する可能性を残しているのか。",
+            "anti-complement-invariance（Prop 1.33）は mixed alphabet（a+b 奇数）の場合にどこまで成立するか。κ に関する Keane 予想や L(κ)=C∞_f 予想との関係で、この結果から何が言えるか。"
+          ]
+        },
+        "http://arxiv.org/abs/2611.38689v1": {
+          "conclusion": "離散cat map（トーラス上の線形写像 T_m(x)=Ax mod m, A=(1 1; 1 2)）の軌道上で、空間的に隣接する点（king隣接）への「近接回帰」を有向ラグ付きグラフとして捉え、その連結成分と回復（recovery）確率を解析した論文。主結果は、m≥7 で各成分が孤立点・単一辺・2辺パス・葉付き三角形のいずれかになること（Theorem 3.1）、素数冪格子で回復時間分布と辺数・回復確率の明示式（Theorem 4.2）、素数冪持ち上げでの軌道所属安定性（Theorem 5.1）、Wall–Sun–Sun 素数を近接回帰ラグや回復確率比で特徴づけること（Theorem 5.3）。有向ラグを保持することで、同じ巡回構造・同じ exact-return landscape を持つ点も区別できる点が新規。離散力学系と数論（Fibonacci 周期、Wall–Sun–Sun）の橋渡しとして読む価値がある。",
+          "main_claims": "主な主張は以下。(1) Theorem 3.1（Section 3, m≥7）: king隣接による near-return graph R_m の各連結成分は孤立点・辺・2辺パス・葉付き三角形のみ。葉付き三角形が現れるのは 5∤m かつある n で A^n ≡ -I (mod m) のときに限り、ちょうど4個で、次数3頂点は c*=(1,-2)/5 の四分の一回転。(2) Proposition 2.2（Section 2）: landscape は H_B(x;z)/(1-z^{k(x)}) と表され、H_B(x;1)=1+deg_R(x)、z↑1 で (1+deg_R(x))/k(x) に収束。(3) 式(2.4): 一様な king 移動後の回復確率は deg_R(x)/deg_B(x)。(4) Theorem 4.2（Section 4, 素数 p>5）: 原始的変位 v に対し Vis_{p^a}(n,v) は τ∤n なら1、τ|n なら0。回復時間分布 P(D=n)=p^{-2a}（1≤n<K, τ∤n）、辺数 |E(R_{p^a})|=4K(1-1/τ)、回復確率 K(1-1/τ)/p^{2a}、条件付き期待回復時間 K/2。(5) Theorem 5.1（Section 5）: x が mod p 原始的で Q(y)=Q(x) なら、a≥s_p で x_a,y_a が同軌道にあることと x_{a+1},y_{a+1} が同軌道にあることは同値。細かい訪問時刻は n+jK_p(a)（一意な j∈{0,...,p-1}）。(6) Theorem 5.3: Wall–Sun–Sun 素数（p^2 | F_{p-(5/p)}、つまり s_p≥2）であることは、K_p(1)=K_p(2)、辺 e1→(2,-1) の有向ラグが side p と p^2 で一致、H_V(e1;z) が両格子で一致、P_2/P_1=p^{-2} のいずれとも同値。周期公式 K_p(a)=τ_p p^{max(0,a-s_p)}（式4.2）は既知の Fibonacci 周期持ち上げ法則の再導出と述べられている。新規性は、有向ラグ付き near-return graph による成分分類、回復確率・時間分布の厳密計算、Wall–Sun–Sun 素数の力学系的特徴づけ。",
+          "method_outline": "1. 設定: 有限集合上の置換 T と空間隣接グラフ B から near-return graph R を定義し、有向ラグ ℓ(x,y) を導入（Definition 2.1）。1周回分の生成関数 H_B と landscape の関係を幾何級数の和で示す（Proposition 2.2）。\n2. 二次不変量 Q(x)=x_2^2-x_1x_2-x_1^2=-det(x,Ax) を用い、king移動が Q を保つ条件を U=2x_2-x_1, W=x_2+2x_1 の線形合同条件（式3.2）に還元。候補辺の局所分類（Lemma 3.2）と、c* 周辺の具体的な辺の存続・削除の解析（Lemma 3.3）から Theorem 3.1 を証明。既存道具は二次不変量（Gaspari 系）で、有向ラグ付き成分分類が新しい部分。\n3. Fibonacci 行列 M=(0 1; 1 1)、H=2M-I、A=M^2 の関係と M^j の Fibonacci 表示（式4.1）を用い、τ_p=ord_p(A)、s_p=ν_p(F_{p-ε_p}) を導入。A^n-I の可逆性と p 冪での立ち上がりを評価して周期公式（Lemma 4.1, 式4.2）を導く。\n4. 訪問方程式 (A^n-I)x=v を場合分けして解き、Vis_{p^a}(n,v) の公式（式4.5）を得る。原始的変位では場合分けが消え（式4.6）、これから回復時間分布・辺数・回復確率（Theorem 4.2）を数え上げで導出。\n5. 持ち上げ: Q(y)=Q(x) の下で、y_a の持ち上げのうち Q を保つものがちょうど p 個あることを線形合同式（式5.1）で示し、細かい周期 pK の軌道点 p 個と一致させることで Theorem 5.1 と Corollary 5.2（観測窓内の訪問変位の安定化）を証明。\n6. 応用: e1 の近傍で Q≡-1 となる点が e1, Ae1, A^{-1}e1 の3点であることを使い、有向ラグ K_p(a)-1 と H_V(e1;z)=1+z+z^{K_p(a)-1} を計算。周期比と回復確率比（式4.8）を比較して Theorem 5.3 の同値性を確立。\n全体として、既存の Fibonacci 周期持ち上げ・二次不変量を道具とし、有向ラグ付き near-return グラフの分類と回復確率の厳密計数が新しい貢献。",
+          "research_connection": "combinatorics on words との接点: 明示的な言及はないが、Fibonacci 数列・Fibonacci 行列 M の冪表示（式4.1）と周期持ち上げは、Fibonacci 語や Sturmian 語の組合せ論と同じ数列的枠組みを共有する（推測）。symbolic dynamics との接点: 離散 cat map は有限トーラス上の置換で、周期構造・周期持ち上げは有限型シフトの周期点カウントやゼータ関数の類似物として読める（推測、論文はシフト空間やゼータ関数を明示しない）。arithmetic dynamics との接点: 論文で明記。Q の不変性、primitive 点、p 進的持ち上げ（a≥s_p での安定性）、Wall–Sun–Sun 素数の特徴づけは p 進的手法・数論的力学の典型的話題。computer-assisted proofs: Walnut・Lean・区間演算の使用は明記されず、証明は手計算的・厳密な合同式計算。enumerative combinatorics: 辺数 4K(1-1/τ)、Vis の数え上げ、回復時間分布は明示的な数え上げ結果。equational theories of words: 直接の接点は確認できず。aperiodic order / monoTile / cellular automata: 明示的言及なし。complex dynamics（Hénon, Julia 等）: cat map は双曲的代数力学系の離散版だが、論文は複素力学や kneading theory を扱わない。",
+          "reading_guide": "前提知識: 有限体・素数冪での合同式、行列の可逆性、Fibonacci 数列と Legendre 記号 (5/p)、置換の周期。Section 3 は二次形式 Q と king 移動の線形条件の計算が中心。まず Definition 2.1 と Proposition 2.2（landscape の生成関数表示と回復確率式(2.4)）を読み、次に Theorem 3.1 と Lemma 3.2・3.3（候補辺の分類）、続いて Lemma 4.1 と式(4.2)（周期公式）、Theorem 4.2（回復統計）、Theorem 5.1 と Theorem 5.3（持ち上げと Wall–Sun–Sun）を読む。Theorem 3.1 の証明は場合分けが長いので、成分型の分類結果と c* の三角形条件だけ先に把握し、詳細は必要時でよい。Theorem 4.2・5.1・5.3 は精読価値が高い。m=7 の Figure 2 と素数冪格子の Table 1 が具体例の確認に有用。全文精読より、Section 2, 3（結果と Lemma 3.3 周辺）, 4, 5 の主要定理を押さえる読み方が効率的。",
+          "follow_up_questions": [
+            "Theorem 3.1 の成分分類は m≥7 で示されているが、m=5,6 で成分が大きくなる具体例（10頂点・6頂点）の構造はどうなっており、m≥7 の境界はどこから本質的に効いているのか。",
+            "Theorem 5.1 の持ち上げ安定性は Q(y)=Q(x) という条件に依存しているが、Q が等しくない近接回帰辺については、どの程度のレベル a まで辺が存続しうるか、Corollary 5.2 の ν_p(Δv) 評価を具体的に与えられるか。",
+            "Theorem 5.3 は Wall–Sun–Sun 素数の存在を仮定した特徴づけだが、既知の計算範囲でこの同値条件のどれかが数値的に検証できるか。また、他の行列 B（det=1）や観測窓 V について同様の有界成分性が成り立つか（Section 6 の問い）。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
