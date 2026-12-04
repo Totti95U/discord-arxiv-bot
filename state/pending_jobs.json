@@ -16306,10 +16306,10 @@
       "discord_messages": {},
       "reading_memos": {},
       "notification_sent": true,
-      "retry_count": 2,
+      "retry_count": 3,
       "last_error": "summary failed for http://arxiv.org/abs/2611.39263v1: Error code: 402 - API budget exhausted.",
       "created_at": "2026-12-02T21:57:54.594702+00:00",
-      "updated_at": "2026-12-04T10:47:39.791358+00:00",
+      "updated_at": "2026-12-04T19:29:26.429168+00:00",
       "finalized_at": null
     },
     {
@@ -18672,15 +18672,41 @@
         "http://arxiv.org/abs/2612.00584v1": "noul=0.080 (threshold 0.5)",
         "http://arxiv.org/abs/2612.00582v1": "noul=0.320 (threshold 0.5)"
       },
-      "summaries": {},
-      "sent_paper_ids": [],
-      "discord_messages": {},
+      "summaries": {
+        "http://arxiv.org/abs/2612.01919v1": {
+          "title": "多項式力学系におけるParreau-Widom定数と臨界脱出",
+          "summary": "正の容量を持つ正則な全平面コンパクト集合に対し、そのParreau-Widom定数が、多項式近似列に沿った全臨界脱出量の一様な上界の最小値と一致することを示す。近似は力学系グリーン関数の対象集合のグリーン関数への一様収束で測られる。特に、全臨界脱出量がParreau-Widom定数を超えず、次数の増大に伴いその値に収束する列を構成する。さらに、対応するJulia集合はハウスドルフ距離で集合の境界に収束する。一様な脱出評価を持つ非自律的多項式列について、その充填Julia集合のParreau-Widom定数を各段階の臨界高さの和として表し、有限の合成から漸近最適な自律近似を構成する。間隔 Nₖ で分離された段階における二次摂動で Σₖ 2^(-Nₖ) < ∞ の場合、摂動のモジュラス（絶対値）のみに依存する総和可能性の判定条件を得る。固定した多項式についても、反復逆像のParreau-Widom定数の線形増大率と定数項を決定する。最後に、Julia集合のハウスドルフ次元が1未満である次数 d の双曲的多項式に対し、そのChebyshev-Widom因子が k → ∞ のとき dᵏ を法として -1 に合同な次数全体で一様に無限大に発散することを証明する。",
+          "keywords": [
+            "Parreau-Widom constant",
+            "critical escape",
+            "polynomial dynamics",
+            "Julia set",
+            "Chebyshev-Widom factors"
+          ],
+          "appendix": "複素および一次元実力学系（Julia/Fatou集合、多項式力学系）、および非自律系の力学系と関連する。"
+        }
+      },
+      "sent_paper_ids": [
+        "http://arxiv.org/abs/2612.01919v1"
+      ],
+      "discord_messages": {
+        "http://arxiv.org/abs/2612.01919v1": {
+          "message_id": "1578493482795016305",
+          "channel_id": "1451388059039039559",
+          "reaction_added": true,
+          "read_requested": false,
+          "read_window_expired": false,
+          "reading_memo_sent": false,
+          "paper_thread_id": null,
+          "qa_last_read_message_id": null
+        }
+      },
       "reading_memos": {},
       "notification_sent": true,
-      "retry_count": 1,
+      "retry_count": 2,
       "last_error": "summary failed for http://arxiv.org/abs/2612.00585v1: Error code: 402 - API budget exhausted.",
       "created_at": "2026-12-04T10:47:38.771623+00:00",
-      "updated_at": "2026-12-04T10:49:40.425180+00:00",
+      "updated_at": "2026-12-04T19:29:39.976954+00:00",
       "finalized_at": null
     }
   ]
