@@ -18933,11 +18933,14 @@
           "message_id": "1578691379322683403",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1578722059658207356",
+          "qa_last_read_message_id": "1578722059658207356",
+          "read_requested_at": "2026-12-05T10:36:31.064616+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-05T10:37:50.464677+00:00"
         },
         "http://arxiv.org/abs/2612.01028v1": {
           "message_id": "1578691458284912693",
@@ -18980,7 +18983,20 @@
           "qa_last_read_message_id": null
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2612.02185v1": {
+          "conclusion": "ローレンツ系の周期軌道とカオスを、軌道の厳密積分なしで検出する手法を提案した論文。孤立ブロックをセグメント列に分割し、ループに沿ったホモロジー的 transfer の Lefschetz 数が非零なら周期軌道が存在する（Theorem 3.4）。さらに Lorenz block では第一帰還写像が2記号全シフトに半共役で、全ての周期記号列が周期軌道で実現される（Theorem 4.4）。σ=10, b=8/3, r=18 に対する約15万セルの明示的ブロックを厳密有理演算で検証し、過渡カオス領域での最初の計算機援用証明を与えた点に価値がある（Theorem 5.6）。",
+          "main_claims": "(1) Theorem 3.4（Section 3.2, p.11）: ANR 条件の下で、セグメントのループ (C0,...,Cp−1) に対し ind(m_B,K)=Lef(h_B)。Lef(h_B)≠0 ならブロック B 内に周期軌道が存在し、その基本周期はループ時間で与えられる（Proposition 3.2）。これは時間周期系の [Sr] の主要結果の自律系版・一般化と位置付けられている。\n(2) Theorem 4.4（Section 4.4, p.17–18）: Lorenz block B（Definition 4.1, p.13; 条件 (L1)–(L3)）に対し、帰還写像 α の周期点で任意の周期記号列 s∈{L,R}^Z を itinerary に持つものが存在し、基本周期も保存される。よって itinerary map π は全射で、α は2記号全シフトに半共役。\n(3) Theorem 5.6（Section 5.5, p.39–40）: σ=10, b=8/3, r=18 に対し、約151,041セル（102,400 prisms + 48,641 tetrahedra、130,440頂点）からなる明示的 B が Lorenz block であることを計算機援用で証明。従って (a) 全ての周期記号列が周期軌道で実現され、(b) 第一帰還写像は2記号全シフトに半共役。\n(4) 著者主張の新規性: 13.926<r<24.06 の過渡カオス領域で σ=10, b=8/3 の記号力学を計算機援用証明した最初の例、およびローレンツ系でベクトル場の積分を全く必要としない最初の記号力学の計算機援用証明（著者らの知る限り）。Theorem 4.4 は [MSTW] で証明なしに言及されていたもの。",
+          "method_outline": "1. Section 2: 局所流・孤立ブロック B（B± コンパクト、∂B=B+∪B−）・セグメント（不変部分が空）を定義。隣接ペア/トリプル、chain、loop を導入し、Ważewski 性（Proposition 2.1）と貼り合わせ（Proposition 2.5）を使う。\n2. 隣接トリプル (C,D,E) で C∩D と D∩E を断面とみなし、 translation map m_D: C∩D/C∩D− → D∩E/D∩E− とホモロジー transfer h_D を定義（Section 2.3–2.4）。計算は Prop 2.3、積構造がある場合は Cor 2.4 による。ここは既存の位相幾何・Conley 理論的枠組み。\n3. ループに沿う transfer の合成 h_B を考え、Theorem 3.4 を証明。m_B を S1 を wedge した空間上の写像に拡張し、Lefschetz 固定点定理と固定点指数を用いて ind(m_B,K)=Lef(h_B) を導く。ここが本論文の新しい一般定理。\n4. Lorenz block を (L1)–(L3) で公理化し、周期語が C を複数回通る問題を cyclic cover（Lemma 4.3）で展開。周期語ごとにコピーのループを作り、transfer が1次元次数1の同型になることから Lef(h)≠0 を得て Theorem 4.4 を証明。\n5. r=18 の応用では、数値軌道を使って明示的セル集合を設計：Γ+ 周りの管 L を prisms のスラブ列で作り、R=M(L) を鏡像、junction C を tetrahedra で充填。C,L1,...,L4,R1,...,R4 に分割（Section 5.2）。構成は数値的だが証明は構成法に依存しない。\n6. 検証は4つの補題に還元：Lemma 5.1（面・辺・頂点の符号条件でブロック）、Lemma 5.2（埋め込み）、Lemma 5.3（管内 transfer）、Lemma 5.4（junction の exit set の組合せで transfer）。Proposition 5.5 で segment の不変部分が空。P1–P5 を exact rational arithmetic と Bernstein bounds で検査し、Theorem 5.6 を得る。既存の孤立ブロック・Lefschetz/Conley の道具に対し、segment/loop transfer と Lorenz block の検証法が新しい。",
+          "research_connection": "明記されている接点: symbolic dynamics そのもの。2記号全シフトへの半共役、周期記号列の実現、itinerary、Lorenz map の1次元還元（ただし設計の説明用で証明には未使用）が中心。computer-assisted proofs とも強く接続：exact rational arithmetic、Bernstein bounds、組合せ検証、Julia コード（validate.jl）、区間演算やベクトル場の積分を不要にする点。Conley index とホモロジー transfer は位相的ダイナミクスの道具。最終節では combinatorial multivector fields への拡張可能性が明記されている。\n推測を含む接点: combinatorics on words とは「全ての周期2進語が実現される」点で関係するが、語の複雑度・反復回避・string attractor・語等式は論文で議論されていない。SFT の zeta 関数・shift equivalence・shift 空間の自己同型も明示的には扱わない。transfer の符号行列（対角 +1、非対角 −1、id−χ 可逆）から周期性やゼータ的情報をさらに抽出できる可能性はあるが、本論文の主張ではない。complex/real dynamics では Lorenz 系の1次元還元と分岐パラメータ（13.926, 24.06, 24.74）に触れるが、Julia/Fatou、Hénon、kneading、period-doubling の議論はない。",
+          "reading_guide": "前提知識: 位相力学（局所流、孤立不変集合、孤立ブロック、Conley index）、基礎的な特異ホモロジーと Lefschetz 固定点定理、ANR と quotient space の記法（Appendix A）。計算機援用部分は Bernstein 多項式の符号判定とセル複体の組合せ位相。\n最初に読むべきもの: Introduction の結果一覧、Definition 4.1（Lorenz block の (L1)–(L3)）、Theorem 3.4、Proposition 3.2、Proposition 4.2、Lemma 4.3、Theorem 4.4、Theorem 5.6。応用の検証法を見るなら Lemma 5.1–5.4 と P1–P5 の要約。\n精読範囲: 理論的中心は Sections 2–4。Lorenz 系への応用の結論だけなら Section 5.5 と Theorem 5.6、必要なら Section 5.3 の4補題。約15万セルの構築・全計算の追跡（Section 5.2, 5.4, 5.6）は、計算機援用証明の再検証やコード監査をしない限り精読不要。全体を最初から精読するより、理論（2–4）と応用結果（5.5）を分けて読むのが効率的。",
+          "follow_up_questions": [
+            "Theorem 3.4 の ANR 条件はどこまで本質的か。非 ANR や特異点を含むブロック、あるいは境界が滑らかでないセル集合へどこまで弱められるか。",
+            "Remark 5.7 では r=16, 20 で junction の非横断性が障害とされている。どの条件を緩め、どのように junction を再設計すれば同じ枠組みを他の r やパラメータ領域へ拡張できるか。",
+            "全周期語の実現と transfer の符号（対角 +1、非対角 −1、ループでは h=id）から、周期語の言語・語複雑度・ゼータ関数・エントロピーなど、全シフト半共役より強い記号力学的情報を取り出せるか。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 4,
       "last_error": null,
