@@ -28357,11 +28357,14 @@
           "message_id": "1580463506862641173",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1580704843239264288",
+          "qa_last_read_message_id": "1580704843239264288",
+          "read_requested_at": "2026-12-10T21:55:44.112353+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-10T21:56:42.870164+00:00"
         },
         "http://arxiv.org/abs/2612.10134v1": {
           "message_id": "1580463653126275164",
@@ -28374,7 +28377,20 @@
           "qa_last_read_message_id": null
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2612.10148v1": {
+          "conclusion": "整数の8元アルファベット（8個の正整数）上の無限列で、すべてのシフト付き Hankel 行列式が非零になるものを構成した論文。主結果は Theorem 2 で、構成列はちょうど8値をとり、2-automatic かつ zero-avoiding である。Thue の overlap-free 性の Hankel 行列による一般化であり、t-adic Littlewood 定数が最適値 1/2 になる応用も示す。",
+          "main_claims": "・定義: h_i^s(n)=det(s(i+r+c))_{0≤r,c<n} を次数 n・シフト i の Hankel 行列式とし、すべての i≥0,n≥1 で非零なら zero-avoiding と呼ぶ。Proposition 1 は zero-avoiding ⇒ overlap-free を示す（overlap axaxa があると Hankel 行列の最初と最後の行が同じになる）。\n・Theorem 2: 論文の構成列 a はちょうど8個の正整数値 {431,434,437,438,444,445,448,451} をとり、2-automatic で zero-avoiding。さらに全ての n≥1 で、i 偶数なら h_i^a(n) は mod 9 で 0 にならず、i 奇数なら mod 49 で 0 にならない。\n・構成: paperfolding 列 λ から b_j=(λ_{j+1}+λ_{j+2})/2、c_{2j}=(-1)^j、c_{2j+1}=(-1)^j b_j を作り、d_j=7c_j+3c_{j+1}、a_j=441+d_j とする。441=9·49 なので剰余計算は d に帰着する。\n・Proposition 6: a は squarefree。n≥6 では周期 n・長さ 2n−3 の因子を持たず、無限個の n で周期 n・長さ 2n−4 の因子を持つ。\n・Corollary 7: Θ(t)=Σ_{j≥0} a_j t^{-j−1} は係数が8元集合に含まれ、t-adic Littlewood 定数 Ct(Θ)=1/2（最適値）を達成する。\n・新規性: 正整数からなる有限アルファベット上の zero-avoiding 列の明示例を与え、t-adic Littlewood 定数を最適化する正整数係数・有限集合の例を同時に与える点。著者はこの同時達成例が従来知られていなかった可能性を示唆している。実数アルファベットではサイズ3の既存例（Cavalcante）がある。",
+          "method_outline": "1. 既存の概念整理として、overlap-free を Hankel 行列式の非零性で一般化し、Proposition 1 を背理法で示す（overlap があると同行列が特異になる）。\n2. 新構成として paperfolding 列 λ と補助列 b,c から d=7c+3Tc、a=441+d を作る。隣接ペア (c_j,c_{j+1}) が8種類の d 値 {±3,±4,±7,±10} を与える。\n3. 既存の Adiceam–Badziahin の paperfolding 定理（p≡3 mod 4 上で h_s^λ の4連続次数が同時に消えない）を用い、論文内の Lemma 3 を導く。仮に b の Hankel 行列の核ベクトルがあると、Q(T)λ の連続零を作って矛盾する。\n4. Proposition 4 で c の行列式を解析する。偶数次数は parity 順に並べてブロック行列（J M; M −J）にし、F_{p^2} の ω^2=−1 を用いて f(ω)f(−ω) の形から mod p 非零を出す。奇数次数は符号付き平方の整数恒等式に帰着する（Lunnon の Pagoda sequence と関係）。\n5. 新補題 Lemma 5（p^2 で割れる特異行列を1シフトで持ち上げると p でちょうど1回割れる）を、p=3（i 偶数）と p=7（i 奇数）に適用し、Theorem 2 の mod 9 / mod 49 非零合同式を導く。\n6. 22状態の 2-automaton で a を計算し、状態 R(n)=(n mod 2, λ_n, λ_{n+1}, λ_{n+2}, c_n, c_{n+1}) と遷移 δ0,δ1 を与える。Walnut で Proposition 6 の繰り返し条件を検証し、Corollary 7 は Hankel 行列の非特異性から下界、Q=1 から上界を出して証明する。",
+          "research_connection": "【論文に明記】combinatorics on words とは中核的に接続する。overlap-free の一般化、squarefree 性、周期因子、2-automatic 列、Walnut による自動検証が主要話題。string attractor やアルゴリズム的一般論は確認できず。\n【論文に明記】computer-assisted proofs とは Section 3.5 の Walnut 検証、および Lean formalization の提供（論文末尾の URL）で接続する。interval arithmetic や validated numerics は確認できず。\n【論文に明記】aperiodic order/discrete patterns とは paperfolding 列、Lunnon の number walls / Pagoda sequence の文脈で間接的に接続する。Lunnon の文献タイトルには aperiodic tilings があるが、本論文の主証明は automaton と合同式。cellular automata の議論は確認できず。\n【推測】symbolic dynamics へは、2-automatic 列が有限状態オートマトンで生成されることから、その orbit closure や subshift を考える余地がある。ただし SFT、shift equivalence、zeta 関数、shift space の automorphism は論文で扱われていない。\n【確認できず】Julia/Fatou 集合、Hénon 写像、unimodal 写像、kneading theory、period-doubling、分岐など複素・1次元実力学系との直接の接点は論文に明記されていない。\n【確認できず】arithmetic dynamics の arboreal Galois representation や preperiodic points は扱わない。p=3,7 の合同式・p 進的持ち上げは使うが、arithmetic dynamics の文脈ではない。\n【確認できず】equational theories of words and monoids は直接扱わない。overlap-free/squarefree は語の組合せ論的性質として現れる。\n【論文に明記】enumerative combinatorics としてはアルファベットサイズ8、22状態オートマトン、繰り返しの長さ限界が現れるが、因子の完全な列挙や生成関数の計算は主目的ではない。",
+          "reading_guide": "前提知識は、overlap-free/squarefree の基本、Hankel 行列式、有限体上の線形代数、2-automatic 列と DFA、Walnut の初歩。まず Section 1 の h_i^s(n) の定義と Proposition 1、Section 2 の λ,b,c,d,a の構成、Theorem 2 の主張を読む。証明を追うなら Section 3.1 の Lemma 3 → Section 3.2 の Proposition 4 → Section 3.3 の Lemma 5 → Section 3.4 のオートマトンの順。Section 3.5 は Walnut による繰り返しの応用、Section 5 は t-adic Littlewood への応用なので目的に応じて拾い読みでよい。Figure 1 は自動抽出で崩れているため、Table 1 と遷移式 δ0,δ1 を参照するのが安全。全体は短いが、主結果の証明は Section 3.4 までを精読し、3.5 と 5 は必要時のみで足りる。",
+          "follow_up_questions": [
+            "アルファベットサイズの最適値は何か。論文はサイズ8の例を与え、少なくとも3必要で、経験的には3で足りる可能性を示す。3文字候補の zero-avoiding 性を証明または反証できるか。",
+            "Proposition 6 の繰り返し構造をさらに完全に特徴づけられるか。22状態オートマトンを使って臨界指数や因子複雑度を計算できるか。",
+            "3文字候補の有限チェック（i+n≤20000、n≤4000）を Walnut や Lean で検証できるか。また Corollary 7 の最適 t-adic Littlewood 定数の議論を他の p 進的・級数設定へ拡張できるか。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
