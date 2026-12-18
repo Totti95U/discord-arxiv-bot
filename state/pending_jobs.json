@@ -42739,11 +42739,14 @@
           "message_id": "1583442253639323649",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1583527745378582619",
+          "qa_last_read_message_id": "1583527745378582619",
+          "read_requested_at": "2026-12-18T16:51:10.011336+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-18T16:53:55.472283+00:00"
         },
         "http://arxiv.org/abs/2612.24676v1": {
           "message_id": "1583442339261849731",
@@ -42836,7 +42839,20 @@
           "qa_last_read_message_id": null
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2612.24742v1": {
+          "conclusion": "単一メビウス関数 g(n)=(-1)^ω(n)（ω は相異なる素因数の個数）について、任意の有限符号語が正の下極限密度で現れることを示し、その前方軌道閉包が完全2記号シフトになること、したがって位相的エントロピーが log 2 であることを証明した論文。鍵は素数の平方で割る操作が誘導する符号反転で、Chowla予想に依存しない。",
+          "main_claims": "主結果は Theorem 1.1：任意の k≥1 と任意の符号語 y∈{−1,1}^k に対して、liminf_{N→∞} (1/N)#{1≤n≤N : (g(n+j))_{0≤j<k}=y}>0（式(1)）。その帰結として P_g(k)=2^k、前方軌道閉包 X_g は完全2記号シフト、h_top(X_g,σ)=log 2。補助的主張は Proposition 2.1：X の最初の k 座標だけに依存し D(−X)=D(X) を満たす D について、素数 p≤P の 1/p 加重平均で 𝔼_η[D(X)|A_{p^2}] が、座標0だけを反転する ι に対して 𝔼_η[D(ιX)] に収束する。Section 3 の Lemma 3.1 は m_{p,r}=𝔼_{q∈素数の一様平均}∫ w_{p,r} H_q dη（r=1,2）を与える。著者は、素数の平方倍数での割り算に伴う符号変化を用い、Chowla予想から独立に証明したことを新規性として主張している。",
+          "method_outline": "1) x/b<n≤x の範囲で 1/n に比例する対数加重平均を考え、開始点の profinite 位相 U と符号列 X の同時分布の弱集積点 η を作る。平行移動の効果が O(1) なので η はシフト不変で、各エルゴード成分上 U は Haar 測度。2) 条件 A_p：p|U の下で U'=U/p、X'_j=(-1)^{1_{p∤U'+j}} X_{pj} を定義すると (U',X')∼η を得る（式(2)）。3) これを素数平方 A_{p^2} に適用し、D の Walsh 展開で偶数次数だけ残ることと、素数平均を扱う補助 Lemma 3.1 を組み合わせて Proposition 2.1 を証明する。Lemma 3.1 では [1, Section 3] の entropy decrement の手法を用い、相互情報量、CRT、Pinsker 不等式、Cauchy–Schwarz、素数逆数和の発散で除法重みを除去する。4) Section 4 で Proposition 2.1 を証明する。式(6)の二つの素数平均を比較し、[2, Theorem 4.3] の素数に沿う多重エルゴード平均の characteristic factor theorem と [2] の有限次元エルゴード nilsystem factor への近似を使う。5) Proposition 2.1 から、語ペア [y]±=[y]∪[−y] の測度の正負が座標0反転で保たれることを示し、長さに関する帰納法で全ての有限語ペアが正測度であることを導く。もし式(1)が失敗すれば、適切な対数窓（b=min(√N, ε^{-1/2})）の集積点で η([y])=0 となり矛盾する。既存の道具は [1] の entropy decrement と [2] の素数平均・nilfactor 理論で、本論文の中心は式(2)と素数平方条件付き平均の比較にある。",
+          "research_connection": "論文が明記する接点：記号力学の位相的エントロピーと完全2記号シフト、語の出現数 P_g(k)、乗法的関数の対数平均・素数平均、エルゴード理論（条件付き期待値、相互情報量、nilsystem factor）。したがって combinatorics on words の語複雑度や symbolic dynamics の完全シフト・エントロピーに直接関係する。推測：同種の割り算による符号反転が他の乗法的関数の語複雑度やシフト閉包の解析にも使える可能性はあるが、論文は g に限定しており、他関数への拡張やアルゴリズム的応用は明記されていない。Chowla予想との関係は論文が明示的に「独立」と述べており、通常の経験測度との関係は Chowla の全次数版を仮定した場合の比較として言及されている。computer-assisted proofs、Walnut、Lean、有限型シフトの zeta 関数などは扱っていない。",
+          "reading_guide": "必要な前提：左シフト、軌道閉包、語の出現数 P_a(k)、位相的エントロピーの定義（Introduction に明記）。証明を追うには条件付き期待値、エルゴード成分、Haar 測度、相互情報量と Shannon エントロピー、Pinsker 不等式、CRT、素数に沿う多重エルゴード平均の characteristic factor theorem が必要。最初に読むべきは Introduction の Theorem 1.1 と式(1)・その直後の素因数分解による符号反転の説明、次に Proposition 2.1 と「Proof of Theorem 1.1 from Proposition 2.1」の帰納法。Section 3 は Lemma 3.1、Section 4 は式(6)と Proposition 2.1 の比較部分。結論と筋骨だけなら Introduction と Section 2 の Proposition 2.1 周辺で十分。完全な証明を確認するには Section 3–4 と外部文献 [1],[2] の該当箇所（[1, Section 3]、[2, Theorem 4.3] など）を併読する必要がある。",
+          "follow_up_questions": [
+            "式(1)の下極限の正の下界は、語 y ごとに依存するだけでなく k に対して一様・具体的に評価できるのか。entropy decrement や nilsystem 近似の誤差を定量的に追うことは可能か。",
+            "素数の平方 A_{p^2} を条件とする操作が本質的か。素数の1乗 A_p だけ、あるいは他の乗法的関数や一般の重み付き素数条件で同様の Proposition 2.1 が成立するか。",
+            "式(1)は liminf>0 だが、実際に通常密度の極限は存在すると論文から言えるか。存在しない場合、liminf と上極限の差を制御する障害は何か。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
