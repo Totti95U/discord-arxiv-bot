@@ -3240,7 +3240,7 @@
           "channel_id": "1451388059039039559",
           "reaction_added": true,
           "read_requested": false,
-          "read_window_expired": false,
+          "read_window_expired": true,
           "reading_memo_sent": false,
           "paper_thread_id": null,
           "qa_last_read_message_id": null
@@ -3250,7 +3250,7 @@
           "channel_id": "1451388059039039559",
           "reaction_added": true,
           "read_requested": false,
-          "read_window_expired": false,
+          "read_window_expired": true,
           "reading_memo_sent": false,
           "paper_thread_id": null,
           "qa_last_read_message_id": null
@@ -3260,7 +3260,7 @@
           "channel_id": "1451388059039039559",
           "reaction_added": true,
           "read_requested": false,
-          "read_window_expired": false,
+          "read_window_expired": true,
           "reading_memo_sent": false,
           "paper_thread_id": null,
           "qa_last_read_message_id": null
@@ -3270,7 +3270,7 @@
           "channel_id": "1451388059039039559",
           "reaction_added": true,
           "read_requested": false,
-          "read_window_expired": false,
+          "read_window_expired": true,
           "reading_memo_sent": false,
           "paper_thread_id": null,
           "qa_last_read_message_id": null
@@ -49490,21 +49490,27 @@
           "message_id": "1584440291979563091",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1584561370178003197",
+          "qa_last_read_message_id": "1584561370178003197",
+          "read_requested_at": "2026-12-21T13:18:10.198354+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-21T13:21:11.727889+00:00"
         },
         "http://arxiv.org/abs/2612.30062v1": {
           "message_id": "1584440373181288449",
           "channel_id": "1451388059039039559",
           "reaction_added": true,
-          "read_requested": false,
+          "read_requested": true,
           "read_window_expired": false,
-          "reading_memo_sent": false,
-          "paper_thread_id": null,
-          "qa_last_read_message_id": null
+          "reading_memo_sent": true,
+          "paper_thread_id": "1584562065551659121",
+          "qa_last_read_message_id": "1584562065551659121",
+          "read_requested_at": "2026-12-21T13:21:11.955074+00:00",
+          "reading_last_error": null,
+          "reading_memo_sent_at": "2026-12-21T13:23:56.309404+00:00"
         },
         "http://arxiv.org/abs/2612.29829v1": {
           "message_id": "1584440478454255737",
@@ -49517,7 +49523,32 @@
           "qa_last_read_message_id": null
         }
       },
-      "reading_memos": {},
+      "reading_memos": {
+        "http://arxiv.org/abs/2612.30064v1": {
+          "conclusion": "有限位相 rank をもつ（Cantor）極小部分シフトの共役関係が超有限（hyperfinite）であることを示し、Gao の問いの一部に答えた。副産物として、このクラスの共役関係は E0 と Borel 双還元（Borel bireducible）である（すなわち「分類は可能だが smooth ではない」複雑さ）。証明は rank の情報を直接使う代わりに、左右の漸近テールが有限個である「{0,1}-極小部分シフトのクラス AF」を経由する。",
+          "main_claims": "・主定理 Theorem 1.1：もし極小部分シフトの位相 rank が有限なら、その中の共役関係は超有限である。\n・Corollary 1.2 / Theorem 5.1 / Corollary 5.2：極小部分シフトに限る古典的な“Toeplitz 的な”クラスではなく、有限位相 rank をもつ Cantor 極小系全体の共役関係が E0 と Borel bireducible である。E0 への還元は Theorem 4.11 + Lemma 3.2 に基づき、逆方向は [16](Gao–Li–Peng–Sun, Toeplitz) Proposition 5.12 に依存する。\n・Theorem 5.3：フリップ共役（flip conjugacy）とバイファクター（bi-factor）関係も同様に E0 と Borel bireducible であることに注意（共役クラスが有限個しか含まないため、E0 に還元される）。\n・技術的核は、アルファベット rank ≤ K の S-adic 表現と Espinoza–Maass の定理[10, Theorem 1.2] により、任意の K について右漸近／左漸近テールが高々 122K^7 個しかないことを示すこと（Lemma 3.2）。\n・新規性の主張：Toeplitz 構造を使わず、有限位相 rank（したがって一般の有限アルファベット）のすべての極小部分シフトを扱った点が著者らの主要な新規性で、これにより Gao の問いの一部を解決したと主張している。\n・論文内で部分的な未解決点として残るのは、一般の極小部分シフト（rank が無限）の超有限性／非超有限性であり、著者らは明示的に open と述べている（Section 1）。",
+          "method_outline": "1. 還元：有限 rank のアルファベットは {0,1} に還元できる（[15, Theorem 6.9]）ので、証明の主役をクラス AF に移す。AF は有限個の右／左漸近テールを持つ {0,1}-極小部分シフトの集合で、定義は形式的には単純だが Borel である（Lemma 3.3；叙法：S-adic 表現 [2.5] と Espinoza–Maass の定理 3.1 の組み合わせ）。\n2. クラス AF の Borel 性と有界性：S-adic 表現 σ（Theorem 2.5）と factorizability（Theorem 2.3）を使い、Ac の各水準における単語の終端を 122K^7 個の中に入れて、テールの個数を数える（Lemma 3.2）。同様の議論で、任意の無限極小部分シフトについて長い B(X) = {w : 0w,1w,w0,w1 ∈ L(X)} の元が存在する（Theorem 4.2）。\n3. 良い「ブロック」の選別（新しい部分）：R_X, L_X（Definition 4.3）と M_X = max |u|（式(4.1)）を定義し、これらが有限であること（Lemma 4.4：極限のコンパクト性でテールを数える）と、B(X) の元から長さ M_X 以下の接頭辞／接尾辞を除いた形 u = w1 u′ w2 へ分解できることを示す（Lemma 4.5, Lemma 4.7）。C(X) を「長さ M_X 以下の前後で切り詰められない」最小ブロックとして定義（Definition 4.6）。\n4. 再帰単語による記号化：u ∈ C(X) の連続する出現の間に現れる単語を数え（Lemma 4.8：V^X_u は有限で x に依らない）、その列に従って各点を {0,1,...,t^X_u − 1}^Z にコード化する写像 f^X_u を作る（Lemma 4.9：連続的、S と可換、単射）。Z^X_u をその像とすると、これは X の共役写像になる。\n5. 不変量：さらに T^X_u = {σ·Z^X_u : σ ∈ Sym(...)} という有限個の共役クラスの族を作り（式(4.4)）、n^X_u = min_{v ∈ V^X_u} |v| とする。Lemma 4.10 により、u が長ければ n^X_u は大きくなる。\n6. Borel 還元：Φ(X) = ( {T^X_u : u ∈ C(X), n^X_u = n} )_{n∈N} を定義して、X ↦ Φ(X) を A_F から E1 へ（そのため E0 へ）の Borel 還元とする（Theorem 4.11）。\n  - 前方：Φ(X) E1 Φ(Y) なら大 n で一致。C(X) の元を T^X_u = T^Y_v と選べば共役。\n  - 後方：共役 f（幅 d のブロックコード）が与えられれば、長さの閾値以上の u ∈ C(X) に対し V^X_u と V^Y_v の要素を（近傍 d の範囲までで）整列させられ、その帰結 T^X_u = T^Y_v を得る。\n・道具の区別：既存の道具 = Curtis–Hedlund–Lyndon の定理（CHL, Theorem 2.2）、S-adic 表現と factorizability（Theorem 2.3）、有限位相 rank の S-adic 特徴付け（Theorem 2.5）、Espinoza–Maass のテール数界（Theorem 3.1）、E1 による超有限性の特徴付け（Dougherty–Jackson–Kechris, Theorem 2.6）。新しい部分 = B(X)、R_X, L_X, M_X, C(X) の構成と、V^X_u と f^X_u による還元写像 Φ の設計、および Lemma 4.8–4.10（切り詰め・最小長の下界）。",
+          "research_connection": "・[明記] 組合せ論的語理論との接点：L(X) を用いた B(X)、c 言語（c 語）、右／左漸近語、u の連続出現間の語 V^X_u が中心的で、「語の出現間隔・再帰語」的な語の組合せ論を使う。S-adic 表現（d 置換・proper・primitive・alphabet rank）も語の組合せ論に属する。\n・[明記] シンボリック力学：部分シフト、極小性、CHL による block code、共役関係の分類。\n・[記述・部分的な言及] 既存研究の説明で、仕様性をもつ部分シフトの共役関係が universal countable Borel でないこと（Deka–Kwietniak–Peng–Sabok [3]）、極小部分シフトの共役が universal でないこと（Deka–Kwietniak）、{0,1}-部分シフトでは universal（Clemens [2]）などが引用される。\n・[著者による言及] 位相 rank は Bratteli–Vershik 図式の階数と同値で、Kakutani–Rokhlin 分割（[19]）による特徴付けを与える。Cantor 極小系全般に対して、共役関係の超有限性という分類問題を完決する。\n・[推測・小説的なつながり] シンボリック力学の shift equivalence・zeta 函数や自明（automorphism）群の研究と近い（土台が部分シフト共役分類）。だが本論文はこれらを直接扱ってはいない。(\") ・[推測] 無限 rank の極小部分シフトの超有限性は未解決（introduction で著者らが open と述べる）なので、仕様性・Toeplitz 以外の既知クラス（Toeplitz 有限 rank の [16]、Toeplitz 一般の [25][21]、Gao–Li–Peng–Sun の rank‑2 結果）との対比が、読者の興味の SFT／shift space 自己同型問題への入口になる。",
+          "reading_guide": "・読む前に：次を確認しておくとよい。(i) Ehx 的なシンボリック力学と定義（1-2 ページ）：極小性、L(X)、S-adic 表現、Kakutani–Rokhlin 分割、位相 rank と S-adic の関係。論文は概要をまとめているが、証明で常に使うので、著者定義を熟読する。(ii) テール数界（Theorem 3.1）の証明は引用なので読まなくてよい。\n・最初に読むべき：まず Theorem 1.1 と Corollary 1.2。次に、類 AF の定義（Section 3）と Lemma 3.2、Definition 4.3（R_X と L_X）、式 (4.1)（M_X）、Definition 4.6（C(X)）、Lemma 4.8（V^X_u）、Lemma 4.9（f^X_u の性質）、Theorem 4.11 の statement（還元写像 Φ）。\n・精読の範囲：はじめから通読し、Section 4 の詰まりで Lemma 4.4、4.5、4.7、4.10 を選んで読む。Section 5 は Theorem 5.1 の文と [7]、[15]、[16] を参照するだけで十分。全定理の証明を移植する必要はない。\n・任意だが読む価値がある：Lemma 4.5 は、c 言語の元の切り詰めの量が M_X を境に大きくなるアイデアであり、本文の直感図（図 3–7）が補助になる。上限 122K^7 と 20d+20M_Y などの数値は倫理的なアドホックな値を（論文内でそのまま載る、引用がある）.\n・注意：テキスト抽出によって図の矢印と記号の上下が崩れているので、定理番号による引用は PDF で確認する。",
+          "follow_up_questions": [
+            "クラス AF と「有限位相 rank の極小部分シフト」の包含関係は strict ですか？ AF に立つが有限位相 rank でない極小部分シフトの例は知られていますか？",
+            "Lemma 3.2 の 122K^7 という上界はタイトですか、それとも改良できますか？ 同じ議論をレプディングして、位相 rank の代わりにアルファベット rank の直接の特徴付けが得られますか？",
+            "同様の手法（T^X_u による不変量と E1 への還元）は、無限 rank の極小部分シフトや、仕様性をもつ部分シフト（Deka–Kwietniak–Peng–Sabok の結果）に対して、どの程度の所で破綻しますか？"
+          ]
+        },
+        "http://arxiv.org/abs/2612.30062v1": {
+          "conclusion": "3次多項式族 f_{a,b}(z) = z^3 - 3a^2 z + b の shift locus S_3 の基本群のモノドロミー作用を、Branner–Hubbard 断面 BH_ζ 上のパラメータ Green 関数 H の鞍点とその kneading sequence（パン焼き列）で記述した論文。核心は Theorem 5.5（葉角度が kneading sequence の '返り時間位置で 1/2 に置換した語' で特徴づけられる）で、そこから fundamental loop と basic loop のモノドロミーを明示的な marker set で与える（Theorem 6.2, Corollary 6.3, Theorem 6.4）。二次の場合 [IR1] の拡張で、Hénon 族に関する Lipa のモノドロミー作用予想への第二歩と位置づけられる。",
+          "main_claims": "【主定理】Theorem 6.2：鞍点 s の landing 角区間内 Π_1(s) の角度 θ（Ξ = p/3^k 型の角度集合を除く）は、I_s^⋆(θ)（⋆ 付き 4 文字 {0,1,2,⋆} coding）が、s に conspicuous な鞍点 s′ の kneading sequence K(s′) の返り時間位置を 1, 2, ⋆ に置換し最初の ⋆ の後で切った語で始まることと同値。【系】Corollary 6.3：fundamental loop γ_s に沿うモノドロミーは ⋆ の位置ちょうどで 1 と 2 を交換する。【定理】Theorem 6.4：basic loop β の marker set K(β) は K(q) や 1^n で具体的に記述され、レベル n が返り時間となる条件は K(β) の最後の文字が 0 でないこと（＝β が root を持ち K(s) が 0 で終わらない限り）。root を持たない exterior の場合 marker set は {1,2}^n。【核心】Theorem 5.5：成分 Λ の葉角度 A(Λ) の n 文字コードは K(Λ) の語全体に一致し、返り時間 m・v,w∈K(Λ) に対し v_0…v_{m−1}w も K(Λ) に属す。【補題】Lemma 3.5：鞍点の葉の軌道はその wake に戻らない（→ 二次との差、等式）。Proposition 2.2：H の鞍点 ⟺ 臨界関係 f^N(c_2)=c_1 が成り立つパラメータ。【新規性（著者主張）】二次 [IR1] では返り時間は conspicuous 双曲成分の周期、本文では各鞍点自身の周期的葉角度で定義される。Lemma 3.5 により Theorem 6.2 は等式になり、また真のモノドロミーを扱う（二次では疑似モノドロミー）。Lavaurs の補題の 3 次版はなく、{11/27,16/27} ▷ {10/27,17/27} で両者が同じ深さ 3 を持つ例が挙げられる。",
+          "method_outline": "1) 設定：ζ>1 実、Branner–Hubbard 断面 BH_ζ 上で H(a,b)=G_{a,b}(c_2) を定義。Proposition 2.2（[B, p.45] の主張に証明付き）で H の鞍点＝臨界関係 f^N(c_2)=c_1 が成り立つ点と特徴づけ。鞍点 s の landing 角 θ_s^± と Π_1(s)=[θ_s^-, θ_s^+] を導入（既存 [BH2] の道具）。\n2) Kneading sequence の定義（Definition 3.4）：K(s) = I^+(θ_s^-) = I^-(θ_s^+)（Lemma 3.2, Proposition 3.3 で正当化）。Lemma 3.1 で角度 α, α' の係数分割の差は 1↔2 交換に限ることを示し、4 文字 coding I_s^⋆ を導入（新）。\n3) 帰還写像：Definition 5.1 の返り時間 R(s)（A(Λ_s) 内の σ^m-固定角度で k_{m-1}≠0）を導入（新、二次の双曲成分周期に代わるもの）。Lemma 5.4（返り区間）で返り区間が Π_1(s) 内か外か・最初の n 文字の一定性・固定角度の一意存在を示す。\n4) 核心 Theorem 5.5 の証明：λ_0 を collar 内の基点、[BH2] のパズル（深さ d の puzzle piece、臨界値 v_2 を含む piece P）を使って、J∩P の n コードが積集合 L_0×…×L_{n-1}（L_j は c_2 が f^j(P) に含まれるか否かで {1,2} か単元集合）で書けることを帰納で示す。パラメータ平面の Parseval 的長さ比較（計測）で、δ→0 でこの積集合が A(Λ) の角度集合と一致することを示し、T=R(Λ) を証明。\n5) Theorem 6.2 と Corollary 6.3：Lemma 3.8（conspicuous 葉角度による Π_1(s) のタイル張り）と Lemma 6.5（最初の ⋆ の後の構造）を組み合わせて、Π_1(s)＼Ξ を K^⋆(s′) の像として完全に表記。\n6) Theorem 6.4 の証明：基礎ループ β（基本ループの族、Lemma 4.4）を基点付近の ℓ = Λ∩{H=H(λ_0)} に homotopy し、Φ_λ 座標で J の holomorphic motion を追跡、2 重被覆 U_1→D（分岐値 v_2）の半 U_1^± の追跡から 1↔2 交換条件（f(z)∈P ⟺ σ^{j+1}x が K(β) で始まる）を得る。",
+          "research_connection": "【論文に明記された接点】(i) Symbolic dynamics：shift Γ={0,1,2}^ℕ のシフト交換自己同型群 Aut({0,1,2}^ℕ,σ) へのモノドロミー準同型 ρ:π_1(S_3)→Aut({0,1,2}^ℕ,σ)（[BDK]）。marker automorphism μ_M（[As]）を目標とし、fundamental/basic loop のモノドロミーを marker set で明示（Corollary 6.3, Theorem 6.4）。Remark 2.7 で big mapping class groups [C] との関連も示唆。(ii) Complex dynamics：Böttcher 座標、外部光線、Julia 集合の holomorphic motion（[MSS]）、Branner–Hubbard 理論 [BH1,BH2] を全面使用。packed 的には「complex Hénon 族モノドロミー問題（Lipa の予想 [Li]）への一歩」と著者は明記（Introduction 末、[IR1] の続編）。(iii) Combinatorics on words：kneading sequence、返り時間、4 文字 {0,1,2,⋆} coding、discarded/starred kneading words という語論的記述が中心的（Definitions 3.4, 5.1, 6.1）。\n【推測だが自然な接点（論文明記ではない）】symbolic dynamics の側面からは shift equivalence・zeta 関数や automorphism group の構造論との関連が考えられる。また p/3^k 型角度や σ の固定角度 m/(3^n−1) という算術的扱いは、arithmetic dynamics 的な有限精度計算と親和する（Example 6.7, 6.8 のような有限計算で R(s) が決まる点）。Equational theories of words（半群語）への直接の接点は確認できず。",
+          "reading_guide": "【前提】複素多項式力学の基礎（Julia 集合、Böttcher 座標、外部光線、Cantor Julia 集合と shift の位相的共役）、および Branner–Hubbard 理論 [BH1, BH2] の Section 7–8 相当（pattern/parapattern、puzzle、saddle、wake）。また [BDK] と [As] の shift automorphism・marker automorphism の枠組み、[IR1]（二次版の対応物）を読んでおくことが強く推奨される。\n【最初に読むべき箇所】(1) Definition 3.4（kneading sequence）、(2) Definition 3.6（conspicuity）、(3) Definition 5.1（return time）と 5.2（⋆ coding）、(4) Theorem 5.5、(5) Theorem 6.2, Corollary 6.3, Theorem 6.4。Examples 6.7, 6.8 を先に眺めると全体像がつかめる（具体的な分数と marker set の対応が明瞭）。\n【精読度】Section 2（Setup）、3（kneading/conspicuity）、5（return times と Theorem 5.5）、6（主定理）は精読価値が高い。Section 4（lobe の [BH2] 援用と Lemma 4.1–4.4）は [BH2] を手元に参照しつつ読むなら非精読でも Theorem 5.5 の理解には影響しにくい。Theorem 6.4 の証明は holomorphic motion の追跡が要になるので 1 回は追うべき。Section 2.2 の 4 例は本文の見取り図として最初に読むと良い。",
+          "follow_up_questions": [
+            "Theorem 5.5 の証明で使われる“長さ 3^{-n} の集合の交差”議論（δ, δ′ 帰着）の定量化：具体的にどの程度の誤差評価で ℓ の計測が成り立つのか、連続パラメータでの一致を有限計算で確認するアルゴリズムはあるか。",
+            "Example 6.8 の s={91,152}/243 のように conspicuous な鞍点 {31,32}/81 と {49,50}/81 が同じ kneading sequence 0100 を持つ例がある。これは Theorem 6.2 の ⋃ 和の中で同じ T_w^⋆ を二重に数えない理由と整合しているか、また一般的に K(s′) の重複はどの頻度で起こるか。",
+            "Lipa の Hénon モノドロミー予想への第二歩という位置づけは具体的にどこまで進んだのか。Figure 2 の trefoil 断面や critical relation 鞍点は Hénon の 2 臨界点モデルとどう対応するか、[IR2] との差異は何か。"
+          ]
+        }
+      },
       "notification_sent": true,
       "retry_count": 0,
       "last_error": null,
