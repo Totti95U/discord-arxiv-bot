@@ -6,6 +6,8 @@ import tempfile
 import unittest
 from unittest import mock
 
+import httpx2
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))  # noqa: E402
 
@@ -29,6 +31,32 @@ class JsonExtractionTest(unittest.TestCase):
 
     def test_garbage_returns_none(self):
         self.assertIsNone(main.extract_json_object("これは JSON ではない"))
+
+
+class CommandCodeTest(unittest.TestCase):
+    @mock.patch.dict(os.environ, SUMMARY_MODEL="test", clear=True)
+    @mock.patch.dict(main._clients, clear=True)
+    def test_summary_session_is_reused_only_for_retries(self):
+        base = "https://api.commandcode.ai/provider/v1"
+        os.environ["SUMMARY_API_BASE"] = base
+        sessions = []
+
+        def respond(request):
+            session = request.headers.get("CommandCode-Session-Id")
+            if not session:
+                return httpx2.Response(400, json={"error": {"code": "session_id_required"}})
+            sessions.append(session)
+            content = '{"title":"Paper","summary":"Result","keywords":[]}' if len(sessions) > 1 else "invalid"
+            return httpx2.Response(200, json={"choices": [{"message": {"content": content}}]})
+
+        with httpx2.Client(transport=httpx2.MockTransport(respond)) as http:
+            main._clients["summary"] = main.OpenAI(base_url=base, api_key="test", http_client=http)
+            for paper in ("A", "B"):
+                result = main.llm_structured("summary", "Summarize", paper, main.Summary)
+                self.assertEqual(result.summary, "Result")
+        first, retry, second = sessions
+        self.assertEqual(first, retry)
+        self.assertNotEqual(first, second)
 
 
 class RoleConfigTest(unittest.TestCase):

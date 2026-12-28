@@ -56,6 +56,8 @@ OpenAI 互換 API を 1 つ用意し、以下を登録します.
 
 このスタイルでは `INTEREST_MODEL` を要約等の chat 役割に流用できないため、`SUMMARY_MODEL` (と必要なら `READING_MODEL` / `QA_MODEL`) を明示的に設定してください。
 
+Command Code を使う場合は `LLM_API_BASE` または `SUMMARY_API_BASE` に `https://api.commandcode.ai/provider/v1` を指定してください。Bot が要約ごとに `CommandCode-Session-Id` を自動生成し、同じ要約の再試行ではその ID を再利用します。
+
 既存の Gemini API キーを使い続ける場合は `LLM_API_BASE` を `https://generativelanguage.googleapis.com/v1beta/openai/` にし、`LLM_API_KEY` に Gemini API キーを登録してください.
 
 ### 2. Discord の用意

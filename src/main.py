@@ -179,7 +179,10 @@ def llm_client(role: str) -> OpenAI:
     if role not in _clients:
         cfg = role_config(role)
         _clients[role] = OpenAI(base_url=cfg["base_url"], api_key=cfg["api_key"])
-    return _clients[role]
+    client = _clients[role]
+    if client.base_url.host == "api.commandcode.ai":
+        return client.with_options(default_headers={"CommandCode-Session-Id": str(uuid.uuid4())})
+    return client
 
 
 def extract_json_object(content: str) -> Optional[dict]:
